@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IMLC Admin</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/admin/css/admin.css">
+</head>
+<body>
+  <div id="login-screen" class="login-screen">
+    <div class="login-card">
+      <div class="login-brand">
+        <div class="brand-icon">IM</div>
+        <h1>IMLC Admin</h1>
+        <p>Language Center Dashboard</p>
+      </div>
+      <form id="login-form">
+        <div class="field"><label>Username</label><input type="text" id="login-user" value="admin" required autocomplete="username"></div>
+        <div class="field"><label>Password</label><input type="password" id="login-pass" required autocomplete="current-password" placeholder="••••••••"></div>
+        <button type="submit" class="btn btn-primary btn-block">Sign In</button>
+        <p id="login-error" class="error-msg" hidden></p>
+      </form>
+    </div>
+  </div>
+
+  <div id="app" class="app" hidden>
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-brand">
+        <div class="brand-icon">IM</div>
+        <span>IMLC Admin</span>
+      </div>
+      <nav class="sidebar-nav" id="nav"></nav>
+      <div class="sidebar-footer">
+        <button type="button" class="btn btn-ghost btn-sm" id="theme-toggle">🌙 Dark</button>
+        <button type="button" class="btn btn-ghost btn-sm" id="btn-logout">Logout</button>
+      </div>
+    </aside>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+    <main class="main">
+      <header class="topbar">
+        <button type="button" class="menu-btn" id="menu-btn">☰</button>
+        <h1 id="page-title">Dashboard</h1>
+        <div class="topbar-actions">
+          <a href="/" target="_blank" class="btn btn-outline btn-sm">View Site ↗</a>
+        </div>
+      </header>
+      <div class="content" id="content"></div>
+    </main>
+  </div>
+
+  <div id="toast" class="toast" hidden></div>
+  <div id="modal" class="modal" hidden>
+    <div class="modal-backdrop"></div>
+    <div class="modal-box">
+      <div class="modal-header">
+        <h3 id="modal-title">Edit</h3>
+        <button type="button" class="modal-close" id="modal-close">×</button>
+      </div>
+      <div class="modal-body" id="modal-body"></div>
+      <div class="modal-footer" id="modal-footer"></div>
+    </div>
+  </div>
+
+  <script src="/admin/js/admin-app.js"></script>
+</body>
+</html>

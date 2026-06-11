@@ -1,0 +1,917 @@
+[
+  {
+    "id": "de-01",
+    "type": "grammar",
+    "level": "A1",
+    "question": "Sie ___ Studentin.",
+    "options": [
+      "ist",
+      "sind",
+      "bin",
+      "seid"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "de-02",
+    "type": "grammar",
+    "level": "A1",
+    "question": "Ich ___ Kaffee jeden Morgen.",
+    "options": [
+      "trinke",
+      "trinkt",
+      "trinken",
+      "trank"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "de-03",
+    "type": "grammar",
+    "level": "A1",
+    "question": "Wir ___ in Duschanbe.",
+    "options": [
+      "wohnen",
+      "wohnt",
+      "wohne",
+      "wohnten"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "de-04",
+    "type": "grammar",
+    "level": "A1",
+    "question": "___ du Englisch?",
+    "options": [
+      "Sprichst",
+      "Spricht",
+      "Sprechen",
+      "Spreche"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "de-05",
+    "type": "grammar",
+    "level": "A1",
+    "question": "Er ___ mit dem Bus zur Schule.",
+    "options": [
+      "fährt",
+      "fahre",
+      "fahren",
+      "fuhr"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "de-06",
+    "type": "grammar",
+    "level": "A2",
+    "question": "Gestern ___ ich meine Hausaufgaben.",
+    "options": [
+      "machte",
+      "mache",
+      "machen",
+      "gemacht"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "de-07",
+    "type": "grammar",
+    "level": "A2",
+    "question": "Sie hat ___ hier gewohnt.",
+    "options": [
+      "nie",
+      "noch",
+      "schon",
+      "immer"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "de-08",
+    "type": "grammar",
+    "level": "A2",
+    "question": "Wenn es regnet, ___ wir zu Hause.",
+    "options": [
+      "bleiben",
+      "blieben",
+      "bleibt",
+      "blieb"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "de-09",
+    "type": "grammar",
+    "level": "A2",
+    "question": "Dieses Buch ist ___ als jenes.",
+    "options": [
+      "interessanter",
+      "am interessantesten",
+      "interessant",
+      "mehr interessant"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "de-10",
+    "type": "grammar",
+    "level": "A2",
+    "question": "Ich las, als er ___ .",
+    "options": [
+      "hereinkam",
+      "hereinkommt",
+      "herein",
+      "hereingekommen"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "de-11",
+    "type": "grammar",
+    "level": "B1",
+    "question": "Bis nächstes Jahr ___ ich meinen Abschluss.",
+    "options": [
+      "werde ich abgeschlossen haben",
+      "schließe ab",
+      "schloss ab",
+      "habe abgeschlossen"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "de-12",
+    "type": "grammar",
+    "level": "B1",
+    "question": "Der Bericht ___ gestern geschrieben.",
+    "options": [
+      "wurde",
+      "wird",
+      "war",
+      "hat"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "de-13",
+    "type": "grammar",
+    "level": "B1",
+    "question": "Sie schlug vor, früh ___ .",
+    "options": [
+      "aufzubrechen",
+      "aufbrechen",
+      "brach auf",
+      "aufbrechend"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "de-14",
+    "type": "grammar",
+    "level": "B1",
+    "question": "Ich wünschte, ich ___ mehr Zeit.",
+    "options": [
+      "hätte",
+      "habe",
+      "hatte",
+      "haben"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "de-15",
+    "type": "grammar",
+    "level": "B1",
+    "question": "Er bestritt, das Geld ___ .",
+    "options": [
+      "genommen zu haben",
+      "nehmen",
+      "nahm",
+      "genommen"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "de-16",
+    "type": "grammar",
+    "level": "B2",
+    "question": "Kaum ___ ich die Tür, klingelte das Telefon.",
+    "options": [
+      "hatte ich geschlossen",
+      "ich hatte geschlossen",
+      "schloss ich",
+      "ich schloss"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "de-17",
+    "type": "grammar",
+    "level": "B2",
+    "question": "Nicht nur ___ er zu spät, er vergaß auch die Unterlagen.",
+    "options": [
+      "war",
+      "er war",
+      "ist",
+      "war er"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "de-18",
+    "type": "grammar",
+    "level": "B2",
+    "question": "Das Projekt, ___ verzögert wurde, startete endlich.",
+    "options": [
+      "das",
+      "der",
+      "die",
+      "den"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "de-19",
+    "type": "grammar",
+    "level": "B2",
+    "question": "Ich möchte lieber, dass du hier nicht ___ .",
+    "options": [
+      "rauchst",
+      "rauchen",
+      "rauchte",
+      "geraucht"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "de-20",
+    "type": "grammar",
+    "level": "B2",
+    "question": "Kaum waren wir angekommen, ___ es zu regnen.",
+    "options": [
+      "begann",
+      "beginnt",
+      "beginnen",
+      "begonnen"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "de-21",
+    "type": "grammar",
+    "level": "C1",
+    "question": "Das Komitee empfahl, dass er ___ entlassen werde.",
+    "options": [
+      "—",
+      "wird",
+      "wurde",
+      "wäre"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "de-22",
+    "type": "grammar",
+    "level": "C1",
+    "question": "___ den Umständen war das Ergebnis vorhersehbar.",
+    "options": [
+      "Angesichts",
+      "Angesicht",
+      "Angesichten",
+      "Angesichtes"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "de-23",
+    "type": "grammar",
+    "level": "C1",
+    "question": "Kaum hatten sie die Ankündigung ___, fielen die Aktien.",
+    "options": [
+      "gemacht",
+      "machen",
+      "machten",
+      "machte"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "de-24",
+    "type": "grammar",
+    "level": "C1",
+    "question": "Der Vorschlag ist gleichbedeutend ___ einem Schuldeingeständnis.",
+    "options": [
+      "mit",
+      "zu",
+      "für",
+      "von"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "de-25",
+    "type": "grammar",
+    "level": "C1",
+    "question": "Wäre ihre Hilfe nicht gewesen, ___ wir nicht erfolgreich.",
+    "options": [
+      "wären wir nicht gewesen",
+      "sind wir nicht",
+      "waren wir nicht",
+      "werden wir nicht"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "de-26",
+    "type": "vocabulary",
+    "level": "A1",
+    "question": "Ort, wo man Lebensmittel kauft:",
+    "options": [
+      "Supermarkt",
+      "Bibliothek",
+      "Krankenhaus",
+      "Flughafen"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "de-27",
+    "type": "vocabulary",
+    "level": "A1",
+    "question": "Das Gegenteil von 'heiß' ist:",
+    "options": [
+      "kalt",
+      "warm",
+      "kühl",
+      "nass"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "de-28",
+    "type": "vocabulary",
+    "level": "A1",
+    "question": "Damit schreibt man:",
+    "options": [
+      "Stift",
+      "Stuhl",
+      "Tür",
+      "Fenster"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "de-29",
+    "type": "vocabulary",
+    "level": "A2",
+    "question": "'Verschieben' bedeutet:",
+    "options": [
+      "aufschieben",
+      "absagen",
+      "beenden",
+      "beginnen"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "de-30",
+    "type": "vocabulary",
+    "level": "A2",
+    "question": "Eine 'Quittung' ist:",
+    "options": [
+      "Zahlungsnachweis",
+      "eine Speise",
+      "ein Ticket",
+      "ein Jobangebot"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "de-31",
+    "type": "vocabulary",
+    "level": "A2",
+    "question": "'Großzügig' bedeutet:",
+    "options": [
+      "großzügig",
+      "wütend",
+      "müde",
+      "unehrlich"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "de-32",
+    "type": "vocabulary",
+    "level": "B1",
+    "question": "'Zuverlässig' bedeutet:",
+    "options": [
+      "verlässlich",
+      "teuer",
+      "vorübergehend",
+      "optional"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "de-33",
+    "type": "vocabulary",
+    "level": "B1",
+    "question": "'Ressourcen zuweisen' bedeutet:",
+    "options": [
+      "verteilen",
+      "zerstören",
+      "ignorieren",
+      "leihen"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "de-34",
+    "type": "vocabulary",
+    "level": "B1",
+    "question": "'Konsequenz' bedeutet:",
+    "options": [
+      "Folge",
+      "Anfang",
+      "Erlaubnis",
+      "Methode"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "de-35",
+    "type": "vocabulary",
+    "level": "B1",
+    "question": "'Machbar' bedeutet:",
+    "options": [
+      "möglich",
+      "illegal",
+      "dringend",
+      "zerbrechlich"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "de-36",
+    "type": "vocabulary",
+    "level": "B2",
+    "question": "'Mehrdeutig' bedeutet:",
+    "options": [
+      "unklar",
+      "offensichtlich",
+      "endgültig",
+      "schädlich"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "de-37",
+    "type": "vocabulary",
+    "level": "B2",
+    "question": "'Mildern' bedeutet:",
+    "options": [
+      "abschwächen",
+      "beschleunigen",
+      "Zahlung vermeiden",
+      "bestätigen"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "de-38",
+    "type": "vocabulary",
+    "level": "B2",
+    "question": "'Prüfen' bedeutet hier:",
+    "options": [
+      "genau untersuchen",
+      "völlig ignorieren",
+      "öffentlich loben",
+      "schnell verkaufen"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "de-39",
+    "type": "vocabulary",
+    "level": "B2",
+    "question": "'Pragmatisch' bedeutet:",
+    "options": [
+      "praktisch",
+      "emotional",
+      "theoretisch",
+      "romantisch"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "de-40",
+    "type": "vocabulary",
+    "level": "B2",
+    "question": "'Unvermeidlich' bedeutet:",
+    "options": [
+      "unvermeidlich",
+      "unwahrscheinlich",
+      "vorübergehend",
+      "freiwillig"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "de-41",
+    "type": "vocabulary",
+    "level": "C1",
+    "question": "'Vergänglich' bedeutet:",
+    "options": [
+      "kurzlebig",
+      "ewig",
+      "mächtig",
+      "verborgen"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "de-42",
+    "type": "vocabulary",
+    "level": "C1",
+    "question": "'Allgegenwärtig' bedeutet:",
+    "options": [
+      "überall vorhanden",
+      "extrem selten",
+      "völlig legal",
+      "persönlich"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "de-43",
+    "type": "vocabulary",
+    "level": "C1",
+    "question": "'Umsichtig' bedeutet:",
+    "options": [
+      "vorsichtig",
+      "rücksichtslos",
+      "fröhlich",
+      "naiv"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "de-44",
+    "type": "vocabulary",
+    "level": "C1",
+    "question": "'Produktiv' bedeutet:",
+    "options": [
+      "produktiv",
+      "schweigsam",
+      "feindlich",
+      "zerbrechlich"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "de-45",
+    "type": "vocabulary",
+    "level": "C1",
+    "question": "'Scheinbar' bedeutet:",
+    "options": [
+      "anscheinend",
+      "geheim",
+      "echt",
+      "geringfügig"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "de-46",
+    "type": "reading",
+    "level": "A2",
+    "question": "Was macht Maria am Wochenende?",
+    "options": [
+      "Sie besucht ihre Großmutter",
+      "Sie arbeitet im Café",
+      "Sie lernt Französisch",
+      "Sie reist ins Ausland"
+    ],
+    "correct": 0,
+    "passage": "Maria lebt in einer kleinen Stadt. Unter der Woche arbeitet sie in einer Bibliothek. Am Wochenende besucht sie ihre Großmutter und liest mit ihr."
+  },
+  {
+    "id": "de-47",
+    "type": "reading",
+    "level": "B1",
+    "question": "Warum wurde der Flug annulliert?",
+    "options": [
+      "Schlechtes Wetter",
+      "Technische Probleme",
+      "Streik",
+      "Wenige Verkäufe"
+    ],
+    "correct": 0,
+    "passage": "Passagiere warteten stundenlang, bis die Airline mitteilte, dass dichter Nebel die Landung unsicher machte. Alle Flüge wurden bis zum Morgen gestrichen."
+  },
+  {
+    "id": "de-48",
+    "type": "reading",
+    "level": "B1",
+    "question": "Was ist die Hauptidee?",
+    "options": [
+      "Recycling reduziert Abfall",
+      "Plastik ist billiger",
+      "Städte wachsen",
+      "Energiepreise steigen"
+    ],
+    "correct": 0,
+    "passage": "Gemeinden, die Papier, Glas und Metall recyceln, schicken viel weniger Material auf Deponien. Das schützt die Umwelt."
+  },
+  {
+    "id": "de-49",
+    "type": "reading",
+    "level": "B2",
+    "question": "Was lässt sich über Dr. Evans schließen?",
+    "options": [
+      "Sie schätzt evidenzbasierte Entscheidungen",
+      "Sie mag keine Teamarbeit",
+      "Sie meidet Forschung",
+      "Sie bevorzugt schnelle Lösungen"
+    ],
+    "correct": 0,
+    "passage": "Dr. Evans bestand darauf, jeden Datensatz zu prüfen, bevor sie den Behandlungsplan genehmigte. Kollegen lobten ihre Geduld und Gründlichkeit."
+  },
+  {
+    "id": "de-50",
+    "type": "reading",
+    "level": "C1",
+    "question": "Der Ton des Autors ist am besten:",
+    "options": [
+      "kritisch, aber konstruktiv",
+      "begeistert",
+      "gleichgültig",
+      "humorvoll"
+    ],
+    "correct": 0,
+    "passage": "Obwohl die Politik lobenswerte Ziele hat, offenbart ihre Umsetzung besorgniserregende Lücken, die Führungskräfte beheben müssen."
+  },
+  {
+    "id": "de-51",
+    "type": "completion",
+    "level": "A1",
+    "question": "Ich möchte ___ Wasser, bitte.",
+    "options": [
+      "etwas",
+      "viele",
+      "wenige",
+      "keine"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "de-52",
+    "type": "completion",
+    "level": "A2",
+    "question": "Sie ist gut ___ Mathematik.",
+    "options": [
+      "in",
+      "an",
+      "auf",
+      "für"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "de-53",
+    "type": "completion",
+    "level": "A2",
+    "question": "Wir freuen uns darauf, Sie bald ___ .",
+    "options": [
+      "zu sehen",
+      "sehen",
+      "gesehen",
+      "sieht"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "de-54",
+    "type": "completion",
+    "level": "B1",
+    "question": "Das Meeting wurde wegen des Sturms ___ .",
+    "options": [
+      "abgesagt",
+      "abgesagte",
+      "absagen",
+      "sagt ab"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "de-55",
+    "type": "completion",
+    "level": "B1",
+    "question": "Er gelang es, den Vorstand ___ .",
+    "options": [
+      "zu überzeugen",
+      "überzeugen",
+      "überzeugte",
+      "überzeugend"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "de-56",
+    "type": "completion",
+    "level": "B2",
+    "question": "Die Beweise deuten ___ eine andere Schlussfolgerung.",
+    "options": [
+      "auf",
+      "an",
+      "in",
+      "für"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "de-57",
+    "type": "completion",
+    "level": "B2",
+    "question": "Sie übernahm ___ Rolle der Teamleiterin.",
+    "options": [
+      "die",
+      "der",
+      "den",
+      "dem"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "de-58",
+    "type": "completion",
+    "level": "C1",
+    "question": "Die Ergebnisse sind konsistent ___ früheren Studien.",
+    "options": [
+      "mit",
+      "zu",
+      "für",
+      "von"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "de-59",
+    "type": "completion",
+    "level": "C1",
+    "question": "Er wurde wegen Fahrlässigkeit ___ .",
+    "options": [
+      "angeklagt",
+      "anklagte",
+      "anklagen",
+      "anklagend"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "de-60",
+    "type": "completion",
+    "level": "B1",
+    "question": "Bitte mach das Licht ___, wenn du gehst.",
+    "options": [
+      "aus",
+      "an",
+      "auf",
+      "zu"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "de-61",
+    "type": "usage",
+    "level": "A2",
+    "question": "Wählen Sie den richtigen Satz:",
+    "options": [
+      "Sie mag kein scharfes Essen.",
+      "Sie mag nicht scharfes Essen.",
+      "Sie mag keinen scharfes Essen.",
+      "Sie mag nicht scharfe Essen."
+    ],
+    "correct": 0
+  },
+  {
+    "id": "de-62",
+    "type": "usage",
+    "level": "A2",
+    "question": "Wählen Sie den richtigen Satz:",
+    "options": [
+      "Es gibt drei Stühle im Zimmer.",
+      "Es gibt drei Stuhl im Zimmer.",
+      "Es sind drei Stühle im Zimmer.",
+      "Es gibt drei Stuhle im Zimmer."
+    ],
+    "correct": 0
+  },
+  {
+    "id": "de-63",
+    "type": "usage",
+    "level": "B1",
+    "question": "Wählen Sie den richtigen Satz:",
+    "options": [
+      "Keine der Antworten ist richtig.",
+      "Keine der Antworten sind richtig.",
+      "Keiner Antworten ist richtig.",
+      "Keine Antwort ist richtig sind."
+    ],
+    "correct": 0
+  },
+  {
+    "id": "de-64",
+    "type": "usage",
+    "level": "B1",
+    "question": "Wählen Sie den richtigen Satz:",
+    "options": [
+      "Jeder Student hat ein Zertifikat erhalten.",
+      "Jeder Studenten haben ein Zertifikat erhalten.",
+      "Jeder Student haben ein Zertifikat erhalten.",
+      "Jede Student hat ein Zertifikat erhalten."
+    ],
+    "correct": 0
+  },
+  {
+    "id": "de-65",
+    "type": "usage",
+    "level": "B2",
+    "question": "Wählen Sie den richtigen Satz:",
+    "options": [
+      "Die Daten deuten auf einen neuen Trend hin.",
+      "Die Daten deutet auf einen neuen Trend hin.",
+      "Die Datens deuten auf einen neuen Trend hin.",
+      "Die Daten deutend auf einen neuen Trend hin."
+    ],
+    "correct": 0
+  },
+  {
+    "id": "de-66",
+    "type": "usage",
+    "level": "B2",
+    "question": "Wählen Sie den richtigen Satz:",
+    "options": [
+      "Nachdem sie den Bericht fertiggestellt hatte, schickte sie ihn an den Kunden.",
+      "Nachdem der Bericht fertiggestellt war, schickte sie ihn an den Kunden.",
+      "Fertig den Bericht, schickte sie an den Kunden.",
+      "Fertiggestellt den Bericht, wurde an den Kunden geschickt."
+    ],
+    "correct": 0
+  },
+  {
+    "id": "de-67",
+    "type": "usage",
+    "level": "C1",
+    "question": "Wählen Sie den richtigen Satz:",
+    "options": [
+      "Die Zahl der Bewerber ist gestiegen.",
+      "Die Zahl der Bewerber sind gestiegen.",
+      "Eine Zahl von Bewerber ist gestiegen.",
+      "Die Zahl der Bewerber sind gestiegen worden."
+    ],
+    "correct": 0
+  },
+  {
+    "id": "de-68",
+    "type": "usage",
+    "level": "C1",
+    "question": "Wählen Sie den richtigen Satz:",
+    "options": [
+      "Wen haben Sie zum Seminar eingeladen?",
+      "Wer haben Sie zum Seminar eingeladen?",
+      "Wen haben Sie zum Seminar einladen?",
+      "Wer haben Sie zum Seminar einladen?"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "de-69",
+    "type": "usage",
+    "level": "B1",
+    "question": "Wählen Sie den richtigen Satz:",
+    "options": [
+      "Ich wohne hier seit 2018.",
+      "Ich wohne hier seit 2018 Jahr.",
+      "Ich wohne hier von 2018.",
+      "Ich wohne hier seit dem 2018."
+    ],
+    "correct": 0
+  },
+  {
+    "id": "de-70",
+    "type": "usage",
+    "level": "A2",
+    "question": "Wählen Sie den richtigen Satz:",
+    "options": [
+      "Kannst du mir bei dieser Übung helfen?",
+      "Kannst du mir bei diesen Übung helfen?",
+      "Kannst du mir helfen bei dieser Übung zu?",
+      "Kannst du mir helfen mit dieser Übung?"
+    ],
+    "correct": 0
+  }
+]

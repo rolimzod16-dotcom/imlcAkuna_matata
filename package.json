@@ -1,0 +1,26 @@
+{
+  "name": "imlc-website",
+  "private": true,
+  "version": "1.0.0",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "server": "node server/index.js",
+    "start": "node server/index.js",
+    "postinstall": "node -e \"require('fs').mkdirSync('uploads',{recursive:true})\"",
+    "admin": "node server/index.js",
+    "generate-questions": "node server/generate-questions.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2"
+  },
+  "devDependencies": {
+    "vite": "^6.3.5"
+  }
+}

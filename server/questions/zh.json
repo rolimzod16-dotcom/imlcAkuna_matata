@@ -1,0 +1,917 @@
+[
+  {
+    "id": "zh-01",
+    "type": "grammar",
+    "level": "A1",
+    "question": "她___学生。",
+    "options": [
+      "是",
+      "有",
+      "在",
+      "去"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "zh-02",
+    "type": "grammar",
+    "level": "A1",
+    "question": "我每天早上___咖啡。",
+    "options": [
+      "喝",
+      "喝了",
+      "在喝",
+      "喝过"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "zh-03",
+    "type": "grammar",
+    "level": "A1",
+    "question": "我们___杜尚别。",
+    "options": [
+      "住在",
+      "住在的",
+      "住",
+      "住了"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "zh-04",
+    "type": "grammar",
+    "level": "A1",
+    "question": "你___英语吗？",
+    "options": [
+      "会说",
+      "说",
+      "说了",
+      "在说"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "zh-05",
+    "type": "grammar",
+    "level": "A1",
+    "question": "他坐公交车___学校。",
+    "options": [
+      "去",
+      "来",
+      "到",
+      "在"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "zh-06",
+    "type": "grammar",
+    "level": "A2",
+    "question": "昨天我___作业。",
+    "options": [
+      "做了",
+      "做",
+      "在做",
+      "要做"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "zh-07",
+    "type": "grammar",
+    "level": "A2",
+    "question": "她从来没___这里。",
+    "options": [
+      "住过",
+      "住",
+      "在住",
+      "住了"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "zh-08",
+    "type": "grammar",
+    "level": "A2",
+    "question": "如果下雨，我们___家里。",
+    "options": [
+      "就待在",
+      "待在",
+      "待了",
+      "要待"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "zh-09",
+    "type": "grammar",
+    "level": "A2",
+    "question": "这本书比那本___。",
+    "options": [
+      "更有意思",
+      "有意思",
+      "最有意思",
+      "意思"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "zh-10",
+    "type": "grammar",
+    "level": "A2",
+    "question": "我正在看书的时候，他___来了。",
+    "options": [
+      "突然",
+      "已经",
+      "再",
+      "又"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "zh-11",
+    "type": "grammar",
+    "level": "B1",
+    "question": "到明年，我___学位。",
+    "options": [
+      "就完成",
+      "完成了",
+      "完成",
+      "在完成"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "zh-12",
+    "type": "grammar",
+    "level": "B1",
+    "question": "报告昨天___经理写好了。",
+    "options": [
+      "被",
+      "把",
+      "让",
+      "给"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "zh-13",
+    "type": "grammar",
+    "level": "B1",
+    "question": "她建议早点___。",
+    "options": [
+      "出发",
+      "出发了",
+      "出发的",
+      "要出发"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "zh-14",
+    "type": "grammar",
+    "level": "B1",
+    "question": "我希望我___更多时间。",
+    "options": [
+      "有",
+      "有了",
+      "会有",
+      "要有"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "zh-15",
+    "type": "grammar",
+    "level": "B1",
+    "question": "他否认___钱。",
+    "options": [
+      "拿了",
+      "拿",
+      "在拿",
+      "要拿"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "zh-16",
+    "type": "grammar",
+    "level": "B2",
+    "question": "我刚关上门，电话___响了。",
+    "options": [
+      "就",
+      "才",
+      "又",
+      "还"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "zh-17",
+    "type": "grammar",
+    "level": "B2",
+    "question": "他不仅迟到，___忘了文件。",
+    "options": [
+      "还",
+      "也",
+      "又",
+      "就"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "zh-18",
+    "type": "grammar",
+    "level": "B2",
+    "question": "这个___延期的项目终于启动了。",
+    "options": [
+      "被",
+      "把",
+      "让",
+      "给"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "zh-19",
+    "type": "grammar",
+    "level": "B2",
+    "question": "我宁愿你___在这里吸烟。",
+    "options": [
+      "不要",
+      "没",
+      "别",
+      "不"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "zh-20",
+    "type": "grammar",
+    "level": "B2",
+    "question": "我们刚到，___开始下雨了。",
+    "options": [
+      "就",
+      "才",
+      "又",
+      "还"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "zh-21",
+    "type": "grammar",
+    "level": "C1",
+    "question": "委员会建议___他解雇。",
+    "options": [
+      "应该",
+      "会",
+      "要",
+      "了"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "zh-22",
+    "type": "grammar",
+    "level": "C1",
+    "question": "___这种情况，结果是可预见的。",
+    "options": [
+      "鉴于",
+      "关于",
+      "由于",
+      "根据"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "zh-23",
+    "type": "grammar",
+    "level": "C1",
+    "question": "他们刚发布消息，股票___下跌。",
+    "options": [
+      "就",
+      "才",
+      "又",
+      "还"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "zh-24",
+    "type": "grammar",
+    "level": "C1",
+    "question": "这个提议无异于___认罪。",
+    "options": [
+      "承认",
+      "承认的",
+      "承认了",
+      "要承认"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "zh-25",
+    "type": "grammar",
+    "level": "C1",
+    "question": "要不是她的帮助，我们___成功。",
+    "options": [
+      "不会",
+      "没",
+      "不",
+      "别"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "zh-26",
+    "type": "vocabulary",
+    "level": "A1",
+    "question": "买食物的地方：",
+    "options": [
+      "超市",
+      "图书馆",
+      "医院",
+      "机场"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "zh-27",
+    "type": "vocabulary",
+    "level": "A1",
+    "question": "“热”的反义词是：",
+    "options": [
+      "冷",
+      "暖",
+      "凉",
+      "湿"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "zh-28",
+    "type": "vocabulary",
+    "level": "A1",
+    "question": "用来写字的东西：",
+    "options": [
+      "笔",
+      "椅子",
+      "门",
+      "窗户"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "zh-29",
+    "type": "vocabulary",
+    "level": "A2",
+    "question": "“推迟”的意思是：",
+    "options": [
+      "延期",
+      "取消",
+      "完成",
+      "开始"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "zh-30",
+    "type": "vocabulary",
+    "level": "A2",
+    "question": "“收据”是：",
+    "options": [
+      "付款凭证",
+      "一种食物",
+      "车票",
+      "工作邀请"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "zh-31",
+    "type": "vocabulary",
+    "level": "A2",
+    "question": "“慷慨”的意思是：",
+    "options": [
+      "愿意给予",
+      "很生气",
+      "很累",
+      "不诚实"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "zh-32",
+    "type": "vocabulary",
+    "level": "B1",
+    "question": "“可靠”的意思是：",
+    "options": [
+      "值得信赖",
+      "昂贵",
+      "临时",
+      "可选"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "zh-33",
+    "type": "vocabulary",
+    "level": "B1",
+    "question": "“分配资源”的意思是：",
+    "options": [
+      "分配",
+      "销毁",
+      "忽视",
+      "借用"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "zh-34",
+    "type": "vocabulary",
+    "level": "B1",
+    "question": "“后果”的意思是：",
+    "options": [
+      "结果",
+      "开始",
+      "许可",
+      "方法"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "zh-35",
+    "type": "vocabulary",
+    "level": "B1",
+    "question": "“可行”的意思是：",
+    "options": [
+      "可能",
+      "非法",
+      "紧急",
+      "脆弱"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "zh-36",
+    "type": "vocabulary",
+    "level": "B2",
+    "question": "“模糊”的意思是：",
+    "options": [
+      "不清楚",
+      "明显",
+      "最终",
+      "有害"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "zh-37",
+    "type": "vocabulary",
+    "level": "B2",
+    "question": "“缓解”的意思是：",
+    "options": [
+      "减轻",
+      "加速",
+      "逃避付款",
+      "确认"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "zh-38",
+    "type": "vocabulary",
+    "level": "B2",
+    "question": "“仔细审查”的意思是：",
+    "options": [
+      "仔细检查",
+      "完全忽视",
+      "公开表扬",
+      "快速出售"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "zh-39",
+    "type": "vocabulary",
+    "level": "B2",
+    "question": "“务实”的意思是：",
+    "options": [
+      "实际",
+      "感性",
+      "理论",
+      "浪漫"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "zh-40",
+    "type": "vocabulary",
+    "level": "B2",
+    "question": "“不可避免”的意思是：",
+    "options": [
+      "无法避免",
+      "不太可能",
+      "暂时",
+      "自愿"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "zh-41",
+    "type": "vocabulary",
+    "level": "C1",
+    "question": "“短暂”的意思是：",
+    "options": [
+      "短命",
+      "永恒",
+      "强大",
+      "隐藏"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "zh-42",
+    "type": "vocabulary",
+    "level": "C1",
+    "question": "“无处不在”的意思是：",
+    "options": [
+      "到处都有",
+      "极其罕见",
+      "完全合法",
+      "私人"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "zh-43",
+    "type": "vocabulary",
+    "level": "C1",
+    "question": "“谨慎”的意思是：",
+    "options": [
+      "小心",
+      "鲁莽",
+      "快乐",
+      "天真"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "zh-44",
+    "type": "vocabulary",
+    "level": "C1",
+    "question": "“多产”的意思是：",
+    "options": [
+      "高产",
+      "沉默",
+      "敌对",
+      "脆弱"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "zh-45",
+    "type": "vocabulary",
+    "level": "C1",
+    "question": "“表面上的”意思是：",
+    "options": [
+      "表面上",
+      "秘密",
+      "真正",
+      "微小"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "zh-46",
+    "type": "reading",
+    "level": "A2",
+    "question": "玛丽亚周末做什么？",
+    "options": [
+      "看望奶奶",
+      "在咖啡馆工作",
+      "学法语",
+      "出国旅行"
+    ],
+    "correct": 0,
+    "passage": "玛丽亚住在一个小镇。平日她在图书馆工作。周末她去看望奶奶，一起读书。"
+  },
+  {
+    "id": "zh-47",
+    "type": "reading",
+    "level": "B1",
+    "question": "航班为什么取消？",
+    "options": [
+      "天气不好",
+      "技术问题",
+      "员工罢工",
+      "售票少"
+    ],
+    "correct": 0,
+    "passage": "乘客等了几个小时，航空公司宣布浓雾使降落不安全。所有航班取消到早上。"
+  },
+  {
+    "id": "zh-48",
+    "type": "reading",
+    "level": "B1",
+    "question": "主要观点是什么？",
+    "options": [
+      "回收减少垃圾",
+      "塑料更便宜",
+      "城市在增长",
+      "能源价格上涨"
+    ],
+    "correct": 0,
+    "passage": "回收纸张、玻璃和金属的社区送往垃圾场的材料少得多。这保护环境并节约资源。"
+  },
+  {
+    "id": "zh-49",
+    "type": "reading",
+    "level": "B2",
+    "question": "关于埃文斯医生可以推断什么？",
+    "options": [
+      "她重视循证决策",
+      "她不喜欢团队合作",
+      "她回避研究",
+      "她喜欢快速解决"
+    ],
+    "correct": 0,
+    "passage": "埃文斯医生坚持在批准治疗方案前审查每个数据集。同事称赞她的耐心和严谨。"
+  },
+  {
+    "id": "zh-50",
+    "type": "reading",
+    "level": "C1",
+    "question": "作者的语气最好描述为：",
+    "options": [
+      "批评但建设性",
+      "热情",
+      "冷漠",
+      "幽默"
+    ],
+    "correct": 0,
+    "passage": "虽然该政策目标值得称赞，但其实施暴露了令人担忧的缺口，领导者在宣称成功前必须解决。"
+  },
+  {
+    "id": "zh-51",
+    "type": "completion",
+    "level": "A1",
+    "question": "请给我___水。",
+    "options": [
+      "一点",
+      "很多",
+      "几个",
+      "很少"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "zh-52",
+    "type": "completion",
+    "level": "A2",
+    "question": "她擅长___数学。",
+    "options": [
+      "—",
+      "的",
+      "在",
+      "对"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "zh-53",
+    "type": "completion",
+    "level": "A2",
+    "question": "我们期待很快___您。",
+    "options": [
+      "见到",
+      "看见",
+      "看到",
+      "见了"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "zh-54",
+    "type": "completion",
+    "level": "B1",
+    "question": "会议因暴风雨___了。",
+    "options": [
+      "取消",
+      "取消了",
+      "在取消",
+      "要取消"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "zh-55",
+    "type": "completion",
+    "level": "B1",
+    "question": "他成功___了董事会。",
+    "options": [
+      "说服",
+      "说服了",
+      "在说服",
+      "要说服"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "zh-56",
+    "type": "completion",
+    "level": "B2",
+    "question": "证据指向___不同的结论。",
+    "options": [
+      "一个",
+      "的",
+      "了",
+      "在"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "zh-57",
+    "type": "completion",
+    "level": "B2",
+    "question": "她承担了团队领导的___。",
+    "options": [
+      "角色",
+      "工作",
+      "任务",
+      "职位"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "zh-58",
+    "type": "completion",
+    "level": "C1",
+    "question": "发现与早期研究___。",
+    "options": [
+      "一致",
+      "相同",
+      "符合",
+      "一样"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "zh-59",
+    "type": "completion",
+    "level": "C1",
+    "question": "他被指控___。",
+    "options": [
+      "疏忽",
+      "疏忽的",
+      "疏忽了",
+      "疏忽罪"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "zh-60",
+    "type": "completion",
+    "level": "B1",
+    "question": "离开时请把灯___。",
+    "options": [
+      "关掉",
+      "关了",
+      "关闭",
+      "关"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "zh-61",
+    "type": "usage",
+    "level": "A2",
+    "question": "选择正确的句子：",
+    "options": [
+      "她不喜欢辣的食物。",
+      "她不喜欢辣的的食物。",
+      "她没喜欢辣的食物。",
+      "她不喜欢辣食物。"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "zh-62",
+    "type": "usage",
+    "level": "A2",
+    "question": "选择正确的句子：",
+    "options": [
+      "房间里有三把椅子。",
+      "房间里有三椅子。",
+      "房间有三把的椅子。",
+      "房间里三把椅子有。"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "zh-63",
+    "type": "usage",
+    "level": "B1",
+    "question": "选择正确的句子：",
+    "options": [
+      "两个答案都不对。",
+      "两个答案都不对了。",
+      "两个答案不对都。",
+      "都不对两个答案。"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "zh-64",
+    "type": "usage",
+    "level": "B1",
+    "question": "选择正确的句子：",
+    "options": [
+      "每个学生都收到了证书。",
+      "每个学生收到了证书都。",
+      "每个学生们收到了证书。",
+      "每个学生都收到证书了都。"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "zh-65",
+    "type": "usage",
+    "level": "B2",
+    "question": "选择正确的句子：",
+    "options": [
+      "数据表明了一种新趋势。",
+      "数据表明了的一种新趋势。",
+      "数据表明新趋势了一种。",
+      "数据表明了新趋势一种。"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "zh-66",
+    "type": "usage",
+    "level": "B2",
+    "question": "选择正确的句子：",
+    "options": [
+      "完成报告后，她把它发给了客户。",
+      "完成报告后，它被发给了客户。",
+      "报告完成后，客户从她收到了。",
+      "完成了报告，她发给客户它。"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "zh-67",
+    "type": "usage",
+    "level": "C1",
+    "question": "选择正确的句子：",
+    "options": [
+      "申请人数增加了。",
+      "申请人数增加。",
+      "申请的人数增加了都。",
+      "人数申请增加了。"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "zh-68",
+    "type": "usage",
+    "level": "C1",
+    "question": "选择正确的句子：",
+    "options": [
+      "你邀请了谁来研讨会？",
+      "你邀请谁来了研讨会？",
+      "你邀请了谁来了研讨会吗？",
+      "谁你邀请了来研讨会？"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "zh-69",
+    "type": "usage",
+    "level": "B1",
+    "question": "选择正确的句子：",
+    "options": [
+      "我从2018年就住在这里。",
+      "我住在这里从2018年。",
+      "我2018年从这里住。",
+      "我住在从这里2018年。"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "zh-70",
+    "type": "usage",
+    "level": "A2",
+    "question": "选择正确的句子：",
+    "options": [
+      "你能帮我做这道练习吗？",
+      "你能帮我做这练习吗道？",
+      "你能帮助我这道练习吗？",
+      "你帮我能做这道练习吗？"
+    ],
+    "correct": 0
+  }
+]

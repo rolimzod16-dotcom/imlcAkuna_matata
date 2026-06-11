@@ -1,0 +1,428 @@
+{
+  "settings": {
+    "centerName": {
+      "ru": "Международный центр современных языков",
+      "tj": "Маркази байналмилалии забонҳои муосир",
+      "en": "International Modern Language Center"
+    },
+    "phone": "+992 48 701 2345",
+    "whatsapp": "+992487012345",
+    "email": "info@imlc.tj",
+    "address": {
+      "ru": "ул. Рудаки 42, Душанбе, Таджикистан",
+      "tj": "кӯчаи Рӯдакӣ 42, Душанбе, Тоҷикистон",
+      "en": "42 Rudaki St, Dushanbe, Tajikistan"
+    },
+    "social": {
+      "whatsapp": "https://wa.me/992487012345",
+      "telegram": "https://t.me/imlc_dushanbe",
+      "facebook": "",
+      "instagram": ""
+    }
+  },
+  "seo": {
+    "index": {
+      "title": {
+        "ru": "IMLC — Языковой центр в Душанбе",
+        "tj": "IMLC — Маркази забонӣ дар Душанбе",
+        "en": "IMLC — Language Center in Dushanbe"
+      },
+      "description": {
+        "ru": "Ведущая языковая школа в Душанбе",
+        "tj": "Мактаби пешбари забонӣ дар Душанбе",
+        "en": "Leading language school in Dushanbe"
+      },
+      "keywords": {
+        "ru": "языковой центр, IELTS, Душанбе",
+        "tj": "маркази забонӣ, IELTS, Душанбе",
+        "en": "language center, IELTS, Dushanbe"
+      }
+    },
+    "courses": {
+      "title": {
+        "ru": "Курсы — IMLC",
+        "tj": "Курсҳо — IMLC",
+        "en": "Courses — IMLC"
+      },
+      "description": {
+        "ru": "Курсы английского, русского, китайского, немецкого",
+        "tj": "Курсҳои англисӣ, русӣ, хитоӣ, олмонӣ",
+        "en": "English, Russian, Chinese, German courses"
+      },
+      "keywords": {
+        "ru": "курсы языков",
+        "tj": "курсҳои забон",
+        "en": "language courses"
+      }
+    },
+    "teachers": {
+      "title": {
+        "ru": "Преподаватели — IMLC",
+        "tj": "Муаллимон — IMLC",
+        "en": "Teachers — IMLC"
+      },
+      "description": {
+        "ru": "Профессиональные преподаватели IMLC",
+        "tj": "Муаллимони касбии IMLC",
+        "en": "Professional IMLC teachers"
+      },
+      "keywords": {
+        "ru": "преподаватели",
+        "tj": "муаллимон",
+        "en": "teachers"
+      }
+    },
+    "contact": {
+      "title": {
+        "ru": "Контакты — IMLC",
+        "tj": "Тамос — IMLC",
+        "en": "Contact — IMLC"
+      },
+      "description": {
+        "ru": "Свяжитесь с IMLC",
+        "tj": "Бо IMLC тамос гиред",
+        "en": "Contact IMLC"
+      },
+      "keywords": {
+        "ru": "контакты",
+        "tj": "тамос",
+        "en": "contact"
+      }
+    },
+    "about": {
+      "title": { "ru": "О нас — IMLC", "tj": "Дар бораи мо — IMLC", "en": "About Us — IMLC" },
+      "description": { "ru": "Об IMLC — история, миссия, методика обучения", "tj": "Дар бораи IMLC — таърих, миссия, усул", "en": "About IMLC — history, mission, teaching methodology" },
+      "keywords": { "ru": "языковой центр Таджикистан", "tj": "маркази забонӣ Тоҷикистон", "en": "language center Tajikistan" }
+    },
+    "exams": {
+      "title": { "ru": "IELTS и TOEFL — IMLC", "tj": "IELTS ва TOEFL — IMLC", "en": "IELTS & TOEFL — IMLC" },
+      "description": { "ru": "Подготовка к IELTS и TOEFL в Душанбе", "tj": "Омодагии IELTS ва TOEFL дар Душанбе", "en": "IELTS and TOEFL preparation in Dushanbe" },
+      "keywords": { "ru": "IELTS Душанбе", "tj": "IELTS Душанбе", "en": "IELTS Dushanbe" }
+    },
+    "studyAbroad": {
+      "title": { "ru": "Обучение за рубежом — IMLC", "tj": "Таҳсил дар хориҷа — IMLC", "en": "Study Abroad — IMLC" },
+      "description": { "ru": "Поступление в университеты мира", "tj": "Қабул ба донишгоҳҳои ҷаҳон", "en": "University admissions worldwide" },
+      "keywords": { "ru": "обучение за рубежом", "tj": "таҳсил дар хориҷа", "en": "study abroad" }
+    }
+  },
+  "pricing": {
+    "group": 300,
+    "individual": 600,
+    "ielts": 1000,
+    "toefl": 1000,
+    "currency": "TJS",
+    "schedule": "3 lessons per week"
+  },
+  "stats": {
+    "totalStudents": 8500,
+    "activeStudents": 2400,
+    "teachers": 40,
+    "partners": 120,
+    "ieltsPass": "94%"
+  },
+  "courses": [
+    {
+      "id": "a199a13f-370f-4b9f-bda6-930b16e14872",
+      "slug": "english",
+      "flag": "🇬🇧",
+      "image": "",
+      "groupPrice": 300,
+      "individualPrice": 600,
+      "schedule": "3×/week",
+      "active": true,
+      "i18n": {
+        "ru": {
+          "name": "Английский",
+          "desc": "От A1 до C2, IELTS и TOEFL"
+        },
+        "tj": {
+          "name": "Англисӣ",
+          "desc": "Аз A1 то C2, IELTS ва TOEFL"
+        },
+        "en": {
+          "name": "English",
+          "desc": "A1 to C2, IELTS and TOEFL"
+        }
+      }
+    },
+    {
+      "id": "9c7854d1-3ae0-4508-ad29-60d9a4ed3579",
+      "slug": "russian",
+      "flag": "🇷🇺",
+      "image": "",
+      "groupPrice": 300,
+      "individualPrice": 600,
+      "schedule": "3×/week",
+      "active": true,
+      "i18n": {
+        "ru": {
+          "name": "Русский",
+          "desc": "Общий и академический русский"
+        },
+        "tj": {
+          "name": "Русӣ",
+          "desc": "Забони умумӣ ва академик"
+        },
+        "en": {
+          "name": "Russian",
+          "desc": "General and academic Russian"
+        }
+      }
+    },
+    {
+      "id": "5934464b-bfa9-4c48-98b3-eac558c958a7",
+      "slug": "chinese",
+      "flag": "🇨🇳",
+      "image": "",
+      "groupPrice": 300,
+      "individualPrice": 600,
+      "schedule": "3×/week",
+      "active": true,
+      "i18n": {
+        "ru": {
+          "name": "Китайский",
+          "desc": "HSK подготовка"
+        },
+        "tj": {
+          "name": "Хитоӣ",
+          "desc": "Омодагии HSK"
+        },
+        "en": {
+          "name": "Chinese",
+          "desc": "HSK preparation"
+        }
+      }
+    },
+    {
+      "id": "3df803bb-d0b5-4c53-a1f0-668dc88bff77",
+      "slug": "german",
+      "flag": "🇩🇪",
+      "image": "",
+      "groupPrice": 300,
+      "individualPrice": 600,
+      "schedule": "3×/week",
+      "active": true,
+      "i18n": {
+        "ru": {
+          "name": "Немецкий",
+          "desc": "Goethe и TestDaF"
+        },
+        "tj": {
+          "name": "Олмонӣ",
+          "desc": "Goethe ва TestDaF"
+        },
+        "en": {
+          "name": "German",
+          "desc": "Goethe and TestDaF"
+        }
+      }
+    }
+  ],
+  "teachers": [
+    {
+      "id": "ae77efd3-bc0c-411c-870c-3b566f54152a",
+      "slug": "james",
+      "photo": "https://images.unsplash.com/photo-1560250097-0b93528c311a?w=400&q=80",
+      "tags": [
+        "English",
+        "IELTS"
+      ],
+      "qualifications": "CELTA, IELTS Examiner",
+      "experience": "12 years",
+      "active": true,
+      "i18n": {
+        "ru": {
+          "name": "Джеймс Митчелл",
+          "role": "Руководитель английского / Экзаменатор IELTS",
+          "bio": "CELTA, 12 лет опыта, экзаменатор IELTS."
+        },
+        "tj": {
+          "name": "Ҷеймс Митчелл",
+          "role": "Сардори англисӣ / Муайянкунандаи IELTS",
+          "bio": "CELTA, 12 сол таҷриба."
+        },
+        "en": {
+          "name": "James Mitchell",
+          "role": "Head of English / IELTS Examiner",
+          "bio": "CELTA, 12 years experience."
+        }
+      }
+    },
+    {
+      "id": "6c933de2-bb55-437d-8334-9d9eb1caf3d7",
+      "slug": "sarah",
+      "photo": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=400&q=80",
+      "tags": [
+        "Chinese",
+        "HSK"
+      ],
+      "qualifications": "HSK Senior Examiner",
+      "experience": "10 years",
+      "active": true,
+      "i18n": {
+        "ru": {
+          "name": "Сара Чен",
+          "role": "Руководитель китайского / HSK",
+          "bio": "Носитель языка, HSK старший экзаменатор."
+        },
+        "tj": {
+          "name": "Сара Чен",
+          "role": "Сардори хитоӣ / HSK",
+          "bio": "Гӯйандаи забони аслӣ."
+        },
+        "en": {
+          "name": "Sarah Chen",
+          "role": "Head of Chinese / HSK",
+          "bio": "Native speaker, HSK senior examiner."
+        }
+      }
+    },
+    {
+      "id": "25960ce9-2447-42d1-8f6d-6a451c47918d",
+      "slug": "elena",
+      "photo": "https://images.unsplash.com/photo-1580489944761-15a19d654956?w=400&q=80",
+      "tags": [
+        "Russian",
+        "German"
+      ],
+      "qualifications": "TORFL, Goethe",
+      "experience": "15 years",
+      "active": true,
+      "i18n": {
+        "ru": {
+          "name": "Елена Петрова",
+          "role": "Русский и немецкий / TORFL",
+          "bio": "15 лет преподавания, сертификаты TORFL и Goethe."
+        },
+        "tj": {
+          "name": "Елена Петрова",
+          "role": "Русӣ ва олмонӣ",
+          "bio": "15 сол таҷриба."
+        },
+        "en": {
+          "name": "Elena Petrova",
+          "role": "Russian & German",
+          "bio": "15 years teaching experience."
+        }
+      }
+    }
+  ],
+  "testimonials": [
+    {
+      "id": "6f389523-0d04-4fdd-a348-beee80731dd9",
+      "photo": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=200&q=80",
+      "rating": 5,
+      "active": true,
+      "i18n": {
+        "ru": {
+          "quote": "Через три месяца в IMLC я получила IELTS Band 7,5.",
+          "name": "Фируза Ахмади",
+          "role": "Студентка IELTS"
+        },
+        "tj": {
+          "quote": "Тавассути се моҳ IELTS Band 7,5 гирифтам.",
+          "name": "Фируза Аҳмадӣ",
+          "role": "Хонандаи IELTS"
+        },
+        "en": {
+          "quote": "After three months I got IELTS Band 7.5.",
+          "name": "Firuza Ahmadi",
+          "role": "IELTS Student"
+        }
+      }
+    },
+    {
+      "id": "98a82d02-ef1b-4613-ac18-5bf114f61dd9",
+      "photo": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=200&q=80",
+      "rating": 5,
+      "active": true,
+      "i18n": {
+        "ru": {
+          "quote": "Дочь за год сдала HSK уровень 2.",
+          "name": "Камол Рахимов",
+          "role": "Родитель"
+        },
+        "tj": {
+          "quote": "Духтарам дар як сол HSK сатҳи 2.",
+          "name": "Камол Рахимов",
+          "role": "Волид"
+        },
+        "en": {
+          "quote": "My daughter passed HSK level 2 in one year.",
+          "name": "Kamol Rakhimov",
+          "role": "Parent"
+        }
+      }
+    },
+    {
+      "id": "69f4266c-1420-4c92-9145-2b5f25de1529",
+      "photo": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=200&q=80",
+      "rating": 5,
+      "active": true,
+      "i18n": {
+        "ru": {
+          "quote": "IMLC помог получить стипендию в Южной Корее.",
+          "name": "Нодира Сафарова",
+          "role": "Стипендиат"
+        },
+        "tj": {
+          "quote": "IMLC ба стипендия дар Корея кӯмак кард.",
+          "name": "Нодира Сафарова",
+          "role": "Стипендиат"
+        },
+        "en": {
+          "quote": "IMLC helped me get a scholarship in Korea.",
+          "name": "Nodira Safarova",
+          "role": "Scholarship recipient"
+        }
+      }
+    }
+  ],
+  "partners": [
+    {
+      "id": "561d3f37-2525-440b-9018-8c263b239f16",
+      "name": "University of Warsaw",
+      "logo": "",
+      "url": "https://www.uw.edu.pl",
+      "order": 0
+    },
+    {
+      "id": "05165bd1-7c61-4306-83e1-c54cfe717511",
+      "name": "Seoul National University",
+      "logo": "",
+      "url": "https://www.snu.ac.kr",
+      "order": 1
+    },
+    {
+      "id": "cac73c85-02cb-438e-ba9d-95f07532c75b",
+      "name": "Goethe-Institut",
+      "logo": "",
+      "url": "https://www.goethe.de",
+      "order": 2
+    }
+  ],
+  "media": [],
+  "translations": {
+    "ru": {},
+    "tj": {},
+    "en": {}
+  },
+  "partnersSection": {
+    "label": {
+      "ru": "Партнёры",
+      "tj": "Шарикҳо",
+      "en": "Partners"
+    },
+    "title": {
+      "ru": "Наши партнёры",
+      "tj": "Шарикони мо",
+      "en": "Our Partners"
+    },
+    "desc": {
+      "ru": "Мы сотрудничаем с ведущими университетами и организациями по всему миру.",
+      "tj": "Мо бо донишгоҳҳои пешбар ва ташкилотҳои ҷаҳонӣ ҳамкорӣ мекунем.",
+      "en": "We partner with leading universities and organizations worldwide."
+    }
+  },
+  "updatedAt": "2026-06-06T09:23:11.843Z"
+}

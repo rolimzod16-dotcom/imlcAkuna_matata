@@ -1,0 +1,917 @@
+[
+  {
+    "id": "en-01",
+    "type": "grammar",
+    "level": "A1",
+    "question": "She ___ a student.",
+    "options": [
+      "is",
+      "are",
+      "am",
+      "be"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "en-02",
+    "type": "grammar",
+    "level": "A1",
+    "question": "I ___ coffee every morning.",
+    "options": [
+      "drink",
+      "drinks",
+      "drinking",
+      "drank"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "en-03",
+    "type": "grammar",
+    "level": "A1",
+    "question": "They ___ in Dushanbe.",
+    "options": [
+      "live",
+      "lives",
+      "living",
+      "lived"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "en-04",
+    "type": "grammar",
+    "level": "A1",
+    "question": "___ you speak English?",
+    "options": [
+      "Do",
+      "Does",
+      "Are",
+      "Is"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "en-05",
+    "type": "grammar",
+    "level": "A1",
+    "question": "He ___ to school by bus.",
+    "options": [
+      "goes",
+      "go",
+      "going",
+      "gone"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "en-06",
+    "type": "grammar",
+    "level": "A2",
+    "question": "I ___ my homework yesterday.",
+    "options": [
+      "did",
+      "do",
+      "does",
+      "doing"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "en-07",
+    "type": "grammar",
+    "level": "A2",
+    "question": "She has ___ lived here.",
+    "options": [
+      "never",
+      "ever",
+      "always",
+      "yet"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "en-08",
+    "type": "grammar",
+    "level": "A2",
+    "question": "If it rains, we ___ at home.",
+    "options": [
+      "will stay",
+      "stayed",
+      "stay",
+      "staying"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "en-09",
+    "type": "grammar",
+    "level": "A2",
+    "question": "This book is ___ than that one.",
+    "options": [
+      "more interesting",
+      "interestinger",
+      "most interesting",
+      "interesting"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "en-10",
+    "type": "grammar",
+    "level": "A2",
+    "question": "I was reading when he ___ in.",
+    "options": [
+      "came",
+      "comes",
+      "come",
+      "coming"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "en-11",
+    "type": "grammar",
+    "level": "B1",
+    "question": "By next year, I ___ my degree.",
+    "options": [
+      "will have completed",
+      "complete",
+      "completed",
+      "am completing"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "en-12",
+    "type": "grammar",
+    "level": "B1",
+    "question": "The report ___ by the manager yesterday.",
+    "options": [
+      "was written",
+      "wrote",
+      "has written",
+      "is writing"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "en-13",
+    "type": "grammar",
+    "level": "B1",
+    "question": "She suggested ___ early.",
+    "options": [
+      "leaving",
+      "to leave",
+      "leave",
+      "left"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "en-14",
+    "type": "grammar",
+    "level": "B1",
+    "question": "I wish I ___ more time.",
+    "options": [
+      "had",
+      "have",
+      "will have",
+      "having"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "en-15",
+    "type": "grammar",
+    "level": "B1",
+    "question": "He denied ___ the money.",
+    "options": [
+      "taking",
+      "to take",
+      "take",
+      "took"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "en-16",
+    "type": "grammar",
+    "level": "B2",
+    "question": "Hardly ___ the door when the phone rang.",
+    "options": [
+      "had I closed",
+      "I had closed",
+      "I closed",
+      "did I close"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "en-17",
+    "type": "grammar",
+    "level": "B2",
+    "question": "Not only ___ late, but he also forgot the documents.",
+    "options": [
+      "was he",
+      "he was",
+      "he is",
+      "is he"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "en-18",
+    "type": "grammar",
+    "level": "B2",
+    "question": "The project, ___ was delayed, finally launched.",
+    "options": [
+      "which",
+      "who",
+      "whom",
+      "whose"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "en-19",
+    "type": "grammar",
+    "level": "B2",
+    "question": "I'd rather you ___ smoke here.",
+    "options": [
+      "didn't",
+      "don't",
+      "won't",
+      "not"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "en-20",
+    "type": "grammar",
+    "level": "B2",
+    "question": "Scarcely had we arrived ___ it started raining.",
+    "options": [
+      "when",
+      "than",
+      "then",
+      "while"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "en-21",
+    "type": "grammar",
+    "level": "C1",
+    "question": "The committee recommended that he ___ dismissed.",
+    "options": [
+      "be",
+      "is",
+      "was",
+      "being"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "en-22",
+    "type": "grammar",
+    "level": "C1",
+    "question": "___ the circumstances, the outcome was predictable.",
+    "options": [
+      "Given",
+      "Giving",
+      "Gave",
+      "To give"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "en-23",
+    "type": "grammar",
+    "level": "C1",
+    "question": "No sooner ___ the announcement than shares fell.",
+    "options": [
+      "had they made",
+      "they had made",
+      "they made",
+      "did they make"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "en-24",
+    "type": "grammar",
+    "level": "C1",
+    "question": "The proposal is tantamount ___ an admission of guilt.",
+    "options": [
+      "to",
+      "with",
+      "for",
+      "of"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "en-25",
+    "type": "grammar",
+    "level": "C1",
+    "question": "Were it not for her help, we ___ succeeded.",
+    "options": [
+      "would not have",
+      "will not",
+      "did not",
+      "would not"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "en-26",
+    "type": "vocabulary",
+    "level": "A1",
+    "question": "A place where you buy food:",
+    "options": [
+      "supermarket",
+      "library",
+      "hospital",
+      "airport"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "en-27",
+    "type": "vocabulary",
+    "level": "A1",
+    "question": "The opposite of 'hot' is:",
+    "options": [
+      "cold",
+      "warm",
+      "cool",
+      "wet"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "en-28",
+    "type": "vocabulary",
+    "level": "A1",
+    "question": "You use this to write:",
+    "options": [
+      "pen",
+      "chair",
+      "door",
+      "window"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "en-29",
+    "type": "vocabulary",
+    "level": "A2",
+    "question": "To 'postpone' means to:",
+    "options": [
+      "delay",
+      "cancel",
+      "finish",
+      "start"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "en-30",
+    "type": "vocabulary",
+    "level": "A2",
+    "question": "A 'receipt' is:",
+    "options": [
+      "proof of payment",
+      "a type of food",
+      "a travel ticket",
+      "a job offer"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "en-31",
+    "type": "vocabulary",
+    "level": "A2",
+    "question": "'Generous' means:",
+    "options": [
+      "willing to give",
+      "very angry",
+      "extremely tired",
+      "not honest"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "en-32",
+    "type": "vocabulary",
+    "level": "B1",
+    "question": "'Reliable' means:",
+    "options": [
+      "dependable",
+      "expensive",
+      "temporary",
+      "optional"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "en-33",
+    "type": "vocabulary",
+    "level": "B1",
+    "question": "To 'allocate' resources means to:",
+    "options": [
+      "distribute",
+      "destroy",
+      "ignore",
+      "borrow"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "en-34",
+    "type": "vocabulary",
+    "level": "B1",
+    "question": "'Consequence' means:",
+    "options": [
+      "result",
+      "beginning",
+      "permission",
+      "method"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "en-35",
+    "type": "vocabulary",
+    "level": "B1",
+    "question": "'Feasible' means:",
+    "options": [
+      "possible",
+      "illegal",
+      "urgent",
+      "fragile"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "en-36",
+    "type": "vocabulary",
+    "level": "B2",
+    "question": "'Ambiguous' means:",
+    "options": [
+      "unclear",
+      "obvious",
+      "final",
+      "harmful"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "en-37",
+    "type": "vocabulary",
+    "level": "B2",
+    "question": "'Mitigate' means to:",
+    "options": [
+      "reduce severity",
+      "increase speed",
+      "avoid payment",
+      "confirm truth"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "en-38",
+    "type": "vocabulary",
+    "level": "B2",
+    "question": "'Scrutinize' means to:",
+    "options": [
+      "examine closely",
+      "ignore completely",
+      "praise publicly",
+      "sell quickly"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "en-39",
+    "type": "vocabulary",
+    "level": "B2",
+    "question": "'Pragmatic' means:",
+    "options": [
+      "practical",
+      "emotional",
+      "theoretical",
+      "romantic"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "en-40",
+    "type": "vocabulary",
+    "level": "B2",
+    "question": "'Inevitable' means:",
+    "options": [
+      "unavoidable",
+      "unlikely",
+      "temporary",
+      "optional"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "en-41",
+    "type": "vocabulary",
+    "level": "C1",
+    "question": "'Ephemeral' means:",
+    "options": [
+      "short-lived",
+      "eternal",
+      "powerful",
+      "hidden"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "en-42",
+    "type": "vocabulary",
+    "level": "C1",
+    "question": "'Ubiquitous' means:",
+    "options": [
+      "present everywhere",
+      "extremely rare",
+      "fully legal",
+      "deeply personal"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "en-43",
+    "type": "vocabulary",
+    "level": "C1",
+    "question": "'Circumspect' means:",
+    "options": [
+      "cautious",
+      "reckless",
+      "joyful",
+      "naive"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "en-44",
+    "type": "vocabulary",
+    "level": "C1",
+    "question": "'Prolific' means:",
+    "options": [
+      "productive",
+      "silent",
+      "hostile",
+      "fragile"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "en-45",
+    "type": "vocabulary",
+    "level": "C1",
+    "question": "'Ostensible' means:",
+    "options": [
+      "apparent",
+      "secret",
+      "genuine",
+      "minor"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "en-46",
+    "type": "reading",
+    "level": "A2",
+    "question": "What does Maria do on weekends?",
+    "options": [
+      "She visits her grandmother",
+      "She works at a café",
+      "She studies French",
+      "She travels abroad"
+    ],
+    "correct": 0,
+    "passage": "Maria lives in a small town. On weekdays she works at a library. On weekends she visits her grandmother and reads together."
+  },
+  {
+    "id": "en-47",
+    "type": "reading",
+    "level": "B1",
+    "question": "Why was the flight cancelled?",
+    "options": [
+      "Bad weather",
+      "Technical problems",
+      "Staff strike",
+      "Low ticket sales"
+    ],
+    "correct": 0,
+    "passage": "Passengers waited for hours before the airline announced that heavy fog had made landing unsafe. All flights were cancelled until morning."
+  },
+  {
+    "id": "en-48",
+    "type": "reading",
+    "level": "B1",
+    "question": "What is the main idea?",
+    "options": [
+      "Recycling reduces waste",
+      "Plastic is cheaper",
+      "Cities are growing",
+      "Energy prices rise"
+    ],
+    "correct": 0,
+    "passage": "Communities that recycle paper, glass, and metal send far less material to landfills. This protects the environment and saves resources."
+  },
+  {
+    "id": "en-49",
+    "type": "reading",
+    "level": "B2",
+    "question": "What can be inferred about Dr. Evans?",
+    "options": [
+      "She values evidence-based decisions",
+      "She dislikes teamwork",
+      "She avoids research",
+      "She prefers quick fixes"
+    ],
+    "correct": 0,
+    "passage": "Dr. Evans insisted on reviewing every dataset before approving the treatment plan. Colleagues noted her patience and rigor."
+  },
+  {
+    "id": "en-50",
+    "type": "reading",
+    "level": "C1",
+    "question": "The author's tone is best described as:",
+    "options": [
+      "critical yet constructive",
+      "enthusiastic",
+      "indifferent",
+      "humorous"
+    ],
+    "correct": 0,
+    "passage": "While the policy has admirable goals, its implementation reveals troubling gaps that leaders must address before claiming success."
+  },
+  {
+    "id": "en-51",
+    "type": "completion",
+    "level": "A1",
+    "question": "I would like ___ water, please.",
+    "options": [
+      "some",
+      "any",
+      "many",
+      "few"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "en-52",
+    "type": "completion",
+    "level": "A2",
+    "question": "She is good ___ mathematics.",
+    "options": [
+      "at",
+      "in",
+      "on",
+      "for"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "en-53",
+    "type": "completion",
+    "level": "A2",
+    "question": "We look forward ___ you soon.",
+    "options": [
+      "to seeing",
+      "see",
+      "to see",
+      "seeing"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "en-54",
+    "type": "completion",
+    "level": "B1",
+    "question": "The meeting was called ___ due to the storm.",
+    "options": [
+      "off",
+      "out",
+      "up",
+      "in"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "en-55",
+    "type": "completion",
+    "level": "B1",
+    "question": "He succeeded ___ convincing the board.",
+    "options": [
+      "in",
+      "on",
+      "at",
+      "for"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "en-56",
+    "type": "completion",
+    "level": "B2",
+    "question": "The evidence points ___ a different conclusion.",
+    "options": [
+      "to",
+      "at",
+      "on",
+      "for"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "en-57",
+    "type": "completion",
+    "level": "B2",
+    "question": "She took ___ the role of team leader.",
+    "options": [
+      "on",
+      "off",
+      "up",
+      "in"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "en-58",
+    "type": "completion",
+    "level": "C1",
+    "question": "The findings are consistent ___ earlier studies.",
+    "options": [
+      "with",
+      "to",
+      "for",
+      "by"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "en-59",
+    "type": "completion",
+    "level": "C1",
+    "question": "He was charged ___ negligence.",
+    "options": [
+      "with",
+      "for",
+      "of",
+      "by"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "en-60",
+    "type": "completion",
+    "level": "B1",
+    "question": "Please turn ___ the lights when you leave.",
+    "options": [
+      "off",
+      "out",
+      "away",
+      "down"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "en-61",
+    "type": "usage",
+    "level": "A2",
+    "question": "Choose the correct sentence:",
+    "options": [
+      "She doesn't like spicy food.",
+      "She don't like spicy food.",
+      "She not like spicy food.",
+      "She doesn't likes spicy food."
+    ],
+    "correct": 0
+  },
+  {
+    "id": "en-62",
+    "type": "usage",
+    "level": "A2",
+    "question": "Choose the correct sentence:",
+    "options": [
+      "There are three chairs in the room.",
+      "There is three chairs in the room.",
+      "There are three chair in the room.",
+      "There be three chairs in the room."
+    ],
+    "correct": 0
+  },
+  {
+    "id": "en-63",
+    "type": "usage",
+    "level": "B1",
+    "question": "Choose the correct sentence:",
+    "options": [
+      "Neither of the answers is correct.",
+      "Neither of the answers are correct.",
+      "Neither answers is correct.",
+      "Neither of answer is correct."
+    ],
+    "correct": 0
+  },
+  {
+    "id": "en-64",
+    "type": "usage",
+    "level": "B1",
+    "question": "Choose the correct sentence:",
+    "options": [
+      "Each student has received a certificate.",
+      "Each students have received a certificate.",
+      "Each student have received a certificate.",
+      "Each of student has received certificates."
+    ],
+    "correct": 0
+  },
+  {
+    "id": "en-65",
+    "type": "usage",
+    "level": "B2",
+    "question": "Choose the correct sentence:",
+    "options": [
+      "The data suggest a new trend.",
+      "The data suggests a new trend.",
+      "The datas suggest a new trend.",
+      "The data suggesting a new trend."
+    ],
+    "correct": 0
+  },
+  {
+    "id": "en-66",
+    "type": "usage",
+    "level": "B2",
+    "question": "Choose the correct sentence:",
+    "options": [
+      "Having finished the report, she sent it to the client.",
+      "Having finished the report, it was sent to the client.",
+      "After finishing the report, the client received it from her.",
+      "Finished the report, she was sent to the client."
+    ],
+    "correct": 0
+  },
+  {
+    "id": "en-67",
+    "type": "usage",
+    "level": "C1",
+    "question": "Choose the correct sentence:",
+    "options": [
+      "The number of applicants has risen.",
+      "The number of applicants have risen.",
+      "A number of applicant has risen.",
+      "The number of applicants are risen."
+    ],
+    "correct": 0
+  },
+  {
+    "id": "en-68",
+    "type": "usage",
+    "level": "C1",
+    "question": "Choose the correct sentence:",
+    "options": [
+      "Whom did you invite to the seminar?",
+      "Who did you invite to the seminar?",
+      "Whom did you invited to the seminar?",
+      "Who did you invited to the seminar?"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "en-69",
+    "type": "usage",
+    "level": "B1",
+    "question": "Choose the correct sentence:",
+    "options": [
+      "I have lived here since 2018.",
+      "I am living here since 2018.",
+      "I live here since 2018.",
+      "I have been live here since 2018."
+    ],
+    "correct": 0
+  },
+  {
+    "id": "en-70",
+    "type": "usage",
+    "level": "A2",
+    "question": "Choose the correct sentence:",
+    "options": [
+      "Can you help me with this exercise?",
+      "Can you help me with this exercises?",
+      "Can you to help me with this exercise?",
+      "Can you helping me with this exercise?"
+    ],
+    "correct": 0
+  }
+]

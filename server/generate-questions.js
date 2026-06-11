@@ -1,0 +1,347 @@
+/**
+ * Generates placement question banks (50 per language).
+ * Run: node server/generate-questions.js
+ */
+const fs = require("fs");
+const path = require("path");
+
+const OUT = path.join(__dirname, "questions");
+
+const TYPES = ["grammar", "vocabulary", "reading", "completion", "usage"];
+const LEVELS = ["A1", "A2", "B1", "B2", "C1"];
+
+function q(id, type, level, question, options, correct, passage) {
+  return { id, type, level, question, options, correct, ...(passage ? { passage } : {}) };
+}
+
+function buildEnglish() {
+  const items = [
+    q("en-01", "grammar", "A1", "She ___ a student.", ["is", "are", "am", "be"], 0),
+    q("en-02", "grammar", "A1", "I ___ coffee every morning.", ["drink", "drinks", "drinking", "drank"], 0),
+    q("en-03", "grammar", "A1", "They ___ in Dushanbe.", ["live", "lives", "living", "lived"], 0),
+    q("en-04", "grammar", "A1", "___ you speak English?", ["Do", "Does", "Are", "Is"], 0),
+    q("en-05", "grammar", "A1", "He ___ to school by bus.", ["goes", "go", "going", "gone"], 0),
+    q("en-06", "grammar", "A2", "I ___ my homework yesterday.", ["did", "do", "does", "doing"], 0),
+    q("en-07", "grammar", "A2", "She has ___ lived here.", ["never", "ever", "always", "yet"], 0),
+    q("en-08", "grammar", "A2", "If it rains, we ___ at home.", ["will stay", "stayed", "stay", "staying"], 0),
+    q("en-09", "grammar", "A2", "This book is ___ than that one.", ["more interesting", "interestinger", "most interesting", "interesting"], 0),
+    q("en-10", "grammar", "A2", "I was reading when he ___ in.", ["came", "comes", "come", "coming"], 0),
+    q("en-11", "grammar", "B1", "By next year, I ___ my degree.", ["will have completed", "complete", "completed", "am completing"], 0),
+    q("en-12", "grammar", "B1", "The report ___ by the manager yesterday.", ["was written", "wrote", "has written", "is writing"], 0),
+    q("en-13", "grammar", "B1", "She suggested ___ early.", ["leaving", "to leave", "leave", "left"], 0),
+    q("en-14", "grammar", "B1", "I wish I ___ more time.", ["had", "have", "will have", "having"], 0),
+    q("en-15", "grammar", "B1", "He denied ___ the money.", ["taking", "to take", "take", "took"], 0),
+    q("en-16", "grammar", "B2", "Hardly ___ the door when the phone rang.", ["had I closed", "I had closed", "I closed", "did I close"], 0),
+    q("en-17", "grammar", "B2", "Not only ___ late, but he also forgot the documents.", ["was he", "he was", "he is", "is he"], 0),
+    q("en-18", "grammar", "B2", "The project, ___ was delayed, finally launched.", ["which", "who", "whom", "whose"], 0),
+    q("en-19", "grammar", "B2", "I'd rather you ___ smoke here.", ["didn't", "don't", "won't", "not"], 0),
+    q("en-20", "grammar", "B2", "Scarcely had we arrived ___ it started raining.", ["when", "than", "then", "while"], 0),
+    q("en-21", "grammar", "C1", "The committee recommended that he ___ dismissed.", ["be", "is", "was", "being"], 0),
+    q("en-22", "grammar", "C1", "___ the circumstances, the outcome was predictable.", ["Given", "Giving", "Gave", "To give"], 0),
+    q("en-23", "grammar", "C1", "No sooner ___ the announcement than shares fell.", ["had they made", "they had made", "they made", "did they make"], 0),
+    q("en-24", "grammar", "C1", "The proposal is tantamount ___ an admission of guilt.", ["to", "with", "for", "of"], 0),
+    q("en-25", "grammar", "C1", "Were it not for her help, we ___ succeeded.", ["would not have", "will not", "did not", "would not"], 0),
+
+    q("en-26", "vocabulary", "A1", "A place where you buy food:", ["supermarket", "library", "hospital", "airport"], 0),
+    q("en-27", "vocabulary", "A1", "The opposite of 'hot' is:", ["cold", "warm", "cool", "wet"], 0),
+    q("en-28", "vocabulary", "A1", "You use this to write:", ["pen", "chair", "door", "window"], 0),
+    q("en-29", "vocabulary", "A2", "To 'postpone' means to:", ["delay", "cancel", "finish", "start"], 0),
+    q("en-30", "vocabulary", "A2", "A 'receipt' is:", ["proof of payment", "a type of food", "a travel ticket", "a job offer"], 0),
+    q("en-31", "vocabulary", "A2", "'Generous' means:", ["willing to give", "very angry", "extremely tired", "not honest"], 0),
+    q("en-32", "vocabulary", "B1", "'Reliable' means:", ["dependable", "expensive", "temporary", "optional"], 0),
+    q("en-33", "vocabulary", "B1", "To 'allocate' resources means to:", ["distribute", "destroy", "ignore", "borrow"], 0),
+    q("en-34", "vocabulary", "B1", "'Consequence' means:", ["result", "beginning", "permission", "method"], 0),
+    q("en-35", "vocabulary", "B1", "'Feasible' means:", ["possible", "illegal", "urgent", "fragile"], 0),
+    q("en-36", "vocabulary", "B2", "'Ambiguous' means:", ["unclear", "obvious", "final", "harmful"], 0),
+    q("en-37", "vocabulary", "B2", "'Mitigate' means to:", ["reduce severity", "increase speed", "avoid payment", "confirm truth"], 0),
+    q("en-38", "vocabulary", "B2", "'Scrutinize' means to:", ["examine closely", "ignore completely", "praise publicly", "sell quickly"], 0),
+    q("en-39", "vocabulary", "B2", "'Pragmatic' means:", ["practical", "emotional", "theoretical", "romantic"], 0),
+    q("en-40", "vocabulary", "B2", "'Inevitable' means:", ["unavoidable", "unlikely", "temporary", "optional"], 0),
+    q("en-41", "vocabulary", "C1", "'Ephemeral' means:", ["short-lived", "eternal", "powerful", "hidden"], 0),
+    q("en-42", "vocabulary", "C1", "'Ubiquitous' means:", ["present everywhere", "extremely rare", "fully legal", "deeply personal"], 0),
+    q("en-43", "vocabulary", "C1", "'Circumspect' means:", ["cautious", "reckless", "joyful", "naive"], 0),
+    q("en-44", "vocabulary", "C1", "'Prolific' means:", ["productive", "silent", "hostile", "fragile"], 0),
+    q("en-45", "vocabulary", "C1", "'Ostensible' means:", ["apparent", "secret", "genuine", "minor"], 0),
+
+    q("en-46", "reading", "A2", "What does Maria do on weekends?", ["She visits her grandmother", "She works at a café", "She studies French", "She travels abroad"], 0, "Maria lives in a small town. On weekdays she works at a library. On weekends she visits her grandmother and reads together."),
+    q("en-47", "reading", "B1", "Why was the flight cancelled?", ["Bad weather", "Technical problems", "Staff strike", "Low ticket sales"], 0, "Passengers waited for hours before the airline announced that heavy fog had made landing unsafe. All flights were cancelled until morning."),
+    q("en-48", "reading", "B1", "What is the main idea?", ["Recycling reduces waste", "Plastic is cheaper", "Cities are growing", "Energy prices rise"], 0, "Communities that recycle paper, glass, and metal send far less material to landfills. This protects the environment and saves resources."),
+    q("en-49", "reading", "B2", "What can be inferred about Dr. Evans?", ["She values evidence-based decisions", "She dislikes teamwork", "She avoids research", "She prefers quick fixes"], 0, "Dr. Evans insisted on reviewing every dataset before approving the treatment plan. Colleagues noted her patience and rigor."),
+    q("en-50", "reading", "C1", "The author's tone is best described as:", ["critical yet constructive", "enthusiastic", "indifferent", "humorous"], 0, "While the policy has admirable goals, its implementation reveals troubling gaps that leaders must address before claiming success."),
+
+    q("en-51", "completion", "A1", "I would like ___ water, please.", ["some", "any", "many", "few"], 0),
+    q("en-52", "completion", "A2", "She is good ___ mathematics.", ["at", "in", "on", "for"], 0),
+    q("en-53", "completion", "A2", "We look forward ___ you soon.", ["to seeing", "see", "to see", "seeing"], 0),
+    q("en-54", "completion", "B1", "The meeting was called ___ due to the storm.", ["off", "out", "up", "in"], 0),
+    q("en-55", "completion", "B1", "He succeeded ___ convincing the board.", ["in", "on", "at", "for"], 0),
+    q("en-56", "completion", "B2", "The evidence points ___ a different conclusion.", ["to", "at", "on", "for"], 0),
+    q("en-57", "completion", "B2", "She took ___ the role of team leader.", ["on", "off", "up", "in"], 0),
+    q("en-58", "completion", "C1", "The findings are consistent ___ earlier studies.", ["with", "to", "for", "by"], 0),
+    q("en-59", "completion", "C1", "He was charged ___ negligence.", ["with", "for", "of", "by"], 0),
+    q("en-60", "completion", "B1", "Please turn ___ the lights when you leave.", ["off", "out", "away", "down"], 0),
+
+    q("en-61", "usage", "A2", "Choose the correct sentence:", ["She doesn't like spicy food.", "She don't like spicy food.", "She not like spicy food.", "She doesn't likes spicy food."], 0),
+    q("en-62", "usage", "A2", "Choose the correct sentence:", ["There are three chairs in the room.", "There is three chairs in the room.", "There are three chair in the room.", "There be three chairs in the room."], 0),
+    q("en-63", "usage", "B1", "Choose the correct sentence:", ["Neither of the answers is correct.", "Neither of the answers are correct.", "Neither answers is correct.", "Neither of answer is correct."], 0),
+    q("en-64", "usage", "B1", "Choose the correct sentence:", ["Each student has received a certificate.", "Each students have received a certificate.", "Each student have received a certificate.", "Each of student has received certificates."], 0),
+    q("en-65", "usage", "B2", "Choose the correct sentence:", ["The data suggest a new trend.", "The data suggests a new trend.", "The datas suggest a new trend.", "The data suggesting a new trend."], 0),
+    q("en-66", "usage", "B2", "Choose the correct sentence:", ["Having finished the report, she sent it to the client.", "Having finished the report, it was sent to the client.", "After finishing the report, the client received it from her.", "Finished the report, she was sent to the client."], 0),
+    q("en-67", "usage", "C1", "Choose the correct sentence:", ["The number of applicants has risen.", "The number of applicants have risen.", "A number of applicant has risen.", "The number of applicants are risen."], 0),
+    q("en-68", "usage", "C1", "Choose the correct sentence:", ["Whom did you invite to the seminar?", "Who did you invite to the seminar?", "Whom did you invited to the seminar?", "Who did you invited to the seminar?"], 0),
+    q("en-69", "usage", "B1", "Choose the correct sentence:", ["I have lived here since 2018.", "I am living here since 2018.", "I live here since 2018.", "I have been live here since 2018."], 0),
+    q("en-70", "usage", "A2", "Choose the correct sentence:", ["Can you help me with this exercise?", "Can you help me with this exercises?", "Can you to help me with this exercise?", "Can you helping me with this exercise?"], 0)
+  ];
+  return items;
+}
+
+function buildRussian() {
+  return [
+    q("ru-01", "grammar", "A1", "Я ___ студент.", ["—", "есть", "являюсь", "быть"], 0),
+    q("ru-02", "grammar", "A1", "Она ___ в библиотеке.", ["работает", "работаю", "работаем", "работать"], 0),
+    q("ru-03", "grammar", "A1", "Мы ___ в Душанбе.", ["живём", "живёт", "живу", "жить"], 0),
+    q("ru-04", "grammar", "A1", "Это ___ книга.", ["моя", "мой", "моё", "мои"], 0),
+    q("ru-05", "grammar", "A1", "Сегодня ___ понедельник.", ["—", "есть", "это", "быть"], 0),
+    q("ru-06", "grammar", "A2", "Вчера я ___ домашнее задание.", ["сделал", "делаю", "сделаю", "делал"], 0),
+    q("ru-07", "grammar", "A2", "Если будет дождь, мы ___ дома.", ["останемся", "остаёмся", "остались", "остаём"], 0),
+    q("ru-08", "grammar", "A2", "Этот фильм ___ интереснее того.", ["намного", "много", "более", "самый"], 0),
+    q("ru-09", "grammar", "A2", "Я никогда не ___ в Москве.", ["был", "была", "был(а)", "буду"], 2),
+    q("ru-10", "grammar", "A2", "Он сказал, что ___ завтра.", ["приедет", "приехал", "приезжает", "приехать"], 0),
+    q("ru-11", "grammar", "B1", "Мне нужно, чтобы ты ___ мне.", ["помог", "помогал", "поможешь", "помогать"], 0),
+    q("ru-12", "grammar", "B1", "Письмо ___ вчера.", ["было отправлено", "отправило", "отправляло", "отправлено было"], 0),
+    q("ru-13", "grammar", "B1", "Он перестал ___ сигареты.", ["курить", "курит", "куря", "курит"], 0),
+    q("ru-14", "grammar", "B1", "Жаль, что я не ___ тебя раньше.", ["встретил", "встречу", "встречал", "встречать"], 0),
+    q("ru-15", "grammar", "B1", "Без ___ помощи мы не справились бы.", ["твоей", "твоя", "твоё", "твой"], 0),
+    q("ru-16", "grammar", "B2", "Едва мы ___ , как зазвонил телефон.", ["вошли", "войдём", "входим", "входили"], 0),
+    q("ru-17", "grammar", "B2", "Не только он ___ опоздал, но и забыл документы.", ["—", "сам", "уже", "тоже"], 0),
+    q("ru-18", "grammar", "B2", "Книга, ___ я читал, очень полезна.", ["которую", "который", "которое", "которые"], 0),
+    q("ru-19", "grammar", "B2", "Я бы на твоём месте ___ так не поступал.", ["—", "не", "бы", "был"], 0),
+    q("ru-20", "grammar", "B2", "Он вёл себя так, словно ___ всё.", ["знал", "знает", "знаю", "знать"], 0),
+    q("ru-21", "grammar", "C1", "Комиссия рекомендовала, чтобы проект ___ пересмотрен.", ["был", "будет", "есть", "быть"], 0),
+    q("ru-22", "grammar", "C1", "___ обстоятельств, результат был предсказуем.", ["Учитывая", "Учитывать", "Учтённые", "Учтено"], 0),
+    q("ru-23", "grammar", "C1", "Не успели они ___ объявление, как акции упали.", ["сделать", "сделали", "сделав", "делать"], 0),
+    q("ru-24", "grammar", "C1", "Его аргументы равносильны ___ вины.", ["признанию", "признать", "признан", "признаёт"], 0),
+    q("ru-25", "grammar", "C1", "Будь не её помощь, мы не ___ успеха.", ["добились бы", "добьёмся", "добились", "добиваемся"], 0),
+
+    q("ru-26", "vocabulary", "A1", "Место, где покупают продукты:", ["магазин", "библиотека", "больница", "аэропорт"], 0),
+    q("ru-27", "vocabulary", "A1", "Противоположность слову «жарко»:", ["холодно", "тепло", "сухо", "мокро"], 0),
+    q("ru-28", "vocabulary", "A1", "Им пишут на бумаге:", ["ручка", "стул", "дверь", "окно"], 0),
+    q("ru-29", "vocabulary", "A2", "«Отложить» означает:", ["перенести на потом", "отменить", "закончить", "начать"], 0),
+    q("ru-30", "vocabulary", "A2", "«Чек» — это:", ["подтверждение оплаты", "вид еды", "билет", "предложение работы"], 0),
+    q("ru-31", "vocabulary", "A2", "«Щедрый» означает:", ["готовый делиться", "очень злой", "уставший", "нечестный"], 0),
+    q("ru-32", "vocabulary", "B1", "«Надёжный» означает:", ["заслуживающий доверия", "дорогой", "временный", "необязательный"], 0),
+    q("ru-33", "vocabulary", "B1", "«Распределять ресурсы» означает:", ["распределять", "уничтожать", "игнорировать", "одалживать"], 0),
+    q("ru-34", "vocabulary", "B1", "«Последствие» — это:", ["результат", "начало", "разрешение", "метод"], 0),
+    q("ru-35", "vocabulary", "B1", "«Осуществимый» означает:", ["возможный", "незаконный", "срочный", "хрупкий"], 0),
+    q("ru-36", "vocabulary", "B2", "«Двусмысленный» означает:", ["неясный", "очевидный", "окончательный", "вредный"], 0),
+    q("ru-37", "vocabulary", "B2", "«Смягчать» означает:", ["уменьшать тяжесть", "ускорять", "избегать оплаты", "подтверждать"], 0),
+    q("ru-38", "vocabulary", "B2", "«Тщательно изучать» означает:", ["внимательно рассматривать", "полностью игнорировать", "хвалить публично", "быстро продавать"], 0),
+    q("ru-39", "vocabulary", "B2", "«Прагматичный» означает:", ["практичный", "эмоциональный", "теоретический", "романтичный"], 0),
+    q("ru-40", "vocabulary", "B2", "«Неизбежный» означает:", ["неотвратимый", "маловероятный", "временный", "добровольный"], 0),
+    q("ru-41", "vocabulary", "C1", "«Эфемерный» означает:", ["кратковременный", "вечный", "мощный", "скрытый"], 0),
+    q("ru-42", "vocabulary", "C1", "«Повсеместный» означает:", ["встречающийся везде", "крайне редкий", "полностью законный", "личный"], 0),
+    q("ru-43", "vocabulary", "C1", "«Осмотрительный» означает:", ["осторожный", "безрассудный", "радостный", "наивный"], 0),
+    q("ru-44", "vocabulary", "C1", "«Плодовитый» означает:", ["продуктивный", "молчаливый", "враждебный", "хрупкий"], 0),
+    q("ru-45", "vocabulary", "C1", "«Мнимый» означает:", ["кажущийся", "секретный", "подлинный", "незначительный"], 0),
+
+    q("ru-46", "reading", "A2", "Что Мария делает по выходным?", ["Навещает бабушку", "Работает в кафе", "Изучает французский", "Путешествует"], 0, "Мария живёт в небольшом городе. В будни она работает в библиотеке. По выходным навещает бабушку и читает вместе с ней."),
+    q("ru-47", "reading", "B1", "Почему отменили рейс?", ["Плохая погода", "Технические проблемы", "Забастовка", "Мало продаж"], 0, "Пассажиры ждали несколько часов, пока авиакомпания не сообщила, что густой туман сделал посадку небезопасной. Все рейсы отменили до утра."),
+    q("ru-48", "reading", "B1", "Какова основная мысль?", ["Переработка сокращает отходы", "Пластик дешевле", "Города растут", "Цены на энергию растут"], 0, "Сообщества, перерабатывающие бумагу, стекло и металл, отправляют на свалки гораздо меньше материалов. Это защищает окружающую среду."),
+    q("ru-49", "reading", "B2", "Что можно понять о докторе Евсеевой?", ["Она ценит решения на основе данных", "Она не любит команду", "Она избегает исследований", "Она предпочитает быстрые решения"], 0, "Доктор Евсеева настаивала на проверке каждого набора данных перед утверждением плана лечения. Коллеги отмечали её терпение и строгость."),
+    q("ru-50", "reading", "C1", "Тон автора лучше всего описать как:", ["критический, но конструктивный", "восторженный", "безразличный", "юмористический"], 0, "Хотя у политики достойные цели, её реализация выявляет тревожные пробелы, которые лидеры должны устранить, прежде чем говорить об успехе."),
+
+    q("ru-51", "completion", "A1", "Я хочу ___ воды, пожалуйста.", ["немного", "много", "никакой", "мало"], 0),
+    q("ru-52", "completion", "A2", "Она хорошо разбирается ___ математике.", ["в", "на", "по", "к"], 0),
+    q("ru-53", "completion", "A2", "Мы с нетерпением ждём ___ вас.", ["встречи с", "встречу", "встречать", "встреча"], 0),
+    q("ru-54", "completion", "B1", "Собрание ___ из-за бури.", ["отменили", "отменяли", "отменится", "отменяет"], 0),
+    q("ru-55", "completion", "B1", "Ему удалось ___ совет.", ["убедить", "убеждать", "убедил", "убеждая"], 0),
+    q("ru-56", "completion", "B2", "Данные указывают ___ другой вывод.", ["на", "в", "к", "по"], 0),
+    q("ru-57", "completion", "B2", "Она взяла ___ себя роль руководителя.", ["на", "в", "под", "за"], 0),
+    q("ru-58", "completion", "C1", "Выводы согласуются ___ ранними исследованиями.", ["с", "к", "по", "на"], 0),
+    q("ru-59", "completion", "C1", "Его обвинили ___ халатности.", ["в", "за", "по", "на"], 0),
+    q("ru-60", "completion", "B1", "Пожалуйста, выключи ___ , когда уходишь.", ["свет", "света", "свету", "светом"], 0),
+
+    q("ru-61", "usage", "A2", "Выберите правильное предложение:", ["Она не любит острую еду.", "Она не любит острые еду.", "Она нет любит острую еду.", "Она не любит острой еды."], 0),
+    q("ru-62", "usage", "A2", "Выберите правильное предложение:", ["В комнате три стула.", "В комнате три стул.", "В комнате есть три стулов.", "В комнате три стульев."], 0),
+    q("ru-63", "usage", "B1", "Выберите правильное предложение:", ["Ни один из ответов не верен.", "Ни один из ответов не верны.", "Ни ответы не верен.", "Ни один ответ не верны."], 0),
+    q("ru-64", "usage", "B1", "Выберите правильное предложение:", ["Каждый студент получил сертификат.", "Каждые студент получил сертификат.", "Каждый студенты получили сертификат.", "Каждый из студентов получили сертификат."], 0),
+    q("ru-65", "usage", "B2", "Выберите правильное предложение:", ["Данные указывают на новую тенденцию.", "Данные указывает на новую тенденцию.", "Данные указывают на новые тенденцию.", "Данные указывающие на новую тенденцию."], 0),
+    q("ru-66", "usage", "B2", "Выберите правильное предложение:", ["Закончив отчёт, она отправила его клиенту.", "Закончив отчёт, он был отправлен клиенту.", "После отчёта клиент получил её.", "Закончен отчёт, она отправила клиенту."], 0),
+    q("ru-67", "usage", "C1", "Выберите правильное предложение:", ["Число заявителей выросло.", "Число заявителей выросли.", "Число заявителя выросло.", "Число заявителей вырос."], 0),
+    q("ru-68", "usage", "C1", "Выберите правильное предложение:", ["Кого вы пригласили на семинар?", "Кто вы пригласили на семинар?", "Кого вы пригласил на семинар?", "Кто вы пригласил на семинар?"], 0),
+    q("ru-69", "usage", "B1", "Выберите правильное предложение:", ["Я живу здесь с 2018 года.", "Я живу здесь с 2018 год.", "Я живу здесь от 2018 года.", "Я живу здесь с 2018 году."], 0),
+    q("ru-70", "usage", "A2", "Выберите правильное предложение:", ["Можешь помочь мне с этим упражнением?", "Можешь помочь мне с этими упражнение?", "Можешь помогать мне с этим упражнением?", "Можешь помочь мне на этим упражнением?"], 0)
+  ];
+}
+
+function buildGerman() {
+  return [
+    q("de-01", "grammar", "A1", "Sie ___ Studentin.", ["ist", "sind", "bin", "seid"], 0),
+    q("de-02", "grammar", "A1", "Ich ___ Kaffee jeden Morgen.", ["trinke", "trinkt", "trinken", "trank"], 0),
+    q("de-03", "grammar", "A1", "Wir ___ in Duschanbe.", ["wohnen", "wohnt", "wohne", "wohnten"], 0),
+    q("de-04", "grammar", "A1", "___ du Englisch?", ["Sprichst", "Spricht", "Sprechen", "Spreche"], 0),
+    q("de-05", "grammar", "A1", "Er ___ mit dem Bus zur Schule.", ["fährt", "fahre", "fahren", "fuhr"], 0),
+    q("de-06", "grammar", "A2", "Gestern ___ ich meine Hausaufgaben.", ["machte", "mache", "machen", "gemacht"], 0),
+    q("de-07", "grammar", "A2", "Sie hat ___ hier gewohnt.", ["nie", "noch", "schon", "immer"], 0),
+    q("de-08", "grammar", "A2", "Wenn es regnet, ___ wir zu Hause.", ["bleiben", "blieben", "bleibt", "blieb"], 0),
+    q("de-09", "grammar", "A2", "Dieses Buch ist ___ als jenes.", ["interessanter", "am interessantesten", "interessant", "mehr interessant"], 0),
+    q("de-10", "grammar", "A2", "Ich las, als er ___ .", ["hereinkam", "hereinkommt", "herein", "hereingekommen"], 0),
+    q("de-11", "grammar", "B1", "Bis nächstes Jahr ___ ich meinen Abschluss.", ["werde ich abgeschlossen haben", "schließe ab", "schloss ab", "habe abgeschlossen"], 0),
+    q("de-12", "grammar", "B1", "Der Bericht ___ gestern geschrieben.", ["wurde", "wird", "war", "hat"], 0),
+    q("de-13", "grammar", "B1", "Sie schlug vor, früh ___ .", ["aufzubrechen", "aufbrechen", "brach auf", "aufbrechend"], 0),
+    q("de-14", "grammar", "B1", "Ich wünschte, ich ___ mehr Zeit.", ["hätte", "habe", "hatte", "haben"], 0),
+    q("de-15", "grammar", "B1", "Er bestritt, das Geld ___ .", ["genommen zu haben", "nehmen", "nahm", "genommen"], 0),
+    q("de-16", "grammar", "B2", "Kaum ___ ich die Tür, klingelte das Telefon.", ["hatte ich geschlossen", "ich hatte geschlossen", "schloss ich", "ich schloss"], 0),
+    q("de-17", "grammar", "B2", "Nicht nur ___ er zu spät, er vergaß auch die Unterlagen.", ["war", "er war", "ist", "war er"], 0),
+    q("de-18", "grammar", "B2", "Das Projekt, ___ verzögert wurde, startete endlich.", ["das", "der", "die", "den"], 0),
+    q("de-19", "grammar", "B2", "Ich möchte lieber, dass du hier nicht ___ .", ["rauchst", "rauchen", "rauchte", "geraucht"], 0),
+    q("de-20", "grammar", "B2", "Kaum waren wir angekommen, ___ es zu regnen.", ["begann", "beginnt", "beginnen", "begonnen"], 0),
+    q("de-21", "grammar", "C1", "Das Komitee empfahl, dass er ___ entlassen werde.", ["—", "wird", "wurde", "wäre"], 0),
+    q("de-22", "grammar", "C1", "___ den Umständen war das Ergebnis vorhersehbar.", ["Angesichts", "Angesicht", "Angesichten", "Angesichtes"], 0),
+    q("de-23", "grammar", "C1", "Kaum hatten sie die Ankündigung ___, fielen die Aktien.", ["gemacht", "machen", "machten", "machte"], 0),
+    q("de-24", "grammar", "C1", "Der Vorschlag ist gleichbedeutend ___ einem Schuldeingeständnis.", ["mit", "zu", "für", "von"], 0),
+    q("de-25", "grammar", "C1", "Wäre ihre Hilfe nicht gewesen, ___ wir nicht erfolgreich.", ["wären wir nicht gewesen", "sind wir nicht", "waren wir nicht", "werden wir nicht"], 0),
+
+    q("de-26", "vocabulary", "A1", "Ort, wo man Lebensmittel kauft:", ["Supermarkt", "Bibliothek", "Krankenhaus", "Flughafen"], 0),
+    q("de-27", "vocabulary", "A1", "Das Gegenteil von 'heiß' ist:", ["kalt", "warm", "kühl", "nass"], 0),
+    q("de-28", "vocabulary", "A1", "Damit schreibt man:", ["Stift", "Stuhl", "Tür", "Fenster"], 0),
+    q("de-29", "vocabulary", "A2", "'Verschieben' bedeutet:", ["aufschieben", "absagen", "beenden", "beginnen"], 0),
+    q("de-30", "vocabulary", "A2", "Eine 'Quittung' ist:", ["Zahlungsnachweis", "eine Speise", "ein Ticket", "ein Jobangebot"], 0),
+    q("de-31", "vocabulary", "A2", "'Großzügig' bedeutet:", ["großzügig", "wütend", "müde", "unehrlich"], 0),
+    q("de-32", "vocabulary", "B1", "'Zuverlässig' bedeutet:", ["verlässlich", "teuer", "vorübergehend", "optional"], 0),
+    q("de-33", "vocabulary", "B1", "'Ressourcen zuweisen' bedeutet:", ["verteilen", "zerstören", "ignorieren", "leihen"], 0),
+    q("de-34", "vocabulary", "B1", "'Konsequenz' bedeutet:", ["Folge", "Anfang", "Erlaubnis", "Methode"], 0),
+    q("de-35", "vocabulary", "B1", "'Machbar' bedeutet:", ["möglich", "illegal", "dringend", "zerbrechlich"], 0),
+    q("de-36", "vocabulary", "B2", "'Mehrdeutig' bedeutet:", ["unklar", "offensichtlich", "endgültig", "schädlich"], 0),
+    q("de-37", "vocabulary", "B2", "'Mildern' bedeutet:", ["abschwächen", "beschleunigen", "Zahlung vermeiden", "bestätigen"], 0),
+    q("de-38", "vocabulary", "B2", "'Prüfen' bedeutet hier:", ["genau untersuchen", "völlig ignorieren", "öffentlich loben", "schnell verkaufen"], 0),
+    q("de-39", "vocabulary", "B2", "'Pragmatisch' bedeutet:", ["praktisch", "emotional", "theoretisch", "romantisch"], 0),
+    q("de-40", "vocabulary", "B2", "'Unvermeidlich' bedeutet:", ["unvermeidlich", "unwahrscheinlich", "vorübergehend", "freiwillig"], 0),
+    q("de-41", "vocabulary", "C1", "'Vergänglich' bedeutet:", ["kurzlebig", "ewig", "mächtig", "verborgen"], 0),
+    q("de-42", "vocabulary", "C1", "'Allgegenwärtig' bedeutet:", ["überall vorhanden", "extrem selten", "völlig legal", "persönlich"], 0),
+    q("de-43", "vocabulary", "C1", "'Umsichtig' bedeutet:", ["vorsichtig", "rücksichtslos", "fröhlich", "naiv"], 0),
+    q("de-44", "vocabulary", "C1", "'Produktiv' bedeutet:", ["produktiv", "schweigsam", "feindlich", "zerbrechlich"], 0),
+    q("de-45", "vocabulary", "C1", "'Scheinbar' bedeutet:", ["anscheinend", "geheim", "echt", "geringfügig"], 0),
+
+    q("de-46", "reading", "A2", "Was macht Maria am Wochenende?", ["Sie besucht ihre Großmutter", "Sie arbeitet im Café", "Sie lernt Französisch", "Sie reist ins Ausland"], 0, "Maria lebt in einer kleinen Stadt. Unter der Woche arbeitet sie in einer Bibliothek. Am Wochenende besucht sie ihre Großmutter und liest mit ihr."),
+    q("de-47", "reading", "B1", "Warum wurde der Flug annulliert?", ["Schlechtes Wetter", "Technische Probleme", "Streik", "Wenige Verkäufe"], 0, "Passagiere warteten stundenlang, bis die Airline mitteilte, dass dichter Nebel die Landung unsicher machte. Alle Flüge wurden bis zum Morgen gestrichen."),
+    q("de-48", "reading", "B1", "Was ist die Hauptidee?", ["Recycling reduziert Abfall", "Plastik ist billiger", "Städte wachsen", "Energiepreise steigen"], 0, "Gemeinden, die Papier, Glas und Metall recyceln, schicken viel weniger Material auf Deponien. Das schützt die Umwelt."),
+    q("de-49", "reading", "B2", "Was lässt sich über Dr. Evans schließen?", ["Sie schätzt evidenzbasierte Entscheidungen", "Sie mag keine Teamarbeit", "Sie meidet Forschung", "Sie bevorzugt schnelle Lösungen"], 0, "Dr. Evans bestand darauf, jeden Datensatz zu prüfen, bevor sie den Behandlungsplan genehmigte. Kollegen lobten ihre Geduld und Gründlichkeit."),
+    q("de-50", "reading", "C1", "Der Ton des Autors ist am besten:", ["kritisch, aber konstruktiv", "begeistert", "gleichgültig", "humorvoll"], 0, "Obwohl die Politik lobenswerte Ziele hat, offenbart ihre Umsetzung besorgniserregende Lücken, die Führungskräfte beheben müssen."),
+
+    q("de-51", "completion", "A1", "Ich möchte ___ Wasser, bitte.", ["etwas", "viele", "wenige", "keine"], 0),
+    q("de-52", "completion", "A2", "Sie ist gut ___ Mathematik.", ["in", "an", "auf", "für"], 0),
+    q("de-53", "completion", "A2", "Wir freuen uns darauf, Sie bald ___ .", ["zu sehen", "sehen", "gesehen", "sieht"], 0),
+    q("de-54", "completion", "B1", "Das Meeting wurde wegen des Sturms ___ .", ["abgesagt", "abgesagte", "absagen", "sagt ab"], 0),
+    q("de-55", "completion", "B1", "Er gelang es, den Vorstand ___ .", ["zu überzeugen", "überzeugen", "überzeugte", "überzeugend"], 0),
+    q("de-56", "completion", "B2", "Die Beweise deuten ___ eine andere Schlussfolgerung.", ["auf", "an", "in", "für"], 0),
+    q("de-57", "completion", "B2", "Sie übernahm ___ Rolle der Teamleiterin.", ["die", "der", "den", "dem"], 0),
+    q("de-58", "completion", "C1", "Die Ergebnisse sind konsistent ___ früheren Studien.", ["mit", "zu", "für", "von"], 0),
+    q("de-59", "completion", "C1", "Er wurde wegen Fahrlässigkeit ___ .", ["angeklagt", "anklagte", "anklagen", "anklagend"], 0),
+    q("de-60", "completion", "B1", "Bitte mach das Licht ___, wenn du gehst.", ["aus", "an", "auf", "zu"], 0),
+
+    q("de-61", "usage", "A2", "Wählen Sie den richtigen Satz:", ["Sie mag kein scharfes Essen.", "Sie mag nicht scharfes Essen.", "Sie mag keinen scharfes Essen.", "Sie mag nicht scharfe Essen."], 0),
+    q("de-62", "usage", "A2", "Wählen Sie den richtigen Satz:", ["Es gibt drei Stühle im Zimmer.", "Es gibt drei Stuhl im Zimmer.", "Es sind drei Stühle im Zimmer.", "Es gibt drei Stuhle im Zimmer."], 0),
+    q("de-63", "usage", "B1", "Wählen Sie den richtigen Satz:", ["Keine der Antworten ist richtig.", "Keine der Antworten sind richtig.", "Keiner Antworten ist richtig.", "Keine Antwort ist richtig sind."], 0),
+    q("de-64", "usage", "B1", "Wählen Sie den richtigen Satz:", ["Jeder Student hat ein Zertifikat erhalten.", "Jeder Studenten haben ein Zertifikat erhalten.", "Jeder Student haben ein Zertifikat erhalten.", "Jede Student hat ein Zertifikat erhalten."], 0),
+    q("de-65", "usage", "B2", "Wählen Sie den richtigen Satz:", ["Die Daten deuten auf einen neuen Trend hin.", "Die Daten deutet auf einen neuen Trend hin.", "Die Datens deuten auf einen neuen Trend hin.", "Die Daten deutend auf einen neuen Trend hin."], 0),
+    q("de-66", "usage", "B2", "Wählen Sie den richtigen Satz:", ["Nachdem sie den Bericht fertiggestellt hatte, schickte sie ihn an den Kunden.", "Nachdem der Bericht fertiggestellt war, schickte sie ihn an den Kunden.", "Fertig den Bericht, schickte sie an den Kunden.", "Fertiggestellt den Bericht, wurde an den Kunden geschickt."], 0),
+    q("de-67", "usage", "C1", "Wählen Sie den richtigen Satz:", ["Die Zahl der Bewerber ist gestiegen.", "Die Zahl der Bewerber sind gestiegen.", "Eine Zahl von Bewerber ist gestiegen.", "Die Zahl der Bewerber sind gestiegen worden."], 0),
+    q("de-68", "usage", "C1", "Wählen Sie den richtigen Satz:", ["Wen haben Sie zum Seminar eingeladen?", "Wer haben Sie zum Seminar eingeladen?", "Wen haben Sie zum Seminar einladen?", "Wer haben Sie zum Seminar einladen?"], 0),
+    q("de-69", "usage", "B1", "Wählen Sie den richtigen Satz:", ["Ich wohne hier seit 2018.", "Ich wohne hier seit 2018 Jahr.", "Ich wohne hier von 2018.", "Ich wohne hier seit dem 2018."], 0),
+    q("de-70", "usage", "A2", "Wählen Sie den richtigen Satz:", ["Kannst du mir bei dieser Übung helfen?", "Kannst du mir bei diesen Übung helfen?", "Kannst du mir helfen bei dieser Übung zu?", "Kannst du mir helfen mit dieser Übung?"], 0)
+  ];
+}
+
+function buildChinese() {
+  return [
+    q("zh-01", "grammar", "A1", "她___学生。", ["是", "有", "在", "去"], 0),
+    q("zh-02", "grammar", "A1", "我每天早上___咖啡。", ["喝", "喝了", "在喝", "喝过"], 0),
+    q("zh-03", "grammar", "A1", "我们___杜尚别。", ["住在", "住在的", "住", "住了"], 0),
+    q("zh-04", "grammar", "A1", "你___英语吗？", ["会说", "说", "说了", "在说"], 0),
+    q("zh-05", "grammar", "A1", "他坐公交车___学校。", ["去", "来", "到", "在"], 0),
+    q("zh-06", "grammar", "A2", "昨天我___作业。", ["做了", "做", "在做", "要做"], 0),
+    q("zh-07", "grammar", "A2", "她从来没___这里。", ["住过", "住", "在住", "住了"], 0),
+    q("zh-08", "grammar", "A2", "如果下雨，我们___家里。", ["就待在", "待在", "待了", "要待"], 0),
+    q("zh-09", "grammar", "A2", "这本书比那本___。", ["更有意思", "有意思", "最有意思", "意思"], 0),
+    q("zh-10", "grammar", "A2", "我正在看书的时候，他___来了。", ["突然", "已经", "再", "又"], 0),
+    q("zh-11", "grammar", "B1", "到明年，我___学位。", ["就完成", "完成了", "完成", "在完成"], 0),
+    q("zh-12", "grammar", "B1", "报告昨天___经理写好了。", ["被", "把", "让", "给"], 0),
+    q("zh-13", "grammar", "B1", "她建议早点___。", ["出发", "出发了", "出发的", "要出发"], 0),
+    q("zh-14", "grammar", "B1", "我希望我___更多时间。", ["有", "有了", "会有", "要有"], 0),
+    q("zh-15", "grammar", "B1", "他否认___钱。", ["拿了", "拿", "在拿", "要拿"], 0),
+    q("zh-16", "grammar", "B2", "我刚关上门，电话___响了。", ["就", "才", "又", "还"], 0),
+    q("zh-17", "grammar", "B2", "他不仅迟到，___忘了文件。", ["还", "也", "又", "就"], 0),
+    q("zh-18", "grammar", "B2", "这个___延期的项目终于启动了。", ["被", "把", "让", "给"], 0),
+    q("zh-19", "grammar", "B2", "我宁愿你___在这里吸烟。", ["不要", "没", "别", "不"], 0),
+    q("zh-20", "grammar", "B2", "我们刚到，___开始下雨了。", ["就", "才", "又", "还"], 0),
+    q("zh-21", "grammar", "C1", "委员会建议___他解雇。", ["应该", "会", "要", "了"], 0),
+    q("zh-22", "grammar", "C1", "___这种情况，结果是可预见的。", ["鉴于", "关于", "由于", "根据"], 0),
+    q("zh-23", "grammar", "C1", "他们刚发布消息，股票___下跌。", ["就", "才", "又", "还"], 0),
+    q("zh-24", "grammar", "C1", "这个提议无异于___认罪。", ["承认", "承认的", "承认了", "要承认"], 0),
+    q("zh-25", "grammar", "C1", "要不是她的帮助，我们___成功。", ["不会", "没", "不", "别"], 0),
+
+    q("zh-26", "vocabulary", "A1", "买食物的地方：", ["超市", "图书馆", "医院", "机场"], 0),
+    q("zh-27", "vocabulary", "A1", "“热”的反义词是：", ["冷", "暖", "凉", "湿"], 0),
+    q("zh-28", "vocabulary", "A1", "用来写字的东西：", ["笔", "椅子", "门", "窗户"], 0),
+    q("zh-29", "vocabulary", "A2", "“推迟”的意思是：", ["延期", "取消", "完成", "开始"], 0),
+    q("zh-30", "vocabulary", "A2", "“收据”是：", ["付款凭证", "一种食物", "车票", "工作邀请"], 0),
+    q("zh-31", "vocabulary", "A2", "“慷慨”的意思是：", ["愿意给予", "很生气", "很累", "不诚实"], 0),
+    q("zh-32", "vocabulary", "B1", "“可靠”的意思是：", ["值得信赖", "昂贵", "临时", "可选"], 0),
+    q("zh-33", "vocabulary", "B1", "“分配资源”的意思是：", ["分配", "销毁", "忽视", "借用"], 0),
+    q("zh-34", "vocabulary", "B1", "“后果”的意思是：", ["结果", "开始", "许可", "方法"], 0),
+    q("zh-35", "vocabulary", "B1", "“可行”的意思是：", ["可能", "非法", "紧急", "脆弱"], 0),
+    q("zh-36", "vocabulary", "B2", "“模糊”的意思是：", ["不清楚", "明显", "最终", "有害"], 0),
+    q("zh-37", "vocabulary", "B2", "“缓解”的意思是：", ["减轻", "加速", "逃避付款", "确认"], 0),
+    q("zh-38", "vocabulary", "B2", "“仔细审查”的意思是：", ["仔细检查", "完全忽视", "公开表扬", "快速出售"], 0),
+    q("zh-39", "vocabulary", "B2", "“务实”的意思是：", ["实际", "感性", "理论", "浪漫"], 0),
+    q("zh-40", "vocabulary", "B2", "“不可避免”的意思是：", ["无法避免", "不太可能", "暂时", "自愿"], 0),
+    q("zh-41", "vocabulary", "C1", "“短暂”的意思是：", ["短命", "永恒", "强大", "隐藏"], 0),
+    q("zh-42", "vocabulary", "C1", "“无处不在”的意思是：", ["到处都有", "极其罕见", "完全合法", "私人"], 0),
+    q("zh-43", "vocabulary", "C1", "“谨慎”的意思是：", ["小心", "鲁莽", "快乐", "天真"], 0),
+    q("zh-44", "vocabulary", "C1", "“多产”的意思是：", ["高产", "沉默", "敌对", "脆弱"], 0),
+    q("zh-45", "vocabulary", "C1", "“表面上的”意思是：", ["表面上", "秘密", "真正", "微小"], 0),
+
+    q("zh-46", "reading", "A2", "玛丽亚周末做什么？", ["看望奶奶", "在咖啡馆工作", "学法语", "出国旅行"], 0, "玛丽亚住在一个小镇。平日她在图书馆工作。周末她去看望奶奶，一起读书。"),
+    q("zh-47", "reading", "B1", "航班为什么取消？", ["天气不好", "技术问题", "员工罢工", "售票少"], 0, "乘客等了几个小时，航空公司宣布浓雾使降落不安全。所有航班取消到早上。"),
+    q("zh-48", "reading", "B1", "主要观点是什么？", ["回收减少垃圾", "塑料更便宜", "城市在增长", "能源价格上涨"], 0, "回收纸张、玻璃和金属的社区送往垃圾场的材料少得多。这保护环境并节约资源。"),
+    q("zh-49", "reading", "B2", "关于埃文斯医生可以推断什么？", ["她重视循证决策", "她不喜欢团队合作", "她回避研究", "她喜欢快速解决"], 0, "埃文斯医生坚持在批准治疗方案前审查每个数据集。同事称赞她的耐心和严谨。"),
+    q("zh-50", "reading", "C1", "作者的语气最好描述为：", ["批评但建设性", "热情", "冷漠", "幽默"], 0, "虽然该政策目标值得称赞，但其实施暴露了令人担忧的缺口，领导者在宣称成功前必须解决。"),
+
+    q("zh-51", "completion", "A1", "请给我___水。", ["一点", "很多", "几个", "很少"], 0),
+    q("zh-52", "completion", "A2", "她擅长___数学。", ["—", "的", "在", "对"], 0),
+    q("zh-53", "completion", "A2", "我们期待很快___您。", ["见到", "看见", "看到", "见了"], 0),
+    q("zh-54", "completion", "B1", "会议因暴风雨___了。", ["取消", "取消了", "在取消", "要取消"], 0),
+    q("zh-55", "completion", "B1", "他成功___了董事会。", ["说服", "说服了", "在说服", "要说服"], 0),
+    q("zh-56", "completion", "B2", "证据指向___不同的结论。", ["一个", "的", "了", "在"], 0),
+    q("zh-57", "completion", "B2", "她承担了团队领导的___。", ["角色", "工作", "任务", "职位"], 0),
+    q("zh-58", "completion", "C1", "发现与早期研究___。", ["一致", "相同", "符合", "一样"], 0),
+    q("zh-59", "completion", "C1", "他被指控___。", ["疏忽", "疏忽的", "疏忽了", "疏忽罪"], 0),
+    q("zh-60", "completion", "B1", "离开时请把灯___。", ["关掉", "关了", "关闭", "关"], 0),
+
+    q("zh-61", "usage", "A2", "选择正确的句子：", ["她不喜欢辣的食物。", "她不喜欢辣的的食物。", "她没喜欢辣的食物。", "她不喜欢辣食物。"], 0),
+    q("zh-62", "usage", "A2", "选择正确的句子：", ["房间里有三把椅子。", "房间里有三椅子。", "房间有三把的椅子。", "房间里三把椅子有。"], 0),
+    q("zh-63", "usage", "B1", "选择正确的句子：", ["两个答案都不对。", "两个答案都不对了。", "两个答案不对都。", "都不对两个答案。"], 0),
+    q("zh-64", "usage", "B1", "选择正确的句子：", ["每个学生都收到了证书。", "每个学生收到了证书都。", "每个学生们收到了证书。", "每个学生都收到证书了都。"], 0),
+    q("zh-65", "usage", "B2", "选择正确的句子：", ["数据表明了一种新趋势。", "数据表明了的一种新趋势。", "数据表明新趋势了一种。", "数据表明了新趋势一种。"], 0),
+    q("zh-66", "usage", "B2", "选择正确的句子：", ["完成报告后，她把它发给了客户。", "完成报告后，它被发给了客户。", "报告完成后，客户从她收到了。", "完成了报告，她发给客户它。"], 0),
+    q("zh-67", "usage", "C1", "选择正确的句子：", ["申请人数增加了。", "申请人数增加。", "申请的人数增加了都。", "人数申请增加了。"], 0),
+    q("zh-68", "usage", "C1", "选择正确的句子：", ["你邀请了谁来研讨会？", "你邀请谁来了研讨会？", "你邀请了谁来了研讨会吗？", "谁你邀请了来研讨会？"], 0),
+    q("zh-69", "usage", "B1", "选择正确的句子：", ["我从2018年就住在这里。", "我住在这里从2018年。", "我2018年从这里住。", "我住在从这里2018年。"], 0),
+    q("zh-70", "usage", "A2", "选择正确的句子：", ["你能帮我做这道练习吗？", "你能帮我做这练习吗道？", "你能帮助我这道练习吗？", "你帮我能做这道练习吗？"], 0)
+  ];
+}
+
+if (!fs.existsSync(OUT)) fs.mkdirSync(OUT, { recursive: true });
+
+const banks = {
+  en: buildEnglish(),
+  ru: buildRussian(),
+  de: buildGerman(),
+  zh: buildChinese()
+};
+
+for (const [lang, items] of Object.entries(banks)) {
+  const file = path.join(OUT, `${lang}.json`);
+  fs.writeFileSync(file, JSON.stringify(items, null, 2), "utf8");
+  console.log(`Wrote ${file} (${items.length} questions)`);
+}
