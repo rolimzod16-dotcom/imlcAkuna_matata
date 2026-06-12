@@ -47,13 +47,11 @@
         a.setAttribute("href", langUrl(href, lang));
       }
     });
-    document.querySelectorAll("link[rel='canonical']").forEach((link) => {
-      const href = link.getAttribute("href");
-      if (href && href.includes("imlc.tj")) {
-        const page = global.location.pathname.replace(/^\/(ru|tj|en)/, "") || "/";
-        link.setAttribute("href", `https://imlc.tj/${lang}${page === "/" ? "/" : page}`);
-      }
-    });
+    if (global.IMLC_SEO) {
+      const page = global.IMLC_SEO.getPageFromBody();
+      const canonical = document.querySelector('link[rel="canonical"]');
+      if (canonical) canonical.setAttribute("href", global.IMLC_SEO.pageUrl(lang, page.slug));
+    }
   }
 
   function t(lang, key) {
@@ -151,6 +149,7 @@
     });
 
     applyMeta(lang);
+    if (typeof global.IMLC_applySeo === "function") global.IMLC_applySeo(lang);
     updateDocumentLinks(lang);
     const mapFrame = document.querySelector(".map-wrap iframe");
     if (mapFrame && dict["a11y.map"]) mapFrame.setAttribute("title", dict["a11y.map"]);
@@ -178,12 +177,15 @@
   global.IMLC_langUrl = langUrl;
 
   function bindSwitcher() {
-    document.querySelectorAll(".lang-switcher button").forEach((btn) => {
-      btn.replaceWith(btn.cloneNode(true));
+    if (global._imlcLangSwitcherBound) return;
+    // Event delegation: robust for dynamic/re-rendered switchers (desktop + mobile), no per-button clone/re-bind needed
+    document.addEventListener("click", (e) => {
+      const btn = e.target.closest(".lang-switcher button[data-lang]");
+      if (btn) {
+        applyI18n(btn.dataset.lang);
+      }
     });
-    document.querySelectorAll(".lang-switcher button").forEach((btn) => {
-      btn.addEventListener("click", () => applyI18n(btn.dataset.lang));
-    });
+    global._imlcLangSwitcherBound = true;
   }
 
   function init() {
@@ -201,7 +203,5 @@
     init();
   }
 
-  document.addEventListener("DOMContentLoaded", () => {
-    document.addEventListener("imlc-layout-ready", init);
-  });
+  document.addEventListener("imlc-layout-ready", init);
 })(window);
