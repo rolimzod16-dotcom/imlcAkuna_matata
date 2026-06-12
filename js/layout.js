@@ -154,7 +154,7 @@
     <div class="placement-overlay" id="placement-overlay" role="dialog" aria-modal="true" style="display:none;">
       <div class="placement-panel">
         <div class="placement-header">
-          <h2 class="placement-title" data-i18n="cta.placement">${defaultLabel("cta.placement")}</h2>
+          <h2 class="placement-title"></h2>
           <button type="button" class="placement-close" data-i18n-aria="a11y.modalClose">×</button>
         </div>
         <div class="placement-body"></div>

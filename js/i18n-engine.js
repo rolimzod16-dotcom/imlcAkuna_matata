@@ -154,7 +154,7 @@
     const mapFrame = document.querySelector(".map-wrap iframe");
     if (mapFrame && dict["a11y.map"]) mapFrame.setAttribute("title", dict["a11y.map"]);
     document.documentElement.setAttribute("data-lang", lang);
-    document.querySelectorAll(".lang-switcher button").forEach((btn) => {
+    document.querySelectorAll(".lang-switcher button, .mobile-nav-lang button").forEach((btn) => {
       btn.classList.toggle("active", btn.dataset.lang === lang);
     });
     localStorage.setItem("imlc-lang", lang);
@@ -180,7 +180,7 @@
     if (global._imlcLangSwitcherBound) return;
     // Event delegation: robust for dynamic/re-rendered switchers (desktop + mobile), no per-button clone/re-bind needed
     document.addEventListener("click", (e) => {
-      const btn = e.target.closest(".lang-switcher button[data-lang]");
+      const btn = e.target.closest(".lang-switcher button[data-lang], .mobile-nav-lang button[data-lang]");
       if (btn) {
         applyI18n(btn.dataset.lang);
       }
