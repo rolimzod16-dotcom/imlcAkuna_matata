@@ -6,6 +6,8 @@
     { href: "teachers.html", key: "nav.teachers" },
     { href: "study-abroad.html", key: "nav.abroad" },
     { href: "about.html", key: "nav.about" },
+    { href: "faq.html", key: "nav.faq" },
+    { href: "blog.html", key: "nav.blog" },
     { href: "contact.html", key: "nav.contact" }
   ];
 

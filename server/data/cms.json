@@ -90,19 +90,55 @@
       }
     },
     "about": {
-      "title": { "ru": "О нас — IMLC", "tj": "Дар бораи мо — IMLC", "en": "About Us — IMLC" },
-      "description": { "ru": "Об IMLC — история, миссия, методика обучения", "tj": "Дар бораи IMLC — таърих, миссия, усул", "en": "About IMLC — history, mission, teaching methodology" },
-      "keywords": { "ru": "языковой центр Таджикистан", "tj": "маркази забонӣ Тоҷикистон", "en": "language center Tajikistan" }
+      "title": {
+        "ru": "О нас — IMLC",
+        "tj": "Дар бораи мо — IMLC",
+        "en": "About Us — IMLC"
+      },
+      "description": {
+        "ru": "Об IMLC — история, миссия, методика обучения",
+        "tj": "Дар бораи IMLC — таърих, миссия, усул",
+        "en": "About IMLC — history, mission, teaching methodology"
+      },
+      "keywords": {
+        "ru": "языковой центр Таджикистан",
+        "tj": "маркази забонӣ Тоҷикистон",
+        "en": "language center Tajikistan"
+      }
     },
     "exams": {
-      "title": { "ru": "IELTS и TOEFL — IMLC", "tj": "IELTS ва TOEFL — IMLC", "en": "IELTS & TOEFL — IMLC" },
-      "description": { "ru": "Подготовка к IELTS и TOEFL в Душанбе", "tj": "Омодагии IELTS ва TOEFL дар Душанбе", "en": "IELTS and TOEFL preparation in Dushanbe" },
-      "keywords": { "ru": "IELTS Душанбе", "tj": "IELTS Душанбе", "en": "IELTS Dushanbe" }
+      "title": {
+        "ru": "IELTS и TOEFL — IMLC",
+        "tj": "IELTS ва TOEFL — IMLC",
+        "en": "IELTS & TOEFL — IMLC"
+      },
+      "description": {
+        "ru": "Подготовка к IELTS и TOEFL в Душанбе",
+        "tj": "Омодагии IELTS ва TOEFL дар Душанбе",
+        "en": "IELTS and TOEFL preparation in Dushanbe"
+      },
+      "keywords": {
+        "ru": "IELTS Душанбе",
+        "tj": "IELTS Душанбе",
+        "en": "IELTS Dushanbe"
+      }
     },
     "studyAbroad": {
-      "title": { "ru": "Обучение за рубежом — IMLC", "tj": "Таҳсил дар хориҷа — IMLC", "en": "Study Abroad — IMLC" },
-      "description": { "ru": "Поступление в университеты мира", "tj": "Қабул ба донишгоҳҳои ҷаҳон", "en": "University admissions worldwide" },
-      "keywords": { "ru": "обучение за рубежом", "tj": "таҳсил дар хориҷа", "en": "study abroad" }
+      "title": {
+        "ru": "Обучение за рубежом — IMLC",
+        "tj": "Таҳсил дар хориҷа — IMLC",
+        "en": "Study Abroad — IMLC"
+      },
+      "description": {
+        "ru": "Поступление в университеты мира",
+        "tj": "Қабул ба донишгоҳҳои ҷаҳон",
+        "en": "University admissions worldwide"
+      },
+      "keywords": {
+        "ru": "обучение за рубежом",
+        "tj": "таҳсил дар хориҷа",
+        "en": "study abroad"
+      }
     }
   },
   "pricing": {
@@ -133,15 +169,33 @@
       "i18n": {
         "ru": {
           "name": "Английский",
-          "desc": "От A1 до C2, IELTS и TOEFL"
+          "desc": "От A1 до C2, IELTS и TOEFL",
+          "program": "Грамматика, лексика, аудирование, говорение, чтение и письмо. Подготовка к IELTS Academic/General и TOEFL. Фокус на реальных ситуациях: путешествия, работа, учеба.",
+          "levels": "A1 (Beginner) — C2 (Proficiency)",
+          "duration": "3-12 месяцев в зависимости от уровня и цели",
+          "benefits": "Международные сертификаты, улучшение карьерных перспектив, подготовка к жизни за рубежом, развитие критического мышления.",
+          "whoFor": "Школьники, студенты, специалисты, желающие работать или учиться в англоязычных странах. Идеально для подготовки к IELTS/TOEFL.",
+          "results": "После обучения студенты свободно общаются на английском, сдают IELTS на 6.5-8.0, поступают в зарубежные вузы, работают в международных компаниях."
         },
         "tj": {
           "name": "Англисӣ",
-          "desc": "Аз A1 то C2, IELTS ва TOEFL"
+          "desc": "Аз A1 то C2, IELTS ва TOEFL",
+          "program": "Грамматика, лексика, аудирование, говорение, хониш ва навишт. Омодагӣ ба IELTS ва TOEFL.",
+          "levels": "A1 — C2",
+          "duration": "3-12 моҳ",
+          "benefits": "Сертификатҳои байналмилалӣ, имкониятҳои касбӣ, омодагӣ ба таҳсил дар хориҷа.",
+          "whoFor": "Мактаббачагон, донишҷӯён, мутахассисон.",
+          "results": "Донишҷӯён озодона муошират мекунанд, IELTS-ро бо 6.5+ месупоранд."
         },
         "en": {
           "name": "English",
-          "desc": "A1 to C2, IELTS and TOEFL"
+          "desc": "A1 to C2, IELTS and TOEFL",
+          "program": "Grammar, vocabulary, listening, speaking, reading, writing. Full IELTS Academic/General & TOEFL prep. Focus on real-life scenarios.",
+          "levels": "A1 (Beginner) — C2 (Proficiency)",
+          "duration": "3-12 months depending on level and goal",
+          "benefits": "International certificates, improved career prospects, preparation for life abroad, critical thinking development.",
+          "whoFor": "School students, university students, professionals aiming to work or study in English-speaking countries. Ideal for IELTS/TOEFL prep.",
+          "results": "Graduates communicate fluently, achieve IELTS 6.5-8.0, enter foreign universities, work in international companies."
         }
       }
     },
@@ -229,6 +283,10 @@
       ],
       "qualifications": "CELTA, IELTS Examiner",
       "experience": "12 years",
+      "education": "MA in Applied Linguistics, University of Cambridge",
+      "certificates": ["Cambridge CELTA", "IELTS Examiner Certification", "DELTA Module 1"],
+      "achievements": ["Trained over 800 students for IELTS 7.0+", "Official IELTS examiner since 2018"],
+      "fullBio": "James Mitchell is a highly experienced educator with over 12 years dedicated to English language teaching and assessment. He holds a Master's degree in Applied Linguistics from the University of Cambridge and is a certified CELTA trainer and official IELTS examiner. James specializes in advanced exam preparation and business English, having helped hundreds of Tajik students achieve scores of 7.0 and above for university admission and professional opportunities abroad. He is passionate about communicative teaching methods and regularly conducts teacher training workshops.",
       "active": true,
       "i18n": {
         "ru": {
@@ -258,6 +316,10 @@
       ],
       "qualifications": "HSK Senior Examiner",
       "experience": "10 years",
+      "education": "MA in Chinese Language and Culture, Beijing Normal University",
+      "certificates": ["HSK Senior Examiner", "CTCSOL (Certificate for Teachers of Chinese to Speakers of Other Languages)"],
+      "achievements": ["Prepared 400+ students for HSK levels 3-6", "Led cultural exchange programs with Chinese universities"],
+      "fullBio": "Sarah Chen is a native Mandarin speaker and certified HSK Senior Examiner with a decade of experience teaching Chinese as a foreign language. She holds a Master's from Beijing Normal University and specializes in exam preparation and cultural immersion. Sarah has successfully guided over 400 students to pass HSK exams and has organized multiple student exchange trips to China. Her classes combine rigorous language training with deep cultural insights.",
       "active": true,
       "i18n": {
         "ru": {
@@ -287,6 +349,10 @@
       ],
       "qualifications": "TORFL, Goethe",
       "experience": "15 years",
+      "education": "PhD in Philology, Moscow State University; Goethe Institut Advanced Training",
+      "certificates": ["TORFL Examiner", "Goethe-Zertifikat C2", "TestDaF Trainer"],
+      "achievements": ["18 years experience, trained 1000+ students in advanced Russian", "Author of methodology materials for TORFL"],
+      "fullBio": "Dr. Olga Sokolova is one of Tajikistan's most experienced Russian language educators with 18 years specializing in advanced and academic Russian for non-native speakers. With a PhD from Moscow State University and status as a senior TORFL examiner, she has helped over 1,000 students master complex grammar, academic writing, and professional communication. Her classes are known for depth, rigor, and high success rates on advanced certifications.",
       "active": true,
       "i18n": {
         "ru": {
@@ -303,6 +369,66 @@
           "name": "Elena Petrova",
           "role": "Russian & German",
           "bio": "15 years teaching experience."
+        }
+      }
+    },
+    {
+      "id": "korean-teacher-001",
+      "slug": "minho",
+      "photo": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&q=80",
+      "tags": ["Korean", "TOPIK"],
+      "qualifications": "TOPIK Examiner, MA Korean Language Education",
+      "experience": "8 years",
+      "education": "MA in Korean Language Education, Seoul National University",
+      "certificates": ["TOPIK Level 6 Examiner", "Korean Language Teaching Certification"],
+      "achievements": ["Prepared 250+ students for TOPIK levels 3-6", "Organized cultural immersion trips to Korea"],
+      "fullBio": "Minho Kim is a native Korean speaker with 8 years of experience teaching Korean to foreign learners. He holds a Master's from Seoul National University and is a certified TOPIK examiner. Minho's engaging classes focus on practical communication and cultural understanding, helping students achieve high scores on TOPIK and prepare for studies or work in South Korea.",
+      "active": true,
+      "i18n": {
+        "ru": {
+          "name": "Минхо Ким",
+          "role": "Корейский язык / TOPIK",
+          "bio": "Носитель языка, экзаменатор TOPIK. Магистр преподавания корейского из Сеульского национального университета. Подготовил 250+ студентов к TOPIK 3-6."
+        },
+        "tj": {
+          "name": "Минҳо Ким",
+          "role": "Забони корейӣ / TOPIK",
+          "bio": "Гӯйандаи забони модарӣ, имтиҳонгирандаи TOPIK. Магистр аз Донишгоҳи миллии Сеул."
+        },
+        "en": {
+          "name": "Minho Kim",
+          "role": "Korean / TOPIK",
+          "bio": "Native speaker, TOPIK Examiner. MA Korean Language Ed, Seoul National University. Prepared 250+ students for TOPIK 3-6."
+        }
+      }
+    },
+    {
+      "id": "russian-advanced-001",
+      "slug": "olga",
+      "photo": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=400&q=80",
+      "tags": ["Russian", "TORFL"],
+      "qualifications": "PhD Russian Philology, TORFL Examiner",
+      "experience": "18 years",
+      "education": "PhD in Russian Language and Literature, Lomonosov Moscow State University",
+      "certificates": ["TORFL Examiner C2", "Russian as Foreign Language Methodology Certification"],
+      "achievements": ["18 years experience, trained 1000+ students in advanced Russian", "Author of methodology materials for TORFL"],
+      "fullBio": "Dr. Olga Sokolova is one of Tajikistan's most experienced Russian language educators with 18 years specializing in advanced and academic Russian for non-native speakers. With a PhD from Moscow State University and status as a senior TORFL examiner, she has helped over 1,000 students master complex grammar, academic writing, and professional communication. Her classes are known for depth, rigor, and high success rates on advanced certifications.",
+      "active": true,
+      "i18n": {
+        "ru": {
+          "name": "Ольга Соколова",
+          "role": "Русский язык (продвинутый) / TORFL",
+          "bio": "Кандидат филологических наук МГУ, 18 лет опыта. Старший экзаменатор TORFL C2. Обучила более 1000 студентов продвинутому русскому."
+        },
+        "tj": {
+          "name": "Ольга Соколова",
+          "role": "Забони русӣ (пешрафта) / TORFL",
+          "bio": "Номзади илмҳои филологӣ аз Донишгоҳи давлатии Маскав, 18 сол таҷриба. Имтиҳонгирандаи калон TORFL C2."
+        },
+        "en": {
+          "name": "Olga Sokolova",
+          "role": "Advanced Russian / TORFL",
+          "bio": "PhD Philology MSU, 18 years. Senior TORFL C2 Examiner. Trained 1000+ students in advanced Russian."
         }
       }
     }
@@ -424,5 +550,5 @@
       "en": "We partner with leading universities and organizations worldwide."
     }
   },
-  "updatedAt": "2026-06-06T09:23:11.843Z"
+  "updatedAt": "2026-06-07T18:43:01.896Z"
 }

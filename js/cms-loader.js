@@ -1,7 +1,7 @@
 (function () {
   "use strict";
 
-  const POLL_MS = 3000;
+  const POLL_MS = 30000;
   let lastUpdated = null;
   let pollTimer = null;
 
@@ -18,6 +18,11 @@
 
   function teacherI18n(teacher, key) {
     return t({ ru: teacher.i18n?.ru?.[key], tj: teacher.i18n?.tj?.[key], en: teacher.i18n?.en?.[key] });
+  }
+
+  function optimizePhotoUrl(url) {
+    if (!url || !url.includes("unsplash.com")) return url;
+    return url.replace(/w=\d+/, "w=280").replace(/q=\d+/, "q=65");
   }
 
   function localeDict() {
@@ -104,6 +109,58 @@
     document.querySelectorAll(`[data-i18n="${key}"]`).forEach((el) => { el.textContent = value; });
   }
 
+  function telegramLabel(url) {
+    if (!url) return "";
+    const m = String(url).match(/t\.me\/([^/?#]+)/i);
+    return m ? "@" + m[1] : url;
+  }
+
+  function whatsappHref(settings) {
+    if (settings.social?.whatsapp) return settings.social.whatsapp;
+    const digits = String(settings.whatsapp || settings.phone || "").replace(/\D/g, "");
+    return digits ? `https://wa.me/${digits}` : "";
+  }
+
+  function applyContactSettings(settings) {
+    const phone = settings.phone || "";
+    const whatsapp = settings.whatsapp || phone;
+    const email = settings.email || "";
+    const address = t(settings.address);
+    const waHref = whatsappHref(settings);
+    const tgHref = settings.social?.telegram || "";
+    const tgLabel = telegramLabel(tgHref);
+
+    document.querySelectorAll("[data-cms-phone]").forEach((el) => {
+      el.textContent = phone;
+      if (el.tagName === "A") el.href = "tel:" + phone.replace(/\s/g, "");
+    });
+
+    document.querySelectorAll("[data-cms-whatsapp]").forEach((el) => {
+      if (waHref) {
+        if (el.tagName === "A") el.href = waHref;
+        if (!el.dataset.cmsKeepText) el.textContent = whatsapp;
+      }
+    });
+
+    document.querySelectorAll("[data-cms-telegram]").forEach((el) => {
+      if (tgHref) {
+        if (el.tagName === "A") el.href = tgHref;
+        if (!el.dataset.cmsKeepText) el.textContent = tgLabel;
+      }
+    });
+
+    document.querySelectorAll("[data-cms-email]").forEach((el) => {
+      el.textContent = email;
+      if (el.tagName === "A") el.href = "mailto:" + email;
+    });
+
+    document.querySelectorAll("[data-cms-address]").forEach((el) => {
+      el.textContent = address;
+    });
+
+    if (address) setI18nText("contact.address", address);
+  }
+
   function postRequest(type, data) {
     fetch("/api/public/request", {
       method: "POST",
@@ -129,21 +186,7 @@
     if (!data) return;
 
     if (data.settings) {
-      document.querySelectorAll("[data-cms-phone]").forEach((el) => {
-        el.textContent = data.settings.phone;
-        if (el.tagName === "A") el.href = "tel:" + data.settings.phone.replace(/\s/g, "");
-      });
-      document.querySelectorAll("[data-cms-email]").forEach((el) => {
-        el.textContent = data.settings.email;
-        if (el.tagName === "A") el.href = "mailto:" + data.settings.email;
-      });
-      document.querySelectorAll("[data-cms-address]").forEach((el) => { el.textContent = t(data.settings.address); });
-      if (data.settings.social?.whatsapp) {
-        document.querySelectorAll("[data-cms-whatsapp]").forEach((el) => { el.href = data.settings.social.whatsapp; });
-      }
-      if (data.settings.social?.telegram) {
-        document.querySelectorAll("[data-cms-telegram]").forEach((el) => { el.href = data.settings.social.telegram; });
-      }
+      applyContactSettings(data.settings);
     }
 
     applyPricing(data);
@@ -243,7 +286,7 @@
     const items = [...data.partners].sort((a, b) => a.order - b.order);
     track.innerHTML = items.concat(items).map((p) => {
       const inner = p.logo
-        ? `<img src="${p.logo}" alt="${p.name}" loading="lazy">`
+        ? `<img src="${optimizePhotoUrl(p.logo)}" alt="${p.name}" loading="lazy" decoding="async" fetchpriority="low" width="140" height="48">`
         : `<span class="partner-name">${p.name}</span>`;
       return p.url
         ? `<a href="${p.url}" class="partner-item" target="_blank" rel="noopener">${inner}</a>`
@@ -260,7 +303,7 @@
         <div class="stars">${"★".repeat(item.rating || 5)}</div>
         <p>"${t({ ru: i.ru?.quote, tj: i.tj?.quote, en: i.en?.quote })}"</p>
         <div class="testimonial-author">
-          ${item.photo ? `<img src="${item.photo}" alt="" width="48" height="48" style="border-radius:50%;object-fit:cover">` : ""}
+          ${item.photo ? `<img src="${optimizePhotoUrl(item.photo)}" alt="" width="48" height="48" loading="lazy" decoding="async" style="border-radius:50%;object-fit:cover">` : ""}
           <div><strong>${t({ ru: i.ru?.name, tj: i.tj?.name, en: i.en?.name })}</strong><span>${t({ ru: i.ru?.role, tj: i.tj?.role, en: i.en?.role })}</span></div>
         </div></article>`;
     }).join("");
@@ -293,18 +336,54 @@
       const name = teacherI18n(teacher, "name");
       const role = teacherI18n(teacher, "role");
       const bio = teacherI18n(teacher, "bio");
-      const photo = teacher.photo || "";
+      const photo = optimizePhotoUrl(teacher.photo || "");
       const tags = (teacher.tags || []).map((tag) => `<span class="tag">${tag}</span>`).join("");
+      const edu = teacher.education ? `<p style="font-size:0.8rem;margin:0.25rem 0"><strong>Образование:</strong> ${teacher.education}</p>` : '';
+      const certs = (teacher.certificates || []).length ? `<p style="font-size:0.8rem;margin:0.25rem 0"><strong>Сертификаты:</strong> ${(teacher.certificates || []).join(', ')}</p>` : '';
+      const achievements = (teacher.achievements || []).length ? `<p style="font-size:0.8rem;margin:0.25rem 0"><strong>Достижения:</strong> ${(teacher.achievements || []).join('; ')}</p>` : '';
+      const longBio = teacher.fullBio ? teacherI18n(teacher, 'fullBio') || bio : bio;
       return `<article class="card teacher-card reveal">
-        ${photo ? `<img src="${photo}" alt="${name}" loading="lazy">` : ""}
+        ${photo ? `<img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="${photo}" alt="${name}" loading="lazy" decoding="async" fetchpriority="low" width="320" height="320" class="lazy-cms-img">` : ""}
         <div class="info">
           <h3>${name}</h3>
           <p style="color:var(--gold-600);font-weight:600;font-size:0.85rem">${role}</p>
-          <p style="font-size:0.85rem;color:var(--text-muted);margin:0.5rem 0">${bio}</p>
+          <p style="font-size:0.85rem;color:var(--text-muted);margin:0.5rem 0">${longBio}</p>
+          ${edu}
+          ${certs}
+          ${achievements}
           <div class="langs">${tags}</div>
         </div>
       </article>`;
     }).join("");
+    observeLazyImages(grid);
+  }
+
+  function observeLazyImages(root) {
+    if (!root) return;
+    const imgs = root.querySelectorAll("img.lazy-cms-img[data-src]");
+    if (!imgs.length) return;
+    const load = (img) => {
+      if (!img.dataset.src) return;
+      img.src = img.dataset.src;
+      img.removeAttribute("data-src");
+      img.classList.remove("lazy-cms-img");
+    };
+    if ("IntersectionObserver" in window) {
+      const io = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((e) => {
+            if (e.isIntersecting) {
+              load(e.target);
+              io.unobserve(e.target);
+            }
+          });
+        },
+        { rootMargin: "120px 0px", threshold: 0.01 }
+      );
+      imgs.forEach((img) => io.observe(img));
+    } else {
+      imgs.forEach(load);
+    }
   }
 
   function renderCoursesPage(data) {
@@ -339,9 +418,14 @@
           <div>
             <h2>${courseI18n(c, "name")}</h2>
             <p style="color:var(--text-muted)">${courseI18n(c, "desc")}</p>
+            ${courseI18n(c, "program") ? `<p><strong>Программа:</strong> ${courseI18n(c, "program")}</p>` : ''}
+            ${courseI18n(c, "levels") ? `<p><strong>Уровни:</strong> ${courseI18n(c, "levels")}</p>` : ''}
+            ${courseI18n(c, "benefits") ? `<p><strong>Преимущества:</strong> ${courseI18n(c, "benefits")}</p>` : ''}
+            ${courseI18n(c, "whoFor") ? `<p><strong>Кому подходит:</strong> ${courseI18n(c, "whoFor")}</p>` : ''}
+            ${courseI18n(c, "results") ? `<p><strong>Результаты:</strong> ${courseI18n(c, "results")}</p>` : ''}
           </div>
         </div>
-        <div style="overflow-x:auto">
+        <div class="table-scroll" role="region" tabindex="0" aria-label="Course pricing">
           <table class="course-table">
             <thead>
               <tr>
@@ -388,7 +472,9 @@
   }
 
   function init() {
-    loadCMS().then(startPolling);
+    const start = () => loadCMS().then(startPolling);
+    if ("requestIdleCallback" in window) requestIdleCallback(start, { timeout: 1800 });
+    else setTimeout(start, 50);
   }
   if (document.readyState === "loading") {
     document.addEventListener("DOMContentLoaded", init);
@@ -396,6 +482,9 @@
     init();
   }
   document.addEventListener("imlc-lang-change", loadCMS);
+  document.addEventListener("imlc-layout-ready", () => {
+    if (window.IMLC_CMS_DATA?.settings) applyContactSettings(window.IMLC_CMS_DATA.settings);
+  });
   window.addEventListener("storage", (e) => {
     if (e.key === "imlc-cms-updated") loadCMS();
   });
