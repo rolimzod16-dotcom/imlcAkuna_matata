@@ -6,6 +6,7 @@
     { href: "teachers.html", key: "nav.teachers" },
     { href: "study-abroad.html", key: "nav.abroad" },
     { href: "about.html", key: "nav.about" },
+    { href: "results.html", key: "nav.results" },
     { href: "faq.html", key: "nav.faq" },
     { href: "blog.html", key: "nav.blog" },
     { href: "contact.html", key: "nav.contact" }
@@ -110,6 +111,7 @@
       <div><h4 data-i18n="footer.resources">Ресурсы</h4>
         <a href="${pageHref("teachers.html")}" data-imlc-href="teachers.html" data-i18n="footer.link.teachers">Преподаватели</a>
         <a href="${pageHref("study-abroad.html")}" data-imlc-href="study-abroad.html" data-i18n="footer.link.abroad">Обучение за рубежом</a>
+        <a href="${pageHref("results.html")}" data-imlc-href="results.html">Наши результаты</a>
         <a href="${pageHref("exams.html")}" data-imlc-href="exams.html" data-i18n="footer.link.exams">Экзамены</a></div>
       <div><h4 data-i18n="footer.legal">Правовая информация</h4>
         <a href="${pageHref("privacy.html")}" data-imlc-href="privacy.html" data-i18n="footer.privacy">Политика конфиденциальности</a>
@@ -125,7 +127,7 @@
   function renderWidgets() {
     const opts = courseOptions();
     return `<div class="float-actions">
-      <a href="https://wa.me/992487012345" class="float-btn whatsapp" target="_blank" rel="noopener" data-cms-whatsapp data-cms-keep-text="true" data-i18n-aria="a11y.whatsapp">💬</a>
+      <a href="https://wa.me/992501890152" class="float-btn whatsapp" target="_blank" rel="noopener" data-cms-whatsapp data-cms-keep-text="true" data-i18n-aria="a11y.whatsapp">💬</a>
       <a href="https://t.me/imlc_dushanbe" class="float-btn telegram" target="_blank" rel="noopener" data-cms-telegram data-cms-keep-text="true" data-i18n-aria="a11y.telegram">✈️</a>
       <button type="button" class="float-btn chat" data-i18n-aria="a11y.chat">💭</button>
     </div>

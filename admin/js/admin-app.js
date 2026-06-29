@@ -531,6 +531,7 @@
       const cms2 = await loadCMS();
       cms2.stats = { totalStudents: +$("#s-st-total").value, activeStudents: +$("#s-st-active").value, teachers: $("#s-st-teach").value, ieltsPass: $("#s-st-ielts").value, partners: cms.stats.partners };
       await api("/cms", { method: "PUT", body: cms2 });
+      try { localStorage.setItem("imlc-cms-updated", String(Date.now())); } catch (_) {}
       toast("Settings saved — changes appear on website immediately");
     };
   }

@@ -16,7 +16,105 @@
     if (btn) btn.textContent = theme === "dark" ? "☀️" : "🌙";
   }
 
+  function initMobileNav() {
+    const navToggle = document.querySelector(".nav-toggle");
+    const mobileNav = document.querySelector(".mobile-nav");
+    const overlay = document.getElementById("mobile-nav-overlay");
+    if (!navToggle || !mobileNav) return;
+
+    const lang = () => (typeof window.IMLC_getLang === "function" ? window.IMLC_getLang() : "ru");
+    const dict = () => {
+      const l = lang();
+      if (l === "tj") return window.IMLC_LOCALE_TJ || {};
+      if (l === "en") return window.IMLC_LOCALE_EN || {};
+      return window.IMLC_LOCALE_RU || {};
+    };
+
+    let lastFocus = null;
+
+    function focusables() {
+      return Array.from(
+        mobileNav.querySelectorAll('a[href], button:not([disabled]), [tabindex]:not([tabindex="-1"])')
+      ).filter((el) => el.offsetParent !== null || el === navToggle);
+    }
+
+    function setOpen(open) {
+      mobileNav.classList.toggle("open", open);
+      navToggle.classList.toggle("open", open);
+      navToggle.setAttribute("aria-expanded", String(open));
+      mobileNav.setAttribute("aria-hidden", String(!open));
+      if (overlay) {
+        overlay.classList.toggle("open", open);
+        overlay.hidden = !open;
+      }
+      document.body.classList.toggle("nav-open", open);
+      const label = open ? dict()["a11y.menuClose"] : dict()["a11y.menuOpen"];
+      if (label) navToggle.setAttribute("aria-label", label);
+      if (open) {
+        lastFocus = document.activeElement;
+        const first = focusables()[0];
+        if (first) first.focus();
+      } else if (lastFocus && typeof lastFocus.focus === "function") {
+        lastFocus.focus();
+        lastFocus = null;
+      }
+    }
+
+    navToggle.addEventListener("click", () => setOpen(!mobileNav.classList.contains("open")));
+    if (overlay) overlay.addEventListener("click", () => setOpen(false));
+    mobileNav.querySelectorAll("a").forEach((a) => {
+      a.addEventListener("click", () => setOpen(false));
+    });
+    mobileNav.querySelectorAll(".mobile-nav-lang button").forEach((btn) => {
+      btn.addEventListener("click", () => setOpen(false));
+    });
+    document.addEventListener("keydown", (e) => {
+      if (!mobileNav.classList.contains("open")) return;
+      if (e.key === "Escape") {
+        setOpen(false);
+        navToggle.focus();
+        return;
+      }
+      if (e.key !== "Tab") return;
+      const items = focusables();
+      if (!items.length) return;
+      const first = items[0];
+      const last = items[items.length - 1];
+      if (e.shiftKey && document.activeElement === first) {
+        e.preventDefault();
+        last.focus();
+      } else if (!e.shiftKey && document.activeElement === last) {
+        e.preventDefault();
+        first.focus();
+      }
+    });
+    window.addEventListener("resize", () => {
+      if (window.innerWidth > 1024 && mobileNav.classList.contains("open")) setOpen(false);
+    });
+  }
+
+  function initMobileForms() {
+    document.querySelectorAll('input[type="tel"]').forEach((el) => {
+      if (!el.hasAttribute("inputmode")) el.setAttribute("inputmode", "tel");
+      if (!el.hasAttribute("autocomplete")) el.setAttribute("autocomplete", "tel");
+    });
+    document.querySelectorAll('input[type="email"]').forEach((el) => {
+      if (!el.hasAttribute("inputmode")) el.setAttribute("inputmode", "email");
+      if (!el.hasAttribute("autocomplete")) el.setAttribute("autocomplete", "email");
+    });
+    document.querySelectorAll('form[data-form] input[type="text"]').forEach((el) => {
+      if (!el.hasAttribute("autocomplete")) el.setAttribute("autocomplete", "name");
+    });
+    document.querySelectorAll(".chat-widget-footer input").forEach((el) => {
+      el.setAttribute("inputmode", "text");
+      el.setAttribute("enterkeyhint", "send");
+    });
+  }
+
   function initReveals() {
+    document.querySelectorAll(".page-hero .reveal, .section--legal .reveal").forEach((el) => {
+      el.classList.add("visible");
+    });
     const reveals = document.querySelectorAll(".reveal:not(.visible)");
     if (!reveals.length) return;
     if ("IntersectionObserver" in window) {
@@ -53,22 +151,23 @@
 
     const header = document.querySelector(".header");
     if (header) {
-      window.addEventListener("scroll", () => {
-        header.classList.toggle("scrolled", window.scrollY > 40);
-      });
+      let scrollTicking = false;
+      window.addEventListener(
+        "scroll",
+        () => {
+          if (scrollTicking) return;
+          scrollTicking = true;
+          requestAnimationFrame(() => {
+            header.classList.toggle("scrolled", window.scrollY > 40);
+            scrollTicking = false;
+          });
+        },
+        { passive: true }
+      );
     }
 
-    const navToggle = document.querySelector(".nav-toggle");
-    const mobileNav = document.querySelector(".mobile-nav");
-    if (navToggle && mobileNav) {
-      navToggle.addEventListener("click", () => {
-        mobileNav.classList.toggle("open");
-        navToggle.setAttribute("aria-expanded", mobileNav.classList.contains("open"));
-      });
-      mobileNav.querySelectorAll("a").forEach((a) => {
-        a.addEventListener("click", () => mobileNav.classList.remove("open"));
-      });
-    }
+    initMobileNav();
+    initMobileForms();
 
     initReveals();
 
@@ -85,7 +184,13 @@
       trigger.addEventListener("click", (e) => {
         e.preventDefault();
         const id = trigger.getAttribute("data-modal");
-        if (id === "modal-placement") return;
+        if (id === "modal-placement") {
+          if (typeof window.IMLC_loadPlacement === "function") window.IMLC_loadPlacement();
+          const openPlacement = () => window.IMLCPlacement?.open?.();
+          if (window.IMLCPlacement) openPlacement();
+          else document.addEventListener("imlc-placement-ready", openPlacement, { once: true });
+          return;
+        }
         const modal = document.getElementById(id);
         if (modal) modal.classList.add("open");
       });
@@ -139,6 +244,8 @@
       });
     });
 
+    restoreFloatButtonIcons();
+
     const chatBtn = document.querySelector(".float-btn.chat");
     const chatWidget = document.querySelector(".chat-widget");
     const chatClose = document.querySelector(".chat-close");
@@ -185,10 +292,33 @@
     });
   }
 
-  document.addEventListener("DOMContentLoaded", () => {
-    if (!document.getElementById("imlc-header")) initApp();
+  const FLOAT_ICONS = {
+    whatsapp: "💬",
+    telegram: "✈️",
+    chat: "💭"
+  };
+
+  function restoreFloatButtonIcons() {
+    Object.entries(FLOAT_ICONS).forEach(([name, icon]) => {
+      const el = document.querySelector(`.float-btn.${name}`);
+      if (el && el.textContent.trim() !== icon) el.textContent = icon;
+    });
+  }
+
+  function boot() {
+    if (document.querySelector(".header")) initApp();
+  }
+
+  document.addEventListener("imlc-layout-ready", boot);
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", boot);
+  } else {
+    boot();
+  }
+  document.addEventListener("imlc-cms-rendered", () => {
+    restoreFloatButtonIcons();
+    initReveals();
   });
-  document.addEventListener("imlc-cms-rendered", initReveals);
 
   window.IMLCInit = initApp;
 })();

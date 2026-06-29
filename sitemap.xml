@@ -1,10 +1,725 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://imlc.tj/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
-  <url><loc>https://imlc.tj/about.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://imlc.tj/courses.html</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://imlc.tj/teachers.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://imlc.tj/exams.html</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://imlc.tj/study-abroad.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://imlc.tj/contact.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<urlset
+xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://modernlanguagess.center/ru/about.html</loc>
+    <lastmod>2026-06-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://modernlanguagess.center/ru/about.html"/>
+    <xhtml:link rel="alternate" hreflang="tg" href="https://modernlanguagess.center/tj/about.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modernlanguagess.center/en/about.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modernlanguagess.center/ru/about.html"/>
+  </url>
+  <url>
+    <loc>https://modernlanguagess.center/tj/about.html</loc>
+    <lastmod>2026-06-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://modernlanguagess.center/ru/about.html"/>
+    <xhtml:link rel="alternate" hreflang="tg" href="https://modernlanguagess.center/tj/about.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modernlanguagess.center/en/about.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modernlanguagess.center/ru/about.html"/>
+  </url>
+  <url>
+    <loc>https://modernlanguagess.center/en/about.html</loc>
+    <lastmod>2026-06-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://modernlanguagess.center/ru/about.html"/>
+    <xhtml:link rel="alternate" hreflang="tg" href="https://modernlanguagess.center/tj/about.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modernlanguagess.center/en/about.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modernlanguagess.center/ru/about.html"/>
+  </url>
+  <url>
+    <loc>https://modernlanguagess.center/ru/blog-chinese-zero.html</loc>
+    <lastmod>2026-06-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://modernlanguagess.center/ru/blog-chinese-zero.html"/>
+    <xhtml:link rel="alternate" hreflang="tg" href="https://modernlanguagess.center/tj/blog-chinese-zero.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modernlanguagess.center/en/blog-chinese-zero.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modernlanguagess.center/ru/blog-chinese-zero.html"/>
+  </url>
+  <url>
+    <loc>https://modernlanguagess.center/tj/blog-chinese-zero.html</loc>
+    <lastmod>2026-06-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://modernlanguagess.center/ru/blog-chinese-zero.html"/>
+    <xhtml:link rel="alternate" hreflang="tg" href="https://modernlanguagess.center/tj/blog-chinese-zero.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modernlanguagess.center/en/blog-chinese-zero.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modernlanguagess.center/ru/blog-chinese-zero.html"/>
+  </url>
+  <url>
+    <loc>https://modernlanguagess.center/en/blog-chinese-zero.html</loc>
+    <lastmod>2026-06-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://modernlanguagess.center/ru/blog-chinese-zero.html"/>
+    <xhtml:link rel="alternate" hreflang="tg" href="https://modernlanguagess.center/tj/blog-chinese-zero.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modernlanguagess.center/en/blog-chinese-zero.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modernlanguagess.center/ru/blog-chinese-zero.html"/>
+  </url>
+  <url>
+    <loc>https://modernlanguagess.center/ru/blog-choose-center.html</loc>
+    <lastmod>2026-06-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://modernlanguagess.center/ru/blog-choose-center.html"/>
+    <xhtml:link rel="alternate" hreflang="tg" href="https://modernlanguagess.center/tj/blog-choose-center.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modernlanguagess.center/en/blog-choose-center.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modernlanguagess.center/ru/blog-choose-center.html"/>
+  </url>
+  <url>
+    <loc>https://modernlanguagess.center/tj/blog-choose-center.html</loc>
+    <lastmod>2026-06-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://modernlanguagess.center/ru/blog-choose-center.html"/>
+    <xhtml:link rel="alternate" hreflang="tg" href="https://modernlanguagess.center/tj/blog-choose-center.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modernlanguagess.center/en/blog-choose-center.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modernlanguagess.center/ru/blog-choose-center.html"/>
+  </url>
+  <url>
+    <loc>https://modernlanguagess.center/en/blog-choose-center.html</loc>
+    <lastmod>2026-06-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://modernlanguagess.center/ru/blog-choose-center.html"/>
+    <xhtml:link rel="alternate" hreflang="tg" href="https://modernlanguagess.center/tj/blog-choose-center.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modernlanguagess.center/en/blog-choose-center.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modernlanguagess.center/ru/blog-choose-center.html"/>
+  </url>
+  <url>
+    <loc>https://modernlanguagess.center/ru/blog-common-mistakes.html</loc>
+    <lastmod>2026-06-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://modernlanguagess.center/ru/blog-common-mistakes.html"/>
+    <xhtml:link rel="alternate" hreflang="tg" href="https://modernlanguagess.center/tj/blog-common-mistakes.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modernlanguagess.center/en/blog-common-mistakes.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modernlanguagess.center/ru/blog-common-mistakes.html"/>
+  </url>
+  <url>
+    <loc>https://modernlanguagess.center/tj/blog-common-mistakes.html</loc>
+    <lastmod>2026-06-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://modernlanguagess.center/ru/blog-common-mistakes.html"/>
+    <xhtml:link rel="alternate" hreflang="tg" href="https://modernlanguagess.center/tj/blog-common-mistakes.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modernlanguagess.center/en/blog-common-mistakes.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modernlanguagess.center/ru/blog-common-mistakes.html"/>
+  </url>
+  <url>
+    <loc>https://modernlanguagess.center/en/blog-common-mistakes.html</loc>
+    <lastmod>2026-06-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://modernlanguagess.center/ru/blog-common-mistakes.html"/>
+    <xhtml:link rel="alternate" hreflang="tg" href="https://modernlanguagess.center/tj/blog-common-mistakes.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modernlanguagess.center/en/blog-common-mistakes.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modernlanguagess.center/ru/blog-common-mistakes.html"/>
+  </url>
+  <url>
+    <loc>https://modernlanguagess.center/ru/blog-conversational-english.html</loc>
+    <lastmod>2026-06-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://modernlanguagess.center/ru/blog-conversational-english.html"/>
+    <xhtml:link rel="alternate" hreflang="tg" href="https://modernlanguagess.center/tj/blog-conversational-english.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modernlanguagess.center/en/blog-conversational-english.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modernlanguagess.center/ru/blog-conversational-english.html"/>
+  </url>
+  <url>
+    <loc>https://modernlanguagess.center/tj/blog-conversational-english.html</loc>
+    <lastmod>2026-06-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://modernlanguagess.center/ru/blog-conversational-english.html"/>
+    <xhtml:link rel="alternate" hreflang="tg" href="https://modernlanguagess.center/tj/blog-conversational-english.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modernlanguagess.center/en/blog-conversational-english.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modernlanguagess.center/ru/blog-conversational-english.html"/>
+  </url>
+  <url>
+    <loc>https://modernlanguagess.center/en/blog-conversational-english.html</loc>
+    <lastmod>2026-06-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://modernlanguagess.center/ru/blog-conversational-english.html"/>
+    <xhtml:link rel="alternate" hreflang="tg" href="https://modernlanguagess.center/tj/blog-conversational-english.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modernlanguagess.center/en/blog-conversational-english.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modernlanguagess.center/ru/blog-conversational-english.html"/>
+  </url>
+  <url>
+    <loc>https://modernlanguagess.center/ru/blog-english-beginners.html</loc>
+    <lastmod>2026-06-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://modernlanguagess.center/ru/blog-english-beginners.html"/>
+    <xhtml:link rel="alternate" hreflang="tg" href="https://modernlanguagess.center/tj/blog-english-beginners.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modernlanguagess.center/en/blog-english-beginners.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modernlanguagess.center/ru/blog-english-beginners.html"/>
+  </url>
+  <url>
+    <loc>https://modernlanguagess.center/tj/blog-english-beginners.html</loc>
+    <lastmod>2026-06-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://modernlanguagess.center/ru/blog-english-beginners.html"/>
+    <xhtml:link rel="alternate" hreflang="tg" href="https://modernlanguagess.center/tj/blog-english-beginners.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modernlanguagess.center/en/blog-english-beginners.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modernlanguagess.center/ru/blog-english-beginners.html"/>
+  </url>
+  <url>
+    <loc>https://modernlanguagess.center/en/blog-english-beginners.html</loc>
+    <lastmod>2026-06-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://modernlanguagess.center/ru/blog-english-beginners.html"/>
+    <xhtml:link rel="alternate" hreflang="tg" href="https://modernlanguagess.center/tj/blog-english-beginners.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modernlanguagess.center/en/blog-english-beginners.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modernlanguagess.center/ru/blog-english-beginners.html"/>
+  </url>
+  <url>
+    <loc>https://modernlanguagess.center/ru/blog-fast-english.html</loc>
+    <lastmod>2026-06-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://modernlanguagess.center/ru/blog-fast-english.html"/>
+    <xhtml:link rel="alternate" hreflang="tg" href="https://modernlanguagess.center/tj/blog-fast-english.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modernlanguagess.center/en/blog-fast-english.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modernlanguagess.center/ru/blog-fast-english.html"/>
+  </url>
+  <url>
+    <loc>https://modernlanguagess.center/tj/blog-fast-english.html</loc>
+    <lastmod>2026-06-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://modernlanguagess.center/ru/blog-fast-english.html"/>
+    <xhtml:link rel="alternate" hreflang="tg" href="https://modernlanguagess.center/tj/blog-fast-english.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modernlanguagess.center/en/blog-fast-english.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modernlanguagess.center/ru/blog-fast-english.html"/>
+  </url>
+  <url>
+    <loc>https://modernlanguagess.center/en/blog-fast-english.html</loc>
+    <lastmod>2026-06-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://modernlanguagess.center/ru/blog-fast-english.html"/>
+    <xhtml:link rel="alternate" hreflang="tg" href="https://modernlanguagess.center/tj/blog-fast-english.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modernlanguagess.center/en/blog-fast-english.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modernlanguagess.center/ru/blog-fast-english.html"/>
+  </url>
+  <url>
+    <loc>https://modernlanguagess.center/ru/blog-german-beginners.html</loc>
+    <lastmod>2026-06-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://modernlanguagess.center/ru/blog-german-beginners.html"/>
+    <xhtml:link rel="alternate" hreflang="tg" href="https://modernlanguagess.center/tj/blog-german-beginners.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modernlanguagess.center/en/blog-german-beginners.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modernlanguagess.center/ru/blog-german-beginners.html"/>
+  </url>
+  <url>
+    <loc>https://modernlanguagess.center/tj/blog-german-beginners.html</loc>
+    <lastmod>2026-06-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://modernlanguagess.center/ru/blog-german-beginners.html"/>
+    <xhtml:link rel="alternate" hreflang="tg" href="https://modernlanguagess.center/tj/blog-german-beginners.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modernlanguagess.center/en/blog-german-beginners.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modernlanguagess.center/ru/blog-german-beginners.html"/>
+  </url>
+  <url>
+    <loc>https://modernlanguagess.center/en/blog-german-beginners.html</loc>
+    <lastmod>2026-06-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://modernlanguagess.center/ru/blog-german-beginners.html"/>
+    <xhtml:link rel="alternate" hreflang="tg" href="https://modernlanguagess.center/tj/blog-german-beginners.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modernlanguagess.center/en/blog-german-beginners.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modernlanguagess.center/ru/blog-german-beginners.html"/>
+  </url>
+  <url>
+    <loc>https://modernlanguagess.center/ru/blog-ielts-academic-general.html</loc>
+    <lastmod>2026-06-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://modernlanguagess.center/ru/blog-ielts-academic-general.html"/>
+    <xhtml:link rel="alternate" hreflang="tg" href="https://modernlanguagess.center/tj/blog-ielts-academic-general.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modernlanguagess.center/en/blog-ielts-academic-general.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modernlanguagess.center/ru/blog-ielts-academic-general.html"/>
+  </url>
+  <url>
+    <loc>https://modernlanguagess.center/tj/blog-ielts-academic-general.html</loc>
+    <lastmod>2026-06-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://modernlanguagess.center/ru/blog-ielts-academic-general.html"/>
+    <xhtml:link rel="alternate" hreflang="tg" href="https://modernlanguagess.center/tj/blog-ielts-academic-general.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modernlanguagess.center/en/blog-ielts-academic-general.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modernlanguagess.center/ru/blog-ielts-academic-general.html"/>
+  </url>
+  <url>
+    <loc>https://modernlanguagess.center/en/blog-ielts-academic-general.html</loc>
+    <lastmod>2026-06-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://modernlanguagess.center/ru/blog-ielts-academic-general.html"/>
+    <xhtml:link rel="alternate" hreflang="tg" href="https://modernlanguagess.center/tj/blog-ielts-academic-general.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modernlanguagess.center/en/blog-ielts-academic-general.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modernlanguagess.center/ru/blog-ielts-academic-general.html"/>
+  </url>
+  <url>
+    <loc>https://modernlanguagess.center/ru/blog-ielts-prep.html</loc>
+    <lastmod>2026-06-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://modernlanguagess.center/ru/blog-ielts-prep.html"/>
+    <xhtml:link rel="alternate" hreflang="tg" href="https://modernlanguagess.center/tj/blog-ielts-prep.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modernlanguagess.center/en/blog-ielts-prep.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modernlanguagess.center/ru/blog-ielts-prep.html"/>
+  </url>
+  <url>
+    <loc>https://modernlanguagess.center/tj/blog-ielts-prep.html</loc>
+    <lastmod>2026-06-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://modernlanguagess.center/ru/blog-ielts-prep.html"/>
+    <xhtml:link rel="alternate" hreflang="tg" href="https://modernlanguagess.center/tj/blog-ielts-prep.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modernlanguagess.center/en/blog-ielts-prep.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modernlanguagess.center/ru/blog-ielts-prep.html"/>
+  </url>
+  <url>
+    <loc>https://modernlanguagess.center/en/blog-ielts-prep.html</loc>
+    <lastmod>2026-06-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://modernlanguagess.center/ru/blog-ielts-prep.html"/>
+    <xhtml:link rel="alternate" hreflang="tg" href="https://modernlanguagess.center/tj/blog-ielts-prep.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modernlanguagess.center/en/blog-ielts-prep.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modernlanguagess.center/ru/blog-ielts-prep.html"/>
+  </url>
+  <url>
+    <loc>https://modernlanguagess.center/ru/blog-study-abroad.html</loc>
+    <lastmod>2026-06-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://modernlanguagess.center/ru/blog-study-abroad.html"/>
+    <xhtml:link rel="alternate" hreflang="tg" href="https://modernlanguagess.center/tj/blog-study-abroad.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modernlanguagess.center/en/blog-study-abroad.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modernlanguagess.center/ru/blog-study-abroad.html"/>
+  </url>
+  <url>
+    <loc>https://modernlanguagess.center/tj/blog-study-abroad.html</loc>
+    <lastmod>2026-06-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://modernlanguagess.center/ru/blog-study-abroad.html"/>
+    <xhtml:link rel="alternate" hreflang="tg" href="https://modernlanguagess.center/tj/blog-study-abroad.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modernlanguagess.center/en/blog-study-abroad.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modernlanguagess.center/ru/blog-study-abroad.html"/>
+  </url>
+  <url>
+    <loc>https://modernlanguagess.center/en/blog-study-abroad.html</loc>
+    <lastmod>2026-06-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://modernlanguagess.center/ru/blog-study-abroad.html"/>
+    <xhtml:link rel="alternate" hreflang="tg" href="https://modernlanguagess.center/tj/blog-study-abroad.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modernlanguagess.center/en/blog-study-abroad.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modernlanguagess.center/ru/blog-study-abroad.html"/>
+  </url>
+  <url>
+    <loc>https://modernlanguagess.center/ru/blog.html</loc>
+    <lastmod>2026-06-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://modernlanguagess.center/ru/blog.html"/>
+    <xhtml:link rel="alternate" hreflang="tg" href="https://modernlanguagess.center/tj/blog.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modernlanguagess.center/en/blog.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modernlanguagess.center/ru/blog.html"/>
+  </url>
+  <url>
+    <loc>https://modernlanguagess.center/tj/blog.html</loc>
+    <lastmod>2026-06-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://modernlanguagess.center/ru/blog.html"/>
+    <xhtml:link rel="alternate" hreflang="tg" href="https://modernlanguagess.center/tj/blog.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modernlanguagess.center/en/blog.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modernlanguagess.center/ru/blog.html"/>
+  </url>
+  <url>
+    <loc>https://modernlanguagess.center/en/blog.html</loc>
+    <lastmod>2026-06-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://modernlanguagess.center/ru/blog.html"/>
+    <xhtml:link rel="alternate" hreflang="tg" href="https://modernlanguagess.center/tj/blog.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modernlanguagess.center/en/blog.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modernlanguagess.center/ru/blog.html"/>
+  </url>
+  <url>
+    <loc>https://modernlanguagess.center/ru/contact.html</loc>
+    <lastmod>2026-06-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://modernlanguagess.center/ru/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="tg" href="https://modernlanguagess.center/tj/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modernlanguagess.center/en/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modernlanguagess.center/ru/contact.html"/>
+  </url>
+  <url>
+    <loc>https://modernlanguagess.center/tj/contact.html</loc>
+    <lastmod>2026-06-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://modernlanguagess.center/ru/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="tg" href="https://modernlanguagess.center/tj/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modernlanguagess.center/en/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modernlanguagess.center/ru/contact.html"/>
+  </url>
+  <url>
+    <loc>https://modernlanguagess.center/en/contact.html</loc>
+    <lastmod>2026-06-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://modernlanguagess.center/ru/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="tg" href="https://modernlanguagess.center/tj/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modernlanguagess.center/en/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modernlanguagess.center/ru/contact.html"/>
+  </url>
+  <url>
+    <loc>https://modernlanguagess.center/ru/cookies.html</loc>
+    <lastmod>2026-06-15</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://modernlanguagess.center/ru/cookies.html"/>
+    <xhtml:link rel="alternate" hreflang="tg" href="https://modernlanguagess.center/tj/cookies.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modernlanguagess.center/en/cookies.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modernlanguagess.center/ru/cookies.html"/>
+  </url>
+  <url>
+    <loc>https://modernlanguagess.center/tj/cookies.html</loc>
+    <lastmod>2026-06-15</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://modernlanguagess.center/ru/cookies.html"/>
+    <xhtml:link rel="alternate" hreflang="tg" href="https://modernlanguagess.center/tj/cookies.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modernlanguagess.center/en/cookies.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modernlanguagess.center/ru/cookies.html"/>
+  </url>
+  <url>
+    <loc>https://modernlanguagess.center/en/cookies.html</loc>
+    <lastmod>2026-06-15</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://modernlanguagess.center/ru/cookies.html"/>
+    <xhtml:link rel="alternate" hreflang="tg" href="https://modernlanguagess.center/tj/cookies.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modernlanguagess.center/en/cookies.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modernlanguagess.center/ru/cookies.html"/>
+  </url>
+  <url>
+    <loc>https://modernlanguagess.center/ru/courses.html</loc>
+    <lastmod>2026-06-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://modernlanguagess.center/ru/courses.html"/>
+    <xhtml:link rel="alternate" hreflang="tg" href="https://modernlanguagess.center/tj/courses.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modernlanguagess.center/en/courses.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modernlanguagess.center/ru/courses.html"/>
+  </url>
+  <url>
+    <loc>https://modernlanguagess.center/tj/courses.html</loc>
+    <lastmod>2026-06-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://modernlanguagess.center/ru/courses.html"/>
+    <xhtml:link rel="alternate" hreflang="tg" href="https://modernlanguagess.center/tj/courses.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modernlanguagess.center/en/courses.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modernlanguagess.center/ru/courses.html"/>
+  </url>
+  <url>
+    <loc>https://modernlanguagess.center/en/courses.html</loc>
+    <lastmod>2026-06-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://modernlanguagess.center/ru/courses.html"/>
+    <xhtml:link rel="alternate" hreflang="tg" href="https://modernlanguagess.center/tj/courses.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modernlanguagess.center/en/courses.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modernlanguagess.center/ru/courses.html"/>
+  </url>
+  <url>
+    <loc>https://modernlanguagess.center/ru/disclaimer.html</loc>
+    <lastmod>2026-06-15</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://modernlanguagess.center/ru/disclaimer.html"/>
+    <xhtml:link rel="alternate" hreflang="tg" href="https://modernlanguagess.center/tj/disclaimer.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modernlanguagess.center/en/disclaimer.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modernlanguagess.center/ru/disclaimer.html"/>
+  </url>
+  <url>
+    <loc>https://modernlanguagess.center/tj/disclaimer.html</loc>
+    <lastmod>2026-06-15</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://modernlanguagess.center/ru/disclaimer.html"/>
+    <xhtml:link rel="alternate" hreflang="tg" href="https://modernlanguagess.center/tj/disclaimer.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modernlanguagess.center/en/disclaimer.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modernlanguagess.center/ru/disclaimer.html"/>
+  </url>
+  <url>
+    <loc>https://modernlanguagess.center/en/disclaimer.html</loc>
+    <lastmod>2026-06-15</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://modernlanguagess.center/ru/disclaimer.html"/>
+    <xhtml:link rel="alternate" hreflang="tg" href="https://modernlanguagess.center/tj/disclaimer.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modernlanguagess.center/en/disclaimer.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modernlanguagess.center/ru/disclaimer.html"/>
+  </url>
+  <url>
+    <loc>https://modernlanguagess.center/ru/exams.html</loc>
+    <lastmod>2026-06-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://modernlanguagess.center/ru/exams.html"/>
+    <xhtml:link rel="alternate" hreflang="tg" href="https://modernlanguagess.center/tj/exams.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modernlanguagess.center/en/exams.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modernlanguagess.center/ru/exams.html"/>
+  </url>
+  <url>
+    <loc>https://modernlanguagess.center/tj/exams.html</loc>
+    <lastmod>2026-06-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://modernlanguagess.center/ru/exams.html"/>
+    <xhtml:link rel="alternate" hreflang="tg" href="https://modernlanguagess.center/tj/exams.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modernlanguagess.center/en/exams.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modernlanguagess.center/ru/exams.html"/>
+  </url>
+  <url>
+    <loc>https://modernlanguagess.center/en/exams.html</loc>
+    <lastmod>2026-06-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://modernlanguagess.center/ru/exams.html"/>
+    <xhtml:link rel="alternate" hreflang="tg" href="https://modernlanguagess.center/tj/exams.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modernlanguagess.center/en/exams.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modernlanguagess.center/ru/exams.html"/>
+  </url>
+  <url>
+    <loc>https://modernlanguagess.center/ru/faq.html</loc>
+    <lastmod>2026-06-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://modernlanguagess.center/ru/faq.html"/>
+    <xhtml:link rel="alternate" hreflang="tg" href="https://modernlanguagess.center/tj/faq.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modernlanguagess.center/en/faq.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modernlanguagess.center/ru/faq.html"/>
+  </url>
+  <url>
+    <loc>https://modernlanguagess.center/tj/faq.html</loc>
+    <lastmod>2026-06-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://modernlanguagess.center/ru/faq.html"/>
+    <xhtml:link rel="alternate" hreflang="tg" href="https://modernlanguagess.center/tj/faq.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modernlanguagess.center/en/faq.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modernlanguagess.center/ru/faq.html"/>
+  </url>
+  <url>
+    <loc>https://modernlanguagess.center/en/faq.html</loc>
+    <lastmod>2026-06-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://modernlanguagess.center/ru/faq.html"/>
+    <xhtml:link rel="alternate" hreflang="tg" href="https://modernlanguagess.center/tj/faq.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modernlanguagess.center/en/faq.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modernlanguagess.center/ru/faq.html"/>
+  </url>
+  <url>
+    <loc>https://modernlanguagess.center/ru/</loc>
+    <lastmod>2026-06-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://modernlanguagess.center/ru/"/>
+    <xhtml:link rel="alternate" hreflang="tg" href="https://modernlanguagess.center/tj/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modernlanguagess.center/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modernlanguagess.center/ru/"/>
+  </url>
+  <url>
+    <loc>https://modernlanguagess.center/tj/</loc>
+    <lastmod>2026-06-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://modernlanguagess.center/ru/"/>
+    <xhtml:link rel="alternate" hreflang="tg" href="https://modernlanguagess.center/tj/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modernlanguagess.center/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modernlanguagess.center/ru/"/>
+  </url>
+  <url>
+    <loc>https://modernlanguagess.center/en/</loc>
+    <lastmod>2026-06-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://modernlanguagess.center/ru/"/>
+    <xhtml:link rel="alternate" hreflang="tg" href="https://modernlanguagess.center/tj/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modernlanguagess.center/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modernlanguagess.center/ru/"/>
+  </url>
+  <url>
+    <loc>https://modernlanguagess.center/ru/privacy.html</loc>
+    <lastmod>2026-06-15</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://modernlanguagess.center/ru/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="tg" href="https://modernlanguagess.center/tj/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modernlanguagess.center/en/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modernlanguagess.center/ru/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://modernlanguagess.center/tj/privacy.html</loc>
+    <lastmod>2026-06-15</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://modernlanguagess.center/ru/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="tg" href="https://modernlanguagess.center/tj/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modernlanguagess.center/en/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modernlanguagess.center/ru/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://modernlanguagess.center/en/privacy.html</loc>
+    <lastmod>2026-06-15</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://modernlanguagess.center/ru/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="tg" href="https://modernlanguagess.center/tj/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modernlanguagess.center/en/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modernlanguagess.center/ru/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://modernlanguagess.center/ru/results.html</loc>
+    <lastmod>2026-06-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://modernlanguagess.center/ru/results.html"/>
+    <xhtml:link rel="alternate" hreflang="tg" href="https://modernlanguagess.center/tj/results.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modernlanguagess.center/en/results.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modernlanguagess.center/ru/results.html"/>
+  </url>
+  <url>
+    <loc>https://modernlanguagess.center/tj/results.html</loc>
+    <lastmod>2026-06-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://modernlanguagess.center/ru/results.html"/>
+    <xhtml:link rel="alternate" hreflang="tg" href="https://modernlanguagess.center/tj/results.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modernlanguagess.center/en/results.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modernlanguagess.center/ru/results.html"/>
+  </url>
+  <url>
+    <loc>https://modernlanguagess.center/en/results.html</loc>
+    <lastmod>2026-06-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://modernlanguagess.center/ru/results.html"/>
+    <xhtml:link rel="alternate" hreflang="tg" href="https://modernlanguagess.center/tj/results.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modernlanguagess.center/en/results.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modernlanguagess.center/ru/results.html"/>
+  </url>
+  <url>
+    <loc>https://modernlanguagess.center/ru/study-abroad.html</loc>
+    <lastmod>2026-06-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://modernlanguagess.center/ru/study-abroad.html"/>
+    <xhtml:link rel="alternate" hreflang="tg" href="https://modernlanguagess.center/tj/study-abroad.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modernlanguagess.center/en/study-abroad.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modernlanguagess.center/ru/study-abroad.html"/>
+  </url>
+  <url>
+    <loc>https://modernlanguagess.center/tj/study-abroad.html</loc>
+    <lastmod>2026-06-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://modernlanguagess.center/ru/study-abroad.html"/>
+    <xhtml:link rel="alternate" hreflang="tg" href="https://modernlanguagess.center/tj/study-abroad.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modernlanguagess.center/en/study-abroad.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modernlanguagess.center/ru/study-abroad.html"/>
+  </url>
+  <url>
+    <loc>https://modernlanguagess.center/en/study-abroad.html</loc>
+    <lastmod>2026-06-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://modernlanguagess.center/ru/study-abroad.html"/>
+    <xhtml:link rel="alternate" hreflang="tg" href="https://modernlanguagess.center/tj/study-abroad.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modernlanguagess.center/en/study-abroad.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modernlanguagess.center/ru/study-abroad.html"/>
+  </url>
+  <url>
+    <loc>https://modernlanguagess.center/ru/teachers.html</loc>
+    <lastmod>2026-06-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://modernlanguagess.center/ru/teachers.html"/>
+    <xhtml:link rel="alternate" hreflang="tg" href="https://modernlanguagess.center/tj/teachers.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modernlanguagess.center/en/teachers.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modernlanguagess.center/ru/teachers.html"/>
+  </url>
+  <url>
+    <loc>https://modernlanguagess.center/tj/teachers.html</loc>
+    <lastmod>2026-06-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://modernlanguagess.center/ru/teachers.html"/>
+    <xhtml:link rel="alternate" hreflang="tg" href="https://modernlanguagess.center/tj/teachers.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modernlanguagess.center/en/teachers.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modernlanguagess.center/ru/teachers.html"/>
+  </url>
+  <url>
+    <loc>https://modernlanguagess.center/en/teachers.html</loc>
+    <lastmod>2026-06-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://modernlanguagess.center/ru/teachers.html"/>
+    <xhtml:link rel="alternate" hreflang="tg" href="https://modernlanguagess.center/tj/teachers.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modernlanguagess.center/en/teachers.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modernlanguagess.center/ru/teachers.html"/>
+  </url>
+  <url>
+    <loc>https://modernlanguagess.center/ru/terms.html</loc>
+    <lastmod>2026-06-15</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://modernlanguagess.center/ru/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="tg" href="https://modernlanguagess.center/tj/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modernlanguagess.center/en/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modernlanguagess.center/ru/terms.html"/>
+  </url>
+  <url>
+    <loc>https://modernlanguagess.center/tj/terms.html</loc>
+    <lastmod>2026-06-15</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://modernlanguagess.center/ru/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="tg" href="https://modernlanguagess.center/tj/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modernlanguagess.center/en/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modernlanguagess.center/ru/terms.html"/>
+  </url>
+  <url>
+    <loc>https://modernlanguagess.center/en/terms.html</loc>
+    <lastmod>2026-06-15</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://modernlanguagess.center/ru/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="tg" href="https://modernlanguagess.center/tj/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://modernlanguagess.center/en/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://modernlanguagess.center/ru/terms.html"/>
+  </url>
 </urlset>

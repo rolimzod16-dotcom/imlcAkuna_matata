@@ -1,6 +1,7 @@
 require("dotenv").config();
 const express = require("express");
 const cors = require("cors");
+const compression = require("compression");
 const path = require("path");
 const fs = require("fs");
 const adminApi = require("./admin-api");
@@ -14,10 +15,21 @@ const ROOT = path.join(__dirname, "..");
 const ADMIN_DIR = path.join(ROOT, "admin");
 
 app.use(cors());
+app.use(compression({ level: 6, threshold: 1024 }));
 app.use(express.json({ limit: "5mb" }));
 
 app.use("/api/public", publicApi);
 app.use("/api/admin", adminApi);
+
+app.get("/sitemap.xml", (req, res) => {
+  res.type("application/xml");
+  res.sendFile(path.join(ROOT, "sitemap.xml"));
+});
+
+app.get("/robots.txt", (req, res) => {
+  res.type("text/plain");
+  res.sendFile(path.join(ROOT, "robots.txt"));
+});
 
 // Legacy placement admin routes redirect to new admin API
 app.post("/api/admin/login", (req, res) => {
@@ -33,8 +45,19 @@ app.use((req, res, next) => {
   next();
 });
 
-app.use("/uploads", express.static(path.join(ROOT, "uploads")));
-app.use(express.static(ROOT));
+const staticOpts = {
+  maxAge: "7d",
+  setHeaders(res, filePath) {
+    if (filePath.endsWith(".html")) {
+      res.setHeader("Cache-Control", "public, max-age=0, must-revalidate");
+    } else if (/\.(css|js|woff2?|webp|png|svg|ico)$/i.test(filePath)) {
+      res.setHeader("Cache-Control", "public, max-age=604800, immutable");
+    }
+  }
+};
+
+app.use("/uploads", express.static(path.join(ROOT, "uploads"), staticOpts));
+app.use(express.static(ROOT, staticOpts));
 app.use("/admin", express.static(ADMIN_DIR));
 
 app.get("/admin", (req, res) => {

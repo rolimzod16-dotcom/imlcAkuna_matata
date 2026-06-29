@@ -1,0 +1,180 @@
+{
+  "generatedAt": "2026-06-07T11:08:41.775Z",
+  "baseUrl": "http://127.0.0.1:3001",
+  "profiles": {
+    "mobile": {
+      "pages": [
+        {
+          "page": "Home",
+          "performance": 96,
+          "accessibility": 94,
+          "bestPractices": 100,
+          "seo": 100
+        },
+        {
+          "page": "About",
+          "performance": 100,
+          "accessibility": 100,
+          "bestPractices": 96,
+          "seo": 100
+        },
+        {
+          "page": "Courses",
+          "performance": 100,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "seo": 100
+        },
+        {
+          "page": "Exams",
+          "performance": 100,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "seo": 100
+        },
+        {
+          "page": "Teachers",
+          "performance": 96,
+          "accessibility": 98,
+          "bestPractices": 100,
+          "seo": 100
+        },
+        {
+          "page": "Study Abroad",
+          "performance": 100,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "seo": 100
+        },
+        {
+          "page": "Contact",
+          "performance": 100,
+          "accessibility": 87,
+          "bestPractices": 100,
+          "seo": 100
+        },
+        {
+          "page": "Privacy",
+          "performance": 100,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "seo": 100
+        },
+        {
+          "page": "Terms",
+          "performance": 100,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "seo": 100
+        },
+        {
+          "page": "Cookies",
+          "performance": 100,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "seo": 100
+        },
+        {
+          "page": "Disclaimer",
+          "performance": 100,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "seo": 100
+        }
+      ],
+      "averages": {
+        "performance": 99,
+        "accessibility": 98,
+        "bestPractices": 100,
+        "seo": 100
+      }
+    },
+    "desktop": {
+      "pages": [
+        {
+          "page": "Home",
+          "performance": 85,
+          "accessibility": 94,
+          "bestPractices": 100,
+          "seo": 100
+        },
+        {
+          "page": "About",
+          "performance": 97,
+          "accessibility": 100,
+          "bestPractices": 96,
+          "seo": 100
+        },
+        {
+          "page": "Courses",
+          "performance": 98,
+          "accessibility": 95,
+          "bestPractices": 100,
+          "seo": 100
+        },
+        {
+          "page": "Exams",
+          "performance": 97,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "seo": 100
+        },
+        {
+          "page": "Teachers",
+          "performance": 83,
+          "accessibility": 92,
+          "bestPractices": 100,
+          "seo": 100
+        },
+        {
+          "page": "Study Abroad",
+          "performance": 97,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "seo": 100
+        },
+        {
+          "page": "Contact",
+          "performance": 96,
+          "accessibility": 88,
+          "bestPractices": 100,
+          "seo": 100
+        },
+        {
+          "page": "Privacy",
+          "performance": 92,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "seo": 100
+        },
+        {
+          "page": "Terms",
+          "performance": 91,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "seo": 100
+        },
+        {
+          "page": "Cookies",
+          "performance": 91,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "seo": 100
+        },
+        {
+          "page": "Disclaimer",
+          "performance": 91,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "seo": 100
+        }
+      ],
+      "averages": {
+        "performance": 93,
+        "accessibility": 97,
+        "bestPractices": 100,
+        "seo": 100
+      }
+    }
+  }
+}

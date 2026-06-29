@@ -1,4 +1,6 @@
 User-agent: *
 Allow: /
+Disallow: /admin
+Disallow: /api/
 
-Sitemap: https://imlc.tj/sitemap.xml
+Sitemap: https://modernlanguagess.center/sitemap.xml

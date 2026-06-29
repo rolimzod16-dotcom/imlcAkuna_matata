@@ -28,11 +28,11 @@ function writeJson(file, data) {
 const defaultCMS = () => ({
   settings: {
     centerName: { ru: "Международный центр современных языков", tj: "Маркази байналмилалии забонҳои муосир", en: "International Modern Language Center" },
-    phone: "+992 48 701 2345",
-    whatsapp: "+992487012345",
+    phone: "+992 50 189 0152",
+    whatsapp: "+992501890152",
     email: "info@imlc.tj",
-    address: { ru: "ул. Рудаки 42, Душанбе, Таджикистан", tj: "кӯчаи Рӯдакӣ 42, Душанбе, Тоҷикистон", en: "42 Rudaki St, Dushanbe, Tajikistan" },
-    social: { whatsapp: "https://wa.me/992487012345", telegram: "https://t.me/imlc_dushanbe", facebook: "", instagram: "" }
+    address: { ru: "ул. Дружбы народов 47, 4 этаж, 25 кабинет, ТЦ Ашан, Душанбе, Таджикистан", tj: "кӯчаи Дӯстии халқҳо 47, ошёнаи 4, кабинаи 25, ТЦ Ашан, Душанбе, Тоҷикистон", en: "47 Friendship of Peoples St, 4th floor, office 25, Auchan TC, Dushanbe, Tajikistan" },
+    social: { whatsapp: "https://wa.me/992501890152", telegram: "https://t.me/imlc_dushanbe", facebook: "", instagram: "" }
   },
   seo: {
     index: { title: { ru: "IMLC — Языковой центр в Душанбе", tj: "IMLC — Маркази забонӣ дар Душанбе", en: "IMLC — Language Center in Dushanbe" }, description: { ru: "Ведущая языковая школа в Душанбе", tj: "Мактаби пешбари забонӣ дар Душанбе", en: "Leading language school in Dushanbe" }, keywords: { ru: "языковой центр, IELTS, Душанбе", tj: "маркази забонӣ, IELTS, Душанбе", en: "language center, IELTS, Dushanbe" } },

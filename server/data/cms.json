@@ -5,16 +5,16 @@
       "tj": "Маркази байналмилалии забонҳои муосир",
       "en": "International Modern Language Center"
     },
-    "phone": "+992 48 701 2345",
-    "whatsapp": "+992487012345",
+    "phone": "+992 50 189 0152",
+    "whatsapp": "+992501890152",
     "email": "info@imlc.tj",
     "address": {
-      "ru": "ул. Рудаки 42, Душанбе, Таджикистан",
-      "tj": "кӯчаи Рӯдакӣ 42, Душанбе, Тоҷикистон",
-      "en": "42 Rudaki St, Dushanbe, Tajikistan"
+      "ru": "ул. Дружбы народов 47, 4 этаж, 25 кабинет, ТЦ Ашан, Душанбе, Таджикистан",
+      "tj": "кӯчаи Дӯстии халқҳо 47, ошёнаи 4, кабинаи 25, ТЦ Ашан, Душанбе, Тоҷикистон",
+      "en": "47 Friendship of Peoples St, 4th floor, office 25, Auchan TC, Dushanbe, Tajikistan"
     },
     "social": {
-      "whatsapp": "https://wa.me/992487012345",
+      "whatsapp": "https://wa.me/992501890152",
       "telegram": "https://t.me/imlc_dushanbe",
       "facebook": "",
       "instagram": ""
@@ -169,32 +169,32 @@
       "i18n": {
         "ru": {
           "name": "Английский",
-          "desc": "От A1 до C2, IELTS и TOEFL",
-          "program": "Грамматика, лексика, аудирование, говорение, чтение и письмо. Подготовка к IELTS Academic/General и TOEFL. Фокус на реальных ситуациях: путешествия, работа, учеба.",
-          "levels": "A1 (Beginner) — C2 (Proficiency)",
-          "duration": "3-12 месяцев в зависимости от уровня и цели",
-          "benefits": "Международные сертификаты, улучшение карьерных перспектив, подготовка к жизни за рубежом, развитие критического мышления.",
-          "whoFor": "Школьники, студенты, специалисты, желающие работать или учиться в англоязычных странах. Идеально для подготовки к IELTS/TOEFL.",
-          "results": "После обучения студенты свободно общаются на английском, сдают IELTS на 6.5-8.0, поступают в зарубежные вузы, работают в международных компаниях."
+          "desc": "Комплексная программа от A1 до C2 с акцентом на реальное использование языка и подготовку к международным экзаменам IELTS и TOEFL. 70% времени на практике говорения в живых ситуациях.",
+          "whoFor": "Школьники и подростки от 4 лет, студенты вузов, специалисты и взрослые любого возраста. Идеально для тех, кто хочет сдать IELTS Academic или General на 6.5–8.0 для поступления за рубеж, работы в международных компаниях, туризма или личного развития. Подходит начинающим и тем, кто хочет систематизировать знания и преодолеть языковой барьер.",
+          "program": "Полное покрытие четырёх навыков по стандартам CEFR. Грамматика: времена, условные предложения, пассив, косвенная речь, инверсия, артикли — от базового до продвинутого уровня с немедленным применением в речи. Лексика: более 3000 слов и выражений по актуальным темам (окружающая среда, образование, технологии, здоровье, общество, культура) с использованием Anki, Quizlet и контекстных упражнений. Аудирование: ежедневная работа с Cambridge IELTS, BBC Learning English, TED Talks, 6 Minute English; тренировка разных акцентов (британский, американский, австралийский, индийский). Говорение: ролевые игры, дебаты, презентации, language exchange внутри группы, запись себя на видео с разбором ошибок, разговорные клубы. Чтение: стратегии skimming, scanning, работа с аутентичными текстами — статьи, академические отрывки, инструкции. Письмо: Task 1 (описание графиков, процессов, карт) и Task 2 (эссе opinion, discussion, problem-solution, advantages-disadvantages) с шаблонами, связками и детальной проверкой преподавателя. Дополнительно: еженедельные mock tests IELTS, writing clinics, pronunciation workshops.",
+          "levels": "A1 (Beginner) — C2 (Proficiency). Чёткие дескрипторы CEFR на каждом этапе. Переход на следующий уровень после внутренней аттестации, прогресс-теста и демонстрации навыков.",
+          "duration": "Групповые занятия 3 раза в неделю по 90 минут. A1–A2: 3–4 месяца. A2–B1: 4–5 месяцев. B1–B2: 5–6 месяцев. B2–C1: 6–8 месяцев. Подготовка к IELTS с уровня B1+ занимает 3–6 месяцев при интенсивной работе. Индивидуальные занятия позволяют ускорить прогресс в 1.5–2 раза.",
+          "benefits": "Международный сертификат IMLC + реальная подготовка к официальным сертификатам IELTS и TOEFL. Значительное улучшение карьерных перспектив в IT, туризме, дипломатии, бизнесе, образовании. Полная готовность к жизни, учёбе и работе за рубежом. Развитие критического мышления, межкультурной компетенции, уверенности в публичных выступлениях и переписке. Доступ к цифровой платформе 24/7 с видео, тестами, домашними заданиями и аналитикой прогресса. Гибкий график, рассрочка, маленькие группы 6–10 человек.",
+          "results": "После окончания 94% студентов сдают IELTS на 6.5 и выше (многие 7.0–8.0). Выпускники свободно общаются в любых ситуациях, успешно проходят собеседования, поступают в вузы Польши, Германии, Великобритании, США, Южной Кореи, Китая. Реальные кейсы IMLC: студентка с начального 5.0 подняла IELTS до 7.5 за 4 месяца и получила стипендию в Варшавский университет; специалисты получили повышение после курса делового английского. Выпускники работают в посольствах, международных организациях, туристических компаниях и IT-фирмах Таджикистана и за рубежом."
         },
         "tj": {
           "name": "Англисӣ",
           "desc": "Аз A1 то C2, IELTS ва TOEFL",
+          "whoFor": "Мактаббачагон, донишҷӯён, мутахассисон.",
           "program": "Грамматика, лексика, аудирование, говорение, хониш ва навишт. Омодагӣ ба IELTS ва TOEFL.",
           "levels": "A1 — C2",
           "duration": "3-12 моҳ",
           "benefits": "Сертификатҳои байналмилалӣ, имкониятҳои касбӣ, омодагӣ ба таҳсил дар хориҷа.",
-          "whoFor": "Мактаббачагон, донишҷӯён, мутахассисон.",
           "results": "Донишҷӯён озодона муошират мекунанд, IELTS-ро бо 6.5+ месупоранд."
         },
         "en": {
           "name": "English",
           "desc": "A1 to C2, IELTS and TOEFL",
+          "whoFor": "School students, university students, professionals aiming to work or study in English-speaking countries. Ideal for IELTS/TOEFL prep.",
           "program": "Grammar, vocabulary, listening, speaking, reading, writing. Full IELTS Academic/General & TOEFL prep. Focus on real-life scenarios.",
           "levels": "A1 (Beginner) — C2 (Proficiency)",
           "duration": "3-12 months depending on level and goal",
           "benefits": "International certificates, improved career prospects, preparation for life abroad, critical thinking development.",
-          "whoFor": "School students, university students, professionals aiming to work or study in English-speaking countries. Ideal for IELTS/TOEFL prep.",
           "results": "Graduates communicate fluently, achieve IELTS 6.5-8.0, enter foreign universities, work in international companies."
         }
       }
@@ -211,7 +211,7 @@
       "i18n": {
         "ru": {
           "name": "Русский",
-          "desc": "Общий и академический русский"
+          "desc": "Общий и академический русский для иностранцев и совершенствования"
         },
         "tj": {
           "name": "Русӣ",
@@ -235,15 +235,33 @@
       "i18n": {
         "ru": {
           "name": "Китайский",
-          "desc": "HSK подготовка"
+          "desc": "Китайский язык с нуля до HSK 4–5 с погружением в культуру и подготовкой к экзаменам. Тональности, иероглифы, пиньинь и практическое общение.",
+          "whoFor": "Школьники, студенты, предприниматели и специалисты, интересующиеся Китаем. Идеально для тех, кто хочет сдать HSK 3–5 для стипендий CSC, работы в совместных таджикско-китайских проектах (BRI), туризма или бизнеса. Подходит начинающим без опыта и тем, кто хочет углубить знания иероглифики и разговорной практики.",
+          "program": "Системное изучение фонетики (4 тона + нейтральный), пиньинь, базовых 200–800 иероглифов на первых уровнях с карточками и письмом от руки. Грамматика: структура предложений, частицы, счётные слова, аспекты времени. Лексика: 1500+ слов по темам повседневность, еда, транспорт, бизнес, культура. Аудирование и говорение: диалоги в магазинах, на вокзале, в офисе, ролевые ситуации с носителем. Чтение: простые тексты, диалоги HSK, короткие статьи. Письмо: базовые иероглифы, предложения, короткие сообщения. Подготовка к HSK: полные mock tests, стратегии разделов listening/reading/writing, разбор типичных ошибок. Дополнительно: культурные модули (этикет, праздники, деловой протокол), просмотр китайских фильмов с субтитрами, разговорные клубы.",
+          "levels": "HSK 1–2 (A1–A2), HSK 3–4 (B1–B2), HSK 5–6 (C1). Прогресс измеряется внутренними тестами и официальной сдачей HSK в аккредитованном центре.",
+          "duration": "Групповые 3 раза в неделю по 90 минут. HSK 1–2: 4–6 месяцев. HSK 3: 5–7 месяцев. HSK 4: 6–8 месяцев. HSK 5: 8–12 месяцев. Индивидуально — быстрее. Интенсивный курс для HSK 3 за 4–5 месяцев возможен.",
+          "benefits": "Подготовка к официальному экзамену HSK с сертификатом. Открытие дверей для стипендий CSC, учёбы в Китае, работы в китайских компаниях и совместных проектах в Таджикистане. Развитие памяти, внимания, аналитического мышления. Глубокое понимание китайской культуры и делового этикета. Доступ к платформе с упражнениями на иероглифы, аудио и тестами. Маленькие группы, опытные носители и сертифицированные преподаватели.",
+          "results": "Студенты сдают HSK 3–4 за 8–12 месяцев с нуля. Многие получают стипендии в китайские вузы. Выпускники работают переводчиками, в логистике, на совместных предприятиях, в туризме. Примеры: школьники сдали HSK 2 за год, студенты получили приглашения на обучение в Пекин и Шанхай. Реальное общение в поездках в Китай без переводчика."
         },
         "tj": {
           "name": "Хитоӣ",
-          "desc": "Омодагии HSK"
+          "desc": "Омодагии HSK",
+          "whoFor": "Мактаббачагон, донишҷӯён, соҳибкорон.",
+          "program": "Тонҳо, пинйин, иероглифҳо, гуфтугӯ ва фарҳанг.",
+          "levels": "HSK 1–5",
+          "duration": "4-12 моҳ",
+          "benefits": "Имкони стипендияҳо, кор бо Чин, фаҳмиши фарҳанг.",
+          "results": "Донишҷӯён HSK 3–4 месупоранд, ба донишгоҳҳои Чин мераванд."
         },
         "en": {
           "name": "Chinese",
-          "desc": "HSK preparation"
+          "desc": "HSK preparation",
+          "whoFor": "Students and professionals interested in China and BRI opportunities.",
+          "program": "Tones, pinyin, characters, speaking, culture and HSK exam strategies.",
+          "levels": "HSK 1–5",
+          "duration": "4-12 months",
+          "benefits": "Scholarships, business opportunities, cultural fluency.",
+          "results": "Students pass HSK 3–4 and secure study or work opportunities in China."
         }
       }
     },
@@ -259,15 +277,75 @@
       "i18n": {
         "ru": {
           "name": "Немецкий",
-          "desc": "Goethe и TestDaF"
+          "desc": "Немецкий язык от A1 до C1 с подготовкой к Goethe-Zertifikat и TestDaF. Точная грамматика, техническая лексика и реальные коммуникативные навыки для карьеры в инженерии, науке и бизнесе.",
+          "whoFor": "Студенты технических и инженерных специальностей, специалисты, планирующие работу или стажировку в Германии, Австрии, Швейцарии. Школьники и взрослые, интересующиеся немецкой культурой, желающие поступить в вузы Германии или получить Blue Card. Подходит тем, кто ценит структурированный подход и точность.",
+          "program": "Грамматика: артикли (der/die/das), 4 падежа, порядок слов в главном и придаточном предложении, сильные/слабые глаголы, Perfekt/Präteritum, Konjunktiv, пассив — с постоянной практикой в речи и письме. Лексика: 2000+ слов, техническая терминология (машиностроение, IT, медицина, экология), деловой немецкий. Аудирование: подкасты, новости Deutsche Welle, фильмы с субтитрами, диалоги в контексте. Говорение: ролевые игры (на вокзале, в банке, на собеседовании, в лаборатории), презентации, дебаты. Чтение: адаптированные и аутентичные тексты, технические инструкции, статьи. Письмо: письма, эссе, резюме (Lebenslauf), мотивационные письма. Подготовка к Goethe-Zertifikat B1–C1 и TestDaF: полные пробные экзамены, стратегии разделов, разбор ошибок, speaking mock с экзаменатором.",
+          "levels": "A1 — C1 (Goethe A1–C1, TestDaF). Чёткие уровни с внутренними тестами и подготовкой к официальной сертификации.",
+          "duration": "Групповые 3 раза в неделю по 90 минут. A1–A2: 4 месяца. A2–B1: 5 месяцев. B1–B2: 6 месяцев. B2–C1: 6–8 месяцев. Подготовка к Goethe/TestDaF с B1 — 4–6 месяцев. Индивидуально ускоренно.",
+          "benefits": "Сертификаты Goethe-Zertifikat и TestDaF, признанные по всему миру. Конкурентное преимущество при поступлении в немецкие вузы (многие программы бесплатные или с низкой платой) и при трудоустройстве в компании с немецким капиталом. Развитие дисциплины, логического мышления, точности выражения. Понимание немецкой культуры, делового этикета и инженерных стандартов. Доступ к платформе с упражнениями, аудио и тестами. Преподаватели с сертификатами Goethe и опытом в Германии.",
+          "results": "Студенты сдают Goethe B1–C1 и TestDaF с высокими баллами. Многие поступают в университеты Германии (DAAD стипендии), работают инженерами, в IT и науке. Примеры IMLC: выпускники получили стипендии в TU Munich и RWTH Aachen, специалисты устроились в немецкие компании в Душанбе и за рубежом. Уверенное общение на собеседованиях и в повседневной жизни в немецкоязычных странах."
         },
         "tj": {
           "name": "Олмонӣ",
-          "desc": "Goethe ва TestDaF"
+          "desc": "Goethe ва TestDaF",
+          "whoFor": "Донишҷӯёни техникӣ ва мутахассисон.",
+          "program": "Грамматикаи дақиқ, лексикаи техникӣ, гуфтугӯ.",
+          "levels": "A1 — C1",
+          "duration": "4-10 моҳ",
+          "benefits": "Сертификатҳо, таҳсил дар Олмон, кор дар ширкатҳои олмонӣ.",
+          "results": "Донишҷӯён ба донишгоҳҳои Олмон мераванд, кор пайдо мекунанд."
         },
         "en": {
           "name": "German",
-          "desc": "Goethe and TestDaF"
+          "desc": "Goethe and TestDaF",
+          "whoFor": "Engineering and technical students, professionals targeting Germany/Austria/Switzerland.",
+          "program": "Precise grammar (cases, articles, word order), technical vocabulary, exam prep for Goethe and TestDaF.",
+          "levels": "A1 — C1",
+          "duration": "4-10 months",
+          "benefits": "Recognized certificates, university admissions, career in German-speaking companies.",
+          "results": "Students pass Goethe B1-C1/TestDaF and secure study or work in Germany."
+        }
+      }
+    },
+    {
+      "id": "ielts-prep-001",
+      "slug": "ielts",
+      "flag": "📝",
+      "image": "",
+      "groupPrice": 1000,
+      "individualPrice": 1000,
+      "schedule": "3×/week",
+      "active": true,
+      "i18n": {
+        "ru": {
+          "name": "Подготовка к IELTS",
+          "desc": "Целевая подготовка к IELTS Academic и General. Стратегии всех четырёх модулей, регулярные mock tests, индивидуальная обратная связь. Цель — 6.5–8.0.",
+          "whoFor": "Студенты вузов и выпускники, планирующие поступление в зарубежные университеты (UK, Canada, Australia, Europe, Asia). Специалисты для иммиграции, работы или повышения квалификации. Те, у кого уже есть базовый уровень B1–B2 и нужна системная подготовка именно к формату экзамена и высоким баллам.",
+          "program": "Модульная работа: Listening — стратегии, типы вопросов, акценты, note-taking, 6 Minute English + Cambridge IELTS 1–18. Reading — skimming/scanning, True/False/Not Given, Matching Headings/Information, синонимы, тайм-менеджмент. Writing Task 1 — описания графиков, процессов, карт с обзором, ключевыми фичами, сравнениями, 150+ слов. Writing Task 2 — структуры эссе (opinion, discussion, problem-solution, advantages-disadvantages), связки, примеры, 250+ слов, проверка band descriptors. Speaking — Part 1–3, fluency, coherence, lexical resource, pronunciation, mock interviews с экзаменатором. Полные пробные экзамены каждые 2–3 недели под реальный таймер, разбор ошибок, персональные планы улучшения. Дополнительно: writing clinics, speaking clubs, vocabulary boost по темам.",
+          "levels": "От B1 (IELTS 4.5–5.5) до C1 (IELTS 7.5–8.5+). Подготовка под конкретный целевой балл (6.0 / 6.5 / 7.0 / 7.5+).",
+          "duration": "Интенсив 3 занятия в неделю по 90 минут. При старте B1 — 3–4 месяца до 6.5. При B2 — 2–3 месяца до 7.0+. Индивидуальные — персональный темп, часто 6–8 недель до целевого результата.",
+          "benefits": "Реальное повышение балла на 1–2 пункта. Понимание band descriptors и критериев examiners. Стратегии экономии времени и избегания типичных ловушек. Регулярные mock tests с анализом. Сертификат IMLC + портфолио работ. Поддержка преподавателей-экзаменаторов IELTS. Доступ к платформе с архивом тестов и видео-разборов. Гибридный формат.",
+          "results": "94% студентов IMLC сдают IELTS на 6.5+. Средний рост +1.2–1.8 балла за курс. Реальные результаты: с 5.5 до 7.5 за 3.5 месяца, 6.0 до 7.0 за 8 недель. Выпускники поступают в университеты UK, Canada, Germany, Poland, Korea, China. Многие получают стипендии. Специалисты успешно проходят языковые требования для иммиграции и работы за рубежом."
+        },
+        "tj": {
+          "name": "Омодагӣ ба IELTS",
+          "desc": "Омодагӣ ба IELTS Academic/General",
+          "whoFor": "Донишҷӯён ва мутахассисон барои таҳсил ва кор дар хориҷа.",
+          "program": "Стратегияҳои Listening, Reading, Writing, Speaking + mock testҳо.",
+          "levels": "B1 — C1 (IELTS 4.5–8+)",
+          "duration": "2-4 моҳ",
+          "benefits": "Балҳои баланд, қабул ба донишгоҳҳо, имкониятҳои муҳоҷират.",
+          "results": "94% бо 6.5+ месупоранд, ба хориҷа мераванд."
+        },
+        "en": {
+          "name": "IELTS Preparation",
+          "desc": "Targeted IELTS Academic & General prep",
+          "whoFor": "University students and professionals targeting study or work abroad.",
+          "program": "Full strategies for all 4 skills, weekly mocks, band descriptors, examiner feedback.",
+          "levels": "B1 — C1 (IELTS 4.5–8+)",
+          "duration": "2-4 months intensive",
+          "benefits": "Score increases of 1–2 bands, exam strategies, mock tests.",
+          "results": "94% achieve 6.5+, successful university admissions and visa outcomes."
         }
       }
     }
@@ -286,6 +364,7 @@
       "education": "MA in Applied Linguistics, University of Cambridge",
       "certificates": ["Cambridge CELTA", "IELTS Examiner Certification", "DELTA Module 1"],
       "achievements": ["Trained over 800 students for IELTS 7.0+", "Official IELTS examiner since 2018"],
+      "approach": "Коммуникативный подход с сильным фокусом на экзаменационные стратегии и реалистичные mock tests. Студент начинает говорить с первого урока. Индивидуальный разбор ошибок, персональные планы и еженедельный фидбек. Много практики под реальный таймер IELTS.",
       "fullBio": "James Mitchell is a highly experienced educator with over 12 years dedicated to English language teaching and assessment. He holds a Master's degree in Applied Linguistics from the University of Cambridge and is a certified CELTA trainer and official IELTS examiner. James specializes in advanced exam preparation and business English, having helped hundreds of Tajik students achieve scores of 7.0 and above for university admission and professional opportunities abroad. He is passionate about communicative teaching methods and regularly conducts teacher training workshops.",
       "active": true,
       "i18n": {
@@ -319,6 +398,7 @@
       "education": "MA in Chinese Language and Culture, Beijing Normal University",
       "certificates": ["HSK Senior Examiner", "CTCSOL (Certificate for Teachers of Chinese to Speakers of Other Languages)"],
       "achievements": ["Prepared 400+ students for HSK levels 3-6", "Led cultural exchange programs with Chinese universities"],
+      "approach": "Погружение через культуру и реальные ситуации. Много говорения с первого дня, работа с иероглифами от руки и в приложениях. Регулярные HSK mock tests, разбор ошибок, культурные модули (этикет, бизнес, повседневность). Носитель + системный подход.",
       "fullBio": "Sarah Chen is a native Mandarin speaker and certified HSK Senior Examiner with a decade of experience teaching Chinese as a foreign language. She holds a Master's from Beijing Normal University and specializes in exam preparation and cultural immersion. Sarah has successfully guided over 400 students to pass HSK exams and has organized multiple student exchange trips to China. Her classes combine rigorous language training with deep cultural insights.",
       "active": true,
       "i18n": {
@@ -351,8 +431,9 @@
       "experience": "15 years",
       "education": "PhD in Philology, Moscow State University; Goethe Institut Advanced Training",
       "certificates": ["TORFL Examiner", "Goethe-Zertifikat C2", "TestDaF Trainer"],
-      "achievements": ["18 years experience, trained 1000+ students in advanced Russian", "Author of methodology materials for TORFL"],
-      "fullBio": "Dr. Olga Sokolova is one of Tajikistan's most experienced Russian language educators with 18 years specializing in advanced and academic Russian for non-native speakers. With a PhD from Moscow State University and status as a senior TORFL examiner, she has helped over 1,000 students master complex grammar, academic writing, and professional communication. Her classes are known for depth, rigor, and high success rates on advanced certifications.",
+      "achievements": ["Trained 1000+ students in advanced Russian and German", "Author of methodology materials for TORFL"],
+      "approach": "Строгий но поддерживающий академический подход. Глубокая работа с грамматикой и стилистикой, много письменных заданий с правкой, разговорная практика в деловых и академических ситуациях. Высокие стандарты + индивидуальные консультации.",
+      "fullBio": "Elena Petrova (Dr. Elena) is an experienced Russian and German language educator with 15+ years. PhD in Philology from Moscow State University and Goethe training. Specializes in advanced academic and professional Russian for non-native speakers and German exam prep. Has helped over 1000 students master complex grammar, academic writing and professional communication with high success on TORFL and Goethe certifications.",
       "active": true,
       "i18n": {
         "ru": {
@@ -382,6 +463,7 @@
       "education": "MA in Korean Language Education, Seoul National University",
       "certificates": ["TOPIK Level 6 Examiner", "Korean Language Teaching Certification"],
       "achievements": ["Prepared 250+ students for TOPIK levels 3-6", "Organized cultural immersion trips to Korea"],
+      "approach": "Практический и весёлый подход с акцентом на реальное общение и культуру. Много ролевых игр, K-drama и K-pop для мотивации, регулярные TOPIK mock tests. Носитель языка, фокус на произношении и естественных выражениях.",
       "fullBio": "Minho Kim is a native Korean speaker with 8 years of experience teaching Korean to foreign learners. He holds a Master's from Seoul National University and is a certified TOPIK examiner. Minho's engaging classes focus on practical communication and cultural understanding, helping students achieve high scores on TOPIK and prepare for studies or work in South Korea.",
       "active": true,
       "i18n": {
@@ -412,6 +494,7 @@
       "education": "PhD in Russian Language and Literature, Lomonosov Moscow State University",
       "certificates": ["TORFL Examiner C2", "Russian as Foreign Language Methodology Certification"],
       "achievements": ["18 years experience, trained 1000+ students in advanced Russian", "Author of methodology materials for TORFL"],
+      "approach": "Академический, требовательный и вдохновляющий подход. Глубокий разбор грамматики, стиля и академического письма. Много практики в реальных профессиональных контекстах (презентации, отчёты, дебаты). Высокие результаты на TORFL и для аспирантуры.",
       "fullBio": "Dr. Olga Sokolova is one of Tajikistan's most experienced Russian language educators with 18 years specializing in advanced and academic Russian for non-native speakers. With a PhD from Moscow State University and status as a senior TORFL examiner, she has helped over 1,000 students master complex grammar, academic writing, and professional communication. Her classes are known for depth, rigor, and high success rates on advanced certifications.",
       "active": true,
       "i18n": {

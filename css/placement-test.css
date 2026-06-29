@@ -304,11 +304,24 @@
   color: var(--text-muted);
 }
 
+@media (max-width: 768px) {
+  .placement-overlay { padding: 0.5rem; align-items: flex-end; }
+  .placement-panel { max-height: 96svh; border-bottom-left-radius: 0; border-bottom-right-radius: 0; }
+  .placement-lang-btn { min-height: 48px; padding: 1rem; }
+  .placement-close { width: 44px; height: 44px; min-width: 44px; min-height: 44px; }
+  .placement-option { min-height: 48px; }
+  .placement-actions .btn { min-height: 48px; }
+  .placement-contact-form input,
+  .placement-contact-form select,
+  .placement-contact-form textarea { font-size: 16px; min-height: 48px; }
+}
 @media (max-width: 640px) {
   .placement-lang-grid { grid-template-columns: 1fr; }
   .placement-result-grid { grid-template-columns: 1fr; }
   .placement-header { padding: 1rem; }
   .placement-body { padding: 1rem; }
-  .placement-actions .btn { flex: 1; min-width: 120px; }
+  .placement-actions { flex-direction: column; }
+  .placement-actions .btn { flex: 1; min-width: 0; width: 100%; }
   .placement-course-card { flex-direction: column; align-items: flex-start; }
+  .placement-level-badge { font-size: 2rem; }
 }

@@ -1,0 +1,29 @@
+{
+  "generatedAt": "2026-06-07T09:50:00.000Z",
+  "device": "Mobile (390×844, Pixel 5 UA, simulated throttling)",
+  "pages": [
+    { "page": "Home", "performance": 63, "accessibility": 87, "bestPractices": 96, "seo": 92 },
+    { "page": "About", "performance": 72, "accessibility": 83, "bestPractices": 92, "seo": 92 },
+    { "page": "Courses", "performance": 73, "accessibility": 84, "bestPractices": 96, "seo": 92 },
+    { "page": "Exams", "performance": 73, "accessibility": 90, "bestPractices": 96, "seo": 92 },
+    { "page": "Teachers", "performance": 43, "accessibility": 83, "bestPractices": 96, "seo": 92 },
+    { "page": "Study Abroad", "performance": 70, "accessibility": 85, "bestPractices": 96, "seo": 92 },
+    { "page": "Contact", "performance": 74, "accessibility": 75, "bestPractices": 96, "seo": 92 },
+    { "page": "Privacy", "performance": 72, "accessibility": 88, "bestPractices": 96, "seo": 92 },
+    { "page": "Terms", "performance": 71, "accessibility": 88, "bestPractices": 96, "seo": 92 },
+    { "page": "Cookies", "performance": 72, "accessibility": 88, "bestPractices": 96, "seo": 92 },
+    { "page": "Disclaimer", "performance": 69, "accessibility": 88, "bestPractices": 96, "seo": 92 }
+  ],
+  "averages": {
+    "performance": 68,
+    "accessibility": 86,
+    "bestPractices": 95,
+    "seo": 92
+  },
+  "notes": [
+    "Teachers page score driven by large CMS teacher photos and API waterfall",
+    "Home hero uses external Unsplash background (LCP contributor)",
+    "Google Fonts loaded from CDN on all pages",
+    "Contact accessibility: map iframe title filled dynamically via i18n"
+  ]
+}

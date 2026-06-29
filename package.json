@@ -13,14 +13,27 @@
     "start": "node server/index.js",
     "postinstall": "node -e \"require('fs').mkdirSync('uploads',{recursive:true})\"",
     "admin": "node server/index.js",
-    "generate-questions": "node server/generate-questions.js"
+    "generate-questions": "node server/generate-questions.js",
+    "generate-logo": "node scripts/restore-original-logo.js",
+    "generate-sitemap": "node scripts/generate-sitemap.js",
+    "optimize-hero": "node scripts/optimize-hero.js",
+    "minify": "node scripts/minify-assets.js",
+    "perf:build": "node scripts/optimize-hero.js && node scripts/minify-assets.js && node scripts/patch-html-perf.js",
+    "perf:audit": "node scripts/lighthouse-audit.js"
   },
   "dependencies": {
+    "compression": "^1.8.1",
     "cors": "^2.8.5",
     "dotenv": "^16.4.7",
     "express": "^4.21.2"
   },
   "devDependencies": {
+    "chrome-launcher": "^1.2.1",
+    "clean-css": "^5.3.3",
+    "lighthouse": "^13.3.0",
+    "sharp": "^0.34.5",
+    "terser": "^5.48.0",
+    "to-ico": "^1.1.5",
     "vite": "^6.3.5"
   }
 }

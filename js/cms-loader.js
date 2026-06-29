@@ -341,6 +341,7 @@
       const edu = teacher.education ? `<p style="font-size:0.8rem;margin:0.25rem 0"><strong>Образование:</strong> ${teacher.education}</p>` : '';
       const certs = (teacher.certificates || []).length ? `<p style="font-size:0.8rem;margin:0.25rem 0"><strong>Сертификаты:</strong> ${(teacher.certificates || []).join(', ')}</p>` : '';
       const achievements = (teacher.achievements || []).length ? `<p style="font-size:0.8rem;margin:0.25rem 0"><strong>Достижения:</strong> ${(teacher.achievements || []).join('; ')}</p>` : '';
+      const approach = teacher.approach ? `<p style="font-size:0.8rem;margin:0.25rem 0"><strong>Подход к обучению:</strong> ${teacher.approach}</p>` : '';
       const longBio = teacher.fullBio ? teacherI18n(teacher, 'fullBio') || bio : bio;
       return `<article class="card teacher-card reveal">
         ${photo ? `<img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="${photo}" alt="${name}" loading="lazy" decoding="async" fetchpriority="low" width="320" height="320" class="lazy-cms-img">` : ""}
@@ -351,6 +352,7 @@
           ${edu}
           ${certs}
           ${achievements}
+          ${approach}
           <div class="langs">${tags}</div>
         </div>
       </article>`;
